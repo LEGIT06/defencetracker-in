@@ -1,4 +1,4 @@
-import {r as reactFactory,t as domFactory} from "./assets/framework-D_rUT4EX.js";
+import {i as reactFactory,t as domFactory} from "./assets/framework-D_rUT4EX.js";
 import App from "./assets/page.js";
 const react=reactFactory(),dom=domFactory();
 const originalFetch=window.fetch.bind(window);
