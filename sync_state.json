@@ -1,0 +1,45 @@
+{
+  "last_successful_sync_ist": "28 Dec 2026, 07:21 PM IST",
+  "source_health": {
+    "pib": {
+      "status": "ok",
+      "new_items": 20
+    },
+    "drdo": {
+      "status": "manual_check_required",
+      "new_items": 0
+    },
+    "et_defence": {
+      "status": "ok",
+      "new_items": 0
+    },
+    "theprint": {
+      "status": "ok",
+      "new_items": 0
+    },
+    "indian_express": {
+      "status": "ok",
+      "new_items": 0
+    },
+    "hindustan_times": {
+      "status": "ok",
+      "new_items": 0
+    },
+    "india_today": {
+      "status": "ok",
+      "new_items": 0
+    },
+    "toi": {
+      "status": "ok",
+      "new_items": 0
+    },
+    "tribune": {
+      "status": "ok",
+      "new_items": 0
+    },
+    "raksha_anirveda": {
+      "status": "ok",
+      "new_items": 0
+    }
+  }
+}

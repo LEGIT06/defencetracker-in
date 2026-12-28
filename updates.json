@@ -1,0 +1,269 @@
+{
+  "last_sync_ist": "28 Dec 2026, 07:21 PM IST",
+  "total_records": 20,
+  "new_this_run": 20,
+  "source_health": {
+    "pib": {
+      "status": "ok",
+      "new_items": 20
+    },
+    "drdo": {
+      "status": "manual_check_required",
+      "new_items": 0
+    },
+    "et_defence": {
+      "status": "ok",
+      "new_items": 0
+    },
+    "theprint": {
+      "status": "ok",
+      "new_items": 0
+    },
+    "indian_express": {
+      "status": "ok",
+      "new_items": 0
+    },
+    "hindustan_times": {
+      "status": "ok",
+      "new_items": 0
+    },
+    "india_today": {
+      "status": "ok",
+      "new_items": 0
+    },
+    "toi": {
+      "status": "ok",
+      "new_items": 0
+    },
+    "tribune": {
+      "status": "ok",
+      "new_items": 0
+    },
+    "raksha_anirveda": {
+      "status": "ok",
+      "new_items": 0
+    }
+  },
+  "records": [
+    {
+      "id": "5e1ce700dc5f6f18",
+      "title": "राज्य मंत्री (नागरिक उड्डयन) मुरलीधर मोहोल ने केंद्र शासित प्रदेशों में संपर्क और विकास को मज़बूत करने के लिए पहली वर्चुअल प्रवास (PRAVAS) बैठक की अध्यक्षता की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356099",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-28T19:21:36.800881+05:30",
+      "fetched_at_ist": "28 Dec 2026, 07:21 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "e22e4ee98c8c4fdb",
+      "title": "एनएचआरसी ने दिल्ली के द्वारका क्षेत्र में मोटरसाइकिल सवार तीन हमलावरों द्वारा एक आरटीआई कार्यकर्ता की हत्या का स्वतः संज्ञान लिया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356102",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-28T19:21:36.801011+05:30",
+      "fetched_at_ist": "28 Dec 2026, 07:21 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "caff82faf15c3ece",
+      "title": "आधार ऐप 10 करोड़ डाउनलोड के साथ व्यापक रूप से अपनाया गया, इससे लोगों को उंगलियों पर सेवाएं उपलब्ध हुईं",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356066",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-28T19:21:36.801045+05:30",
+      "fetched_at_ist": "28 Dec 2026, 07:21 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "0f1776b4283a8a31",
+      "title": "आर्थिक अनिश्चितता से बेहतर स्वास्थ्य तक",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356104",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-28T19:21:36.801072+05:30",
+      "fetched_at_ist": "28 Dec 2026, 07:21 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "721b4b883a8795d7",
+      "title": "सूक्ष्म और लघु उद्यमों को विलंबित भुगतान",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356044",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-28T19:21:36.801090+05:30",
+      "fetched_at_ist": "28 Dec 2026, 07:21 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "e9190c30314bbc8d",
+      "title": "सर्वोच्च न्यायालय द्वारा गठित विशेष जांच आयोग ने वंतारा से संबंधित मामलों पर आम जनता से सुझाव एवं जानकारी मांगी",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356021",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-28T19:21:36.801107+05:30",
+      "fetched_at_ist": "28 Dec 2026, 07:21 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "254ffd2ed2211f36",
+      "title": "राष्ट्रपति श्रीमती द्रौपदी मुर्मु ने 7वें राष्ट्रीय जल पुरस्कार, 2025 प्रदान किए",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356113",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-28T19:21:36.801129+05:30",
+      "fetched_at_ist": "28 Dec 2026, 07:21 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "c731ec277e6e1d2e",
+      "title": "पेट्रोलियम एवं प्राकृतिक गैस मंत्रालय",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356001",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-28T19:21:36.801149+05:30",
+      "fetched_at_ist": "28 Dec 2026, 07:21 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "3d9a8b89f748d182",
+      "title": "संसद प्रश्न: उच्च शिक्षा में सरकारी स्कूलों के विद्यार्थियों के लिए प्राथमिकता के अवसर",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356074",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-28T19:21:36.801164+05:30",
+      "fetched_at_ist": "28 Dec 2026, 07:21 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "6f194cf54f6d8696",
+      "title": "संसदीय प्रश्न: तंबाकू-मुक्त शिक्षण संस्थान",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356092",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-28T19:21:36.801182+05:30",
+      "fetched_at_ist": "28 Dec 2026, 07:21 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "303e080902bb674f",
+      "title": "संसद प्रश्न : स्कूली शिक्षा की गुणवत्ता और शैक्षणिक मानकों को मजबूत करना",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356036",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-28T19:21:36.801198+05:30",
+      "fetched_at_ist": "28 Dec 2026, 07:21 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "e0fd2215cdc3f38b",
+      "title": "संसद प्रश्न: चार वर्षीय एकीकृत शिक्षक शिक्षा कार्यक्रम",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356097",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-28T19:21:36.801217+05:30",
+      "fetched_at_ist": "28 Dec 2026, 07:21 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "a81695905a239c30",
+      "title": "प्रौद्योगिकी, शासन, उद्योग और आर्थिक विकास के लिए एक फोर्स मल्टीप्लायर के रूप में उभर रही है, भारत की वैज्ञानिक क्षमताएं विभिन्न क्षेत्रों में प्रगति को गति दे रही हैं: विज्ञान मंत्रालय की उपलब्धियों पर साल के अंत में आयोजित प्रेस ब्रीफिंग में डॉ. जितेंद्र सिंह",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356029",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-28T19:21:36.801234+05:30",
+      "fetched_at_ist": "28 Dec 2026, 07:21 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "75f3531546ac6da4",
+      "title": "आर्थिक कठिनाइयों से शैक्षणिक आकांक्षाओं तक",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356018",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-28T19:21:36.801264+05:30",
+      "fetched_at_ist": "28 Dec 2026, 07:21 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "e657a5290bf84547",
+      "title": "पीएम-सेतु आईटीआई क्लस्टर V",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356116",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-28T19:21:36.801279+05:30",
+      "fetched_at_ist": "28 Dec 2026, 07:21 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "3857c9dd48b2da65",
+      "title": "हरित कौशल-विद्युत वाहन प्रशिक्षण कार्यक्रम",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356110",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-28T19:21:36.801293+05:30",
+      "fetched_at_ist": "28 Dec 2026, 07:21 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "5808e110778c4341",
+      "title": "केंद्रीय मंत्री श्री राजीव रंजन सिंह ने नई दिल्ली में राज्यों और केंद्रशासित प्रदेशों के साथ प्रधानमंत्री मत्स्य संपदा योजना (पीएमएमएसवाई) के कार्यान्वयन की व्यापक समीक्षा की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356042",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-28T19:21:36.801308+05:30",
+      "fetched_at_ist": "28 Dec 2026, 07:21 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "0f9b8e5827a6e73e",
+      "title": "राष्ट्रीय पुस्तकालय मिशन की स्थापना",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356101",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-28T19:21:36.801332+05:30",
+      "fetched_at_ist": "28 Dec 2026, 07:21 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "2db977527ae66fab",
+      "title": "कला संस्कृति विकास योजना के अंतर्गत निधि आवंटन और उपयोग",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356091",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-28T19:21:36.801346+05:30",
+      "fetched_at_ist": "28 Dec 2026, 07:21 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "3de5502c22613c81",
+      "title": "भारत की राष्ट्रपति ने सातवें राष्ट्रीय जल पुरस्कार प्रदान किए",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355913",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-28T19:21:36.801362+05:30",
+      "fetched_at_ist": "28 Dec 2026, 07:21 PM IST",
+      "status": "review_queue"
+    }
+  ]
+}
