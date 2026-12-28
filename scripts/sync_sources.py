@@ -5,10 +5,11 @@ import re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Dict, List
-from urllib.parse import urlparse
+from urllib.parse import quote_plus, urljoin, urlparse
 
 import feedparser
 import requests
+from bs4 import BeautifulSoup
 
 logging.basicConfig(
     level=logging.INFO,
@@ -18,40 +19,54 @@ logging.basicConfig(
 logger = logging.getLogger("DefenceTrackerSync")
 
 IST = timezone(timedelta(hours=5, minutes=30))
-
-# Root par save hoga taaki existing data.json safe rahe
 OUTPUT_FILE = Path("updates.json")
 STATE_FILE = Path("sync_state.json")
-
-SOURCES = [
-    {"id": "pib", "name": "PIB", "tier": "OFFICIAL", "type": "rss", "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3"},
-    {"id": "drdo", "name": "DRDO press archive", "tier": "OFFICIAL", "type": "html_check", "url": "https://www.drdo.gov.in/drdo/press-release"},
-    {"id": "et_defence", "name": "ET Defence", "tier": "REPORTED", "type": "rss", "url": "https://economictimes.indiatimes.com/news/defence/rssfeeds/49982493.cms"},
-    {"id": "theprint", "name": "ThePrint", "tier": "REPORTED", "type": "rss", "url": "https://theprint.in/category/defence/feed/"},
-    {"id": "indian_express", "name": "Indian Express", "tier": "REPORTED", "type": "rss", "url": "https://indianexpress.com/section/india/feed/"},
-    {"id": "hindustan_times", "name": "Hindustan Times", "tier": "REPORTED", "type": "rss", "url": "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml"},
-    {"id": "india_today", "name": "India Today", "tier": "REPORTED", "type": "rss", "url": "https://www.indiatoday.in/rss/1206578"},
-    {"id": "toi", "name": "Times of India", "tier": "REPORTED", "type": "rss", "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128936835.cms"},
-    {"id": "tribune", "name": "The Tribune", "tier": "REPORTED", "type": "rss", "url": "https://www.tribuneindia.com/rss/feed?catId=12"},
-    {"id": "raksha_anirveda", "name": "Raksha Anirveda", "tier": "REPORTED", "type": "rss", "url": "https://raksha-anirveda.com/feed/"},
-]
-
-DEFENCE_KEYWORDS = [
-    r"\bDRDO\b", r"\bHAL\b", r"\bTejas\b", r"\bAMCA\b", r"\bRafale\b",
-    r"\bBrahMos\b", r"\bAkash\b", r"\bQRSAM\b", r"\bAgni\b", r"\bPrithvi\b",
-    r"\bK-4\b", r"\bK-5\b", r"\bArihant\b", r"\bScorpene\b", r"\bProject 75\b",
-    r"\bINS\s+[A-Z][a-z]+", r"\bIAF\b", r"\bIndian Navy\b", r"\bIndian Army\b",
-    r"\bMoD\b", r"\bDAC\b", r"\bAoN\b", r"\bMDL\b", r"\bGRSE\b", r"\bBEL\b",
-    r"\bBDL\b", r"\bL&T Defence\b", r"\bGhatak\b", r"\bUttam\b", r"\bAESA\b",
-    r"\bsubmarines?\b", r"\bmissiles?\b", r"\bprocurement\b", r"\bdefenc?e\b",
-]
-KEYWORD_REGEX = re.compile("|".join(DEFENCE_KEYWORDS), re.IGNORECASE)
 
 HEADERS = {
     "User-Agent": (
         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
         "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
     )
+}
+
+# 1. Direct RSS & Official/Dedicated Defence Feeds
+SOURCES = [
+    {"id": "pib", "name": "PIB", "tier": "OFFICIAL", "type": "rss", "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3"},
+    {"id": "drdo", "name": "DRDO press archive", "tier": "OFFICIAL", "type": "html_drdo", "url": "https://www.drdo.gov.in/drdo/press-release"},
+    {"id": "et_defence", "name": "ET Defence", "tier": "REPORTED", "type": "rss", "url": "https://economictimes.indiatimes.com/news/defence/rssfeeds/49982493.cms"},
+    {"id": "theprint", "name": "ThePrint", "tier": "REPORTED", "type": "rss", "url": "https://theprint.in/category/defence/feed/"},
+    {"id": "raksha_anirveda", "name": "Raksha Anirveda", "tier": "REPORTED", "type": "rss", "url": "https://raksha-anirveda.com/feed/"},
+    {"id": "indian_express", "name": "Indian Express", "tier": "REPORTED", "type": "rss", "url": "https://indianexpress.com/section/india/feed/"},
+    {"id": "hindustan_times", "name": "Hindustan Times", "tier": "REPORTED", "type": "rss", "url": "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml"},
+    {"id": "india_today", "name": "India Today", "tier": "REPORTED", "type": "rss", "url": "https://www.indiatoday.in/rss/1206578"},
+    {"id": "toi", "name": "Times of India", "tier": "REPORTED", "type": "rss", "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128936835.cms"},
+    {"id": "tribune", "name": "The Tribune", "tier": "REPORTED", "type": "rss", "url": "https://www.tribuneindia.com/rss/feed?catId=12"},
+    {"id": "bharat_rakshak", "name": "Livefist Defence", "tier": "REPORTED", "type": "rss", "url": "https://www.livefistdefence.com/feed/"},
+]
+
+# 2. Google News RSS Catch-All (catches breaking news from sites without direct RSS:
+#    The Hindu, Janes, ANI, PTI, HAL, MDL, MoD, etc.)
+GNEWS_QUERIES = [
+    ("gnews_drdo", "DRDO OR HAL OR Tejas OR AMCA OR BrahMos India", "REPORTED"),
+    ("gnews_mod", "Ministry of Defence India DAC AoN procurement contract", "REPORTED"),
+    ("gnews_navy_iaf", "Indian Navy OR IAF OR Indian Army missile submarine radar", "REPORTED"),
+]
+
+DEFENCE_KEYWORDS = [
+    r"\bDRDO\b", r"\bHAL\b", r"\bTejas\b", r"\bAMCA\b", r"\bRafale\b",
+    r"\bBrahMos\b", r"\bAkash\b", r"\bQRSAM\b", r"\bAgni\b", r"\bPrithvi\b",
+    r"\bK-4\b", r"\bK-5\b", r"\bK-6\b", r"\bArihant\b", r"\bScorpene\b",
+    r"\bProject 75\b", r"\bINS\s+[A-Z][a-z]+", r"\bIAF\b", r"\bIndian Navy\b",
+    r"\bIndian Army\b", r"\bMoD\b", r"\bDAC\b", r"\bAoN\b", r"\bMDL\b",
+    r"\bGRSE\b", r"\bBEL\b", r"\bBDL\b", r"\bL&T\b", r"\bGhatak\b",
+    r"\bUttam\b", r"\bAESA\b", r"\bsubmarines?\b", r"\bmissiles?\b",
+    r"\bprocurement\b", r"\bdefenc?e\b", r"\bartillery\b", r"\bdrone\b",
+]
+KEYWORD_REGEX = re.compile("|".join(DEFENCE_KEYWORDS), re.IGNORECASE)
+
+DIRECT_PASS_IDS = {
+    "pib", "drdo", "et_defence", "theprint", "raksha_anirveda",
+    "bharat_rakshak", "gnews_drdo", "gnews_mod", "gnews_navy_iaf",
 }
 
 
@@ -62,7 +77,7 @@ def compute_fingerprint(title: str, url: str) -> str:
 
 
 def is_defence_relevant(text: str, source_id: str) -> bool:
-    if source_id in {"pib", "drdo", "et_defence", "theprint", "raksha_anirveda"}:
+    if source_id in DIRECT_PASS_IDS:
         return True
     return bool(KEYWORD_REGEX.search(text))
 
@@ -74,7 +89,7 @@ def fetch_rss_source(source: Dict) -> List[Dict]:
         resp.raise_for_status()
         feed = feedparser.parse(resp.content)
 
-        for entry in feed.entries[:25]:
+        for entry in feed.entries[:30]:
             title = entry.get("title", "").strip()
             link = entry.get("link", "").strip()
             summary = entry.get("summary", "").strip()
@@ -96,9 +111,46 @@ def fetch_rss_source(source: Dict) -> List[Dict]:
                 "fetched_at_ist": datetime.now(IST).strftime("%d %b %Y, %I:%M %p IST"),
                 "status": "review_queue",
             })
-        logger.info(f"[{source['name']}] Fetched {len(items)} relevant items.")
+        logger.info(f"[{source['name']}] Fetched {len(items)} items.")
     except Exception as exc:
-        logger.warning(f"[{source['name']}] Failed to sync: {exc}")
+        logger.warning(f"[{source['name']}] Failed: {exc}")
+    return items
+
+
+def fetch_drdo_html(source: Dict) -> List[Dict]:
+    """Scrapes latest press release links directly from DRDO's HTML archive."""
+    items = []
+    try:
+        resp = requests.get(source["url"], headers=HEADERS, timeout=25)
+        resp.raise_for_status()
+        soup = BeautifulSoup(resp.text, "html.parser")
+        seen = set()
+
+        for a in soup.select("a[href]"):
+            text = a.get_text(" ", strip=True)
+            href = a["href"].strip()
+            if len(text) < 25 or href in seen:
+                continue
+            if not ("press" in href.lower() or "pdf" in href.lower() or KEYWORD_REGEX.search(text)):
+                continue
+            full_url = urljoin(source["url"], href)
+            seen.add(href)
+            items.append({
+                "id": compute_fingerprint(text, full_url),
+                "title": text,
+                "url": full_url,
+                "publisher": source["name"],
+                "source_id": source["id"],
+                "verification": source["tier"],
+                "published_raw": datetime.now(IST).isoformat(),
+                "fetched_at_ist": datetime.now(IST).strftime("%d %b %Y, %I:%M %p IST"),
+                "status": "review_queue",
+            })
+            if len(items) >= 15:
+                break
+        logger.info(f"[{source['name']}] Scraped {len(items)} press releases.")
+    except Exception as exc:
+        logger.warning(f"[{source['name']}] HTML scrape failed: {exc}")
     return items
 
 
@@ -117,7 +169,7 @@ def save_json(path: Path, data) -> None:
 
 
 def main():
-    logger.info("Starting Defence Tracker India automated sync...")
+    logger.info("Starting Defence Tracker India full multi-source sync...")
     now_ist = datetime.now(IST).strftime("%d %b %Y, %I:%M %p IST")
 
     existing_data = load_json(OUTPUT_FILE, {"last_sync_ist": None, "records": []})
@@ -126,18 +178,34 @@ def main():
     new_records = []
     source_stats = {}
 
+    # Scan direct sources + DRDO HTML
     for src in SOURCES:
         if src["type"] == "rss":
             fetched = fetch_rss_source(src)
-            added = 0
-            for item in fetched:
-                if item["id"] not in seen_ids:
-                    seen_ids.add(item["id"])
-                    new_records.append(item)
-                    added += 1
-            source_stats[src["id"]] = {"status": "ok", "new_items": added}
+        elif src["type"] == "html_drdo":
+            fetched = fetch_drdo_html(src)
         else:
-            source_stats[src["id"]] = {"status": "manual_check_required", "new_items": 0}
+            fetched = []
+
+        added = 0
+        for item in fetched:
+            if item["id"] not in seen_ids:
+                seen_ids.add(item["id"])
+                new_records.append(item)
+                added += 1
+        source_stats[src["id"]] = {"status": "ok" if fetched else "empty_or_blocked", "new_items": added}
+
+    # Scan Google News RSS catch-all queries (covers The Hindu, ANI, PTI, Janes, HAL, etc.)
+    for qid, query, tier in GNEWS_QUERIES:
+        url = f"https://news.google.com/rss/search?q={quote_plus(query)}&hl=en-IN&gl=IN&ceid=IN:en"
+        fetched = fetch_rss_source({"id": qid, "name": "Google News (India)", "tier": tier, "url": url})
+        added = 0
+        for item in fetched:
+            if item["id"] not in seen_ids:
+                seen_ids.add(item["id"])
+                new_records.append(item)
+                added += 1
+        source_stats[qid] = {"status": "ok" if fetched else "empty_or_blocked", "new_items": added}
 
     merged_records = (new_records + existing_data.get("records", []))[:500]
 
@@ -151,7 +219,7 @@ def main():
 
     save_json(OUTPUT_FILE, output_payload)
     save_json(STATE_FILE, {"last_successful_sync_ist": now_ist, "source_health": source_stats})
-    logger.info(f"Sync complete! Added {len(new_records)} new items.")
+    logger.info(f"Sync complete! Added {len(new_records)} new items ({len(merged_records)} total).")
 
 
 if __name__ == "__main__":
