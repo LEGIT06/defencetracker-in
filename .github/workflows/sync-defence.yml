@@ -2,8 +2,13 @@ name: Sync Defence Sources
 
 on:
   schedule:
-    - cron: "0 */6 * * *" # Har 6 ghante mein automatic run
-  workflow_dispatch: # Manual "Run workflow" button ke liye
+    - cron: "0 */6 * * *" # Every 6 hours UTC (05:30, 11:30, 17:30, 23:30 IST)
+  workflow_dispatch: # Manual trigger from Actions tab
+
+# Prevents overlapping runs from corrupting git push
+concurrency:
+  group: sync-defence-sources
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -11,29 +16,72 @@ permissions:
 jobs:
   sync:
     runs-on: ubuntu-latest
+    timeout-minutes: 10 # Kills hung scrapers automatically
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 1 # Faster shallow clone
 
-      - name: Set up Python
+      - name: Set up Python 3.12 (with pip cache)
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+          cache: "pip"
 
       - name: Install dependencies
-        run: pip install -r requirements.txt
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
 
-      - name: Run sync script
-        run: python scripts/sync_sources.py
+      - name: Run sync script (with retry on transient network errors)
+        id: sync
+        run: |
+          for i in 1 2; do
+            if python scripts/sync_sources.py; then
+              exit 0
+            fi
+            echo "Attempt $i failed, retrying in 15s..."
+            sleep 15
+          done
+          exit 1
+
+      - name: Validate JSON output
+        run: |
+          python -c "import json; d=json.load(open('updates.json')); assert 'records' in d and isinstance(d['records'], list); print(f'Valid JSON: {len(d[\"records\"])} total records, {d.get(\"new_this_run\", 0)} new.')"
+
+      - name: Write run summary
+        if: always()
+        run: |
+          python - <<'EOF' >> "$GITHUB_STEP_SUMMARY"
+          import json, os
+          print("### Defence Tracker Sync Summary")
+          if not os.path.exists("updates.json"):
+              print("`updates.json` not found.")
+          else:
+              d = json.load(open("updates.json", encoding="utf-8"))
+              print(f"- **Last sync:** {d.get('last_sync_ist', 'N/A')}")
+              print(f"- **New items this run:** {d.get('new_this_run', 0)}")
+              print(f"- **Total queued records:** {d.get('total_records', 0)}")
+              print("\n| Source | Status | New Items |")
+              print("| :--- | :--- | ---: |")
+              for src, info in d.get("source_health", {}).items():
+                  print(f"| `{src}` | `{info.get('status')}` | {info.get('new_items', 0)} |")
+          EOF
 
       - name: Commit & push updated snapshot
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
+
           git add updates.json sync_state.json
           if git diff --staged --quiet; then
             echo "No new defence updates found."
-          else
-            git commit -m "chore: auto-sync defence sources [skip ci]"
-            git push
+            exit 0
           fi
+
+          # Pull latest changes if you pushed to main while the script was running
+          git pull --rebase --autostash origin main
+          git commit -m "chore: auto-sync defence sources [skip ci]"
+          git push
