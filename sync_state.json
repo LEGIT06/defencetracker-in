@@ -1,9 +1,9 @@
 {
-  "last_successful_sync_ist": "29 Dec 2026, 08:16 PM IST",
+  "last_successful_sync_ist": "30 Dec 2026, 04:47 AM IST",
   "source_health": {
     "pib": {
       "status": "ok",
-      "new_items": 20
+      "new_items": 10
     },
     "drdo": {
       "status": "empty_or_blocked",
@@ -15,23 +15,23 @@
     },
     "theprint": {
       "status": "ok",
-      "new_items": 1
+      "new_items": 4
     },
     "raksha_anirveda": {
       "status": "empty_or_blocked",
       "new_items": 0
     },
     "indian_express": {
-      "status": "ok",
-      "new_items": 1
+      "status": "empty_or_blocked",
+      "new_items": 0
     },
     "hindustan_times": {
-      "status": "empty_or_blocked",
-      "new_items": 0
+      "status": "ok",
+      "new_items": 2
     },
     "india_today": {
-      "status": "empty_or_blocked",
-      "new_items": 0
+      "status": "ok",
+      "new_items": 1
     },
     "toi": {
       "status": "ok",
@@ -47,7 +47,7 @@
     },
     "gnews_drdo": {
       "status": "ok",
-      "new_items": 11
+      "new_items": 14
     },
     "gnews_mod": {
       "status": "ok",
@@ -55,7 +55,7 @@
     },
     "gnews_navy_iaf": {
       "status": "ok",
-      "new_items": 2
+      "new_items": 1
     }
   }
 }

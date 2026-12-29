@@ -1,11 +1,11 @@
 {
-  "last_sync_ist": "29 Dec 2026, 08:16 PM IST",
-  "total_records": 187,
-  "new_this_run": 38,
+  "last_sync_ist": "30 Dec 2026, 04:47 AM IST",
+  "total_records": 222,
+  "new_this_run": 35,
   "source_health": {
     "pib": {
       "status": "ok",
-      "new_items": 20
+      "new_items": 10
     },
     "drdo": {
       "status": "empty_or_blocked",
@@ -17,23 +17,23 @@
     },
     "theprint": {
       "status": "ok",
-      "new_items": 1
+      "new_items": 4
     },
     "raksha_anirveda": {
       "status": "empty_or_blocked",
       "new_items": 0
     },
     "indian_express": {
-      "status": "ok",
-      "new_items": 1
+      "status": "empty_or_blocked",
+      "new_items": 0
     },
     "hindustan_times": {
-      "status": "empty_or_blocked",
-      "new_items": 0
+      "status": "ok",
+      "new_items": 2
     },
     "india_today": {
-      "status": "empty_or_blocked",
-      "new_items": 0
+      "status": "ok",
+      "new_items": 1
     },
     "toi": {
       "status": "ok",
@@ -49,7 +49,7 @@
     },
     "gnews_drdo": {
       "status": "ok",
-      "new_items": 11
+      "new_items": 14
     },
     "gnews_mod": {
       "status": "ok",
@@ -57,10 +57,395 @@
     },
     "gnews_navy_iaf": {
       "status": "ok",
-      "new_items": 2
+      "new_items": 1
     }
   },
   "records": [
+    {
+      "id": "2e978b071e947a4b",
+      "title": "भारत की राष्ट्रपति राउरकेला में बीजू पटनायक प्रौद्योगिकी विश्वविद्यालय के दीक्षांत समारोह में शामिल हुईं",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356811",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-30T04:47:19.107383+05:30",
+      "fetched_at_ist": "30 Dec 2026, 04:47 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "3d667cb9911dbd3b",
+      "title": "खान मंत्रालय ने जम्मू और कश्मीर में चूना पत्थर ब्लॉक नीलामी का तीसरा चरण शुरू किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356810",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-30T04:47:19.107498+05:30",
+      "fetched_at_ist": "30 Dec 2026, 04:47 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "17e20c114eba6890",
+      "title": "सीएक्यूएम के चेयरपर्सन ने सुवास संचालन समिति की बैठक की अध्यक्षता की; दिल्ली-एनसीआर में वायु गुणवत्ता सुधारने के लिए वैज्ञानिक ज्ञान को जमीनी स्तर पर प्रभावी कार्रवाई में बदलने का आह्वान किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356801",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-30T04:47:19.107530+05:30",
+      "fetched_at_ist": "30 Dec 2026, 04:47 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "168b3fd11b71df9b",
+      "title": "अटल पेंशन योजना ने 10 करोड़ से अधिक कुल नामांकन के साथ एक ऐतिहासिक मील का पत्थर हासिल किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356779",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-30T04:47:19.107581+05:30",
+      "fetched_at_ist": "30 Dec 2026, 04:47 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "fdfe56827490ae60",
+      "title": "मणिपुर के कामजोंग जिले में उग्रवादी हमले में सात लोगों की मौत और दो अन्य के घायल होने की खबर पर राष्ट्रीय मानवाधिकार आयोग (एनएचआरसी), भारत ने स्वतः संज्ञान लिया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356757",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-30T04:47:19.107606+05:30",
+      "fetched_at_ist": "30 Dec 2026, 04:47 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "e8ffa7078ee2dda1",
+      "title": "केंद्रीय मंत्री श्री मनोहर लाल ने प्रधानमंत्री आवास योजना–शहरी पर संसदीय परामर्शदात्री समिति की बैठक की अध्यक्षता की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356780",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-30T04:47:19.107650+05:30",
+      "fetched_at_ist": "30 Dec 2026, 04:47 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "e59f970a67032e2c",
+      "title": "एनआईएफटीईएम-कुंडली और बीकाजी फूड्स ने खाद्य प्रसंस्करण क्षेत्र में कौशल विकास एवं रोजगार के अवसरों को बढ़ावा देने के लिए साझेदारी की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356775",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-30T04:47:19.107716+05:30",
+      "fetched_at_ist": "30 Dec 2026, 04:47 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "93cec9a39a4bb0af",
+      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी द्वारा शुरू किए गए ‘अटल इनोवेशन मिशन’ ने देश की स्कूली शिक्षा प्रणाली को एक नई दिशा दी है; ‘अटल टिंकरिंग लैब्स’ ने बच्चों में नवाचार की ललक को प्रेरित किया है: डॉ. जितेंद्र सिंह",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356773",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-30T04:47:19.107738+05:30",
+      "fetched_at_ist": "30 Dec 2026, 04:47 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "bb90c3e8c6d7eac2",
+      "title": "संसद में राष्ट्रीय डोपिंग-रोधी (संशोधन) विधेयक 2026 पारित; डॉ. मनसुख मांडविया ने स्वच्छ खेलों के प्रति मोदी सरकार की प्रतिबद्धता दोहराई",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356747",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-30T04:47:19.107766+05:30",
+      "fetched_at_ist": "30 Dec 2026, 04:47 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "455c4969fb1984ac",
+      "title": "भारत में लगभग 50 करोड़ लोग गरीबी से बाहर आए; सड़क अवसंरचना से रोजगार, आर्थिक वृद्धि और समावेशी विकास को मिला बढ़ावा",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356760",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-30T04:47:19.107942+05:30",
+      "fetched_at_ist": "30 Dec 2026, 04:47 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "1dd1c8bd13fecf9f",
+      "title": "DRDO test-fires advanced Pinaka long-range guided rocket at Chandipur",
+      "url": "https://theprint.in/defence/drdo-test-fires-advanced-pinaka-long-range-guided-rocket-at-chandipur/3139633/",
+      "publisher": "ThePrint",
+      "source_id": "theprint",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 15:46:57 +0000",
+      "fetched_at_ist": "30 Dec 2026, 04:47 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "be46443ded21dd8e",
+      "title": "Bangladesh, Turkey ink deal for six T129 ATAK helicopters days after Chinese J-10CE jets pact",
+      "url": "https://theprint.in/defence/bangladesh-turkey-ink-deal-for-six-t129-atak-helicopters-days-after-chinese-j-10ce-jets-pact/3139521/",
+      "publisher": "ThePrint",
+      "source_id": "theprint",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 14:30:40 +0000",
+      "fetched_at_ist": "30 Dec 2026, 04:47 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "bbc3a3266a5a7cc1",
+      "title": "Hobby drones, old warheads: What Cuba’s arsenal really looks like",
+      "url": "https://theprint.in/defence/hobby-drones-old-warheads-what-cubas-arsenal-really-looks-like/3139416/",
+      "publisher": "ThePrint",
+      "source_id": "theprint",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 14:12:21 +0000",
+      "fetched_at_ist": "30 Dec 2026, 04:47 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "9b934480ae87e1ef",
+      "title": "New Reliance-Rolls-Royce company incorporated amid race to co-develop AMCA engine",
+      "url": "https://theprint.in/defence/new-reliance-rolls-royce-company-was-incorporated-weeks-before-amca-engine-complex-pitch/3138641/",
+      "publisher": "ThePrint",
+      "source_id": "theprint",
+      "verification": "REPORTED",
+      "published_raw": "Mon, 28 Dec 2026 15:48:29 +0000",
+      "fetched_at_ist": "30 Dec 2026, 04:47 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "9eb7ad42b242e133",
+      "title": "DRDO test-fires advanced version of Pinaka long-range guided rocket; MoD calls it major milestone",
+      "url": "https://www.hindustantimes.com/india-news/drdo-test-fires-advanced-version-of-pinaka-long-range-guided-rocket-mod-calls-it-major-milestone-101798573112345.html",
+      "publisher": "Hindustan Times",
+      "source_id": "hindustan_times",
+      "verification": "REPORTED",
+      "published_raw": "Wed, 30 Dec 2026 01:08:31 +0530",
+      "fetched_at_ist": "30 Dec 2026, 04:47 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "ffe6e9d1732a7818",
+      "title": "From airlifting stranded civilians to dropping supplies: IAF bolsters rescue efforts as avalanches cut off parts of Kashmir, Ladakh",
+      "url": "https://www.hindustantimes.com/india-news/from-airlifting-stranded-civilians-to-dropping-supplies-iaf-bolsters-rescue-efforts-as-avalanches-cut-off-parts-of-kashmir-ladakh-101798560008918.html",
+      "publisher": "Hindustan Times",
+      "source_id": "hindustan_times",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 22:20:30 +0530",
+      "fetched_at_ist": "30 Dec 2026, 04:47 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "d730759e82af6f0e",
+      "title": "DRDO tests advanced Pinaka rocket capable of hitting targets at longer ranges",
+      "url": "https://www.indiatoday.in/india/story/drdo-pinaka-long-range-guided-rocket-test-chandipur-3071270-2026-12-30?utm_source=rss",
+      "publisher": "India Today",
+      "source_id": "india_today",
+      "verification": "REPORTED",
+      "published_raw": "Wed, 30 Dec 2026 00:02:56 +0530",
+      "fetched_at_ist": "30 Dec 2026, 04:47 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "99d72d3615ef3603",
+      "title": "Packing a punch: DRDO’s long-range Pinaka hits target at 120km range at Chandipur test range",
+      "url": "https://timesofindia.indiatimes.com/india/packing-a-punch-drdos-long-range-pinaka-hits-target-at-120km-range-at-chandipur-test-range/articleshow/137146494.cms",
+      "publisher": "Times of India",
+      "source_id": "toi",
+      "verification": "REPORTED",
+      "published_raw": "2026-12-29T22:04:19+05:30",
+      "fetched_at_ist": "30 Dec 2026, 04:47 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "3193ec5002864ce1",
+      "title": "IAF &amp; Army intensify rescue &amp; relief ops in avalanche-hit Ladakh, airlift 6 critically injured people",
+      "url": "https://timesofindia.indiatimes.com/india/iaf-army-intensify-rescue-relief-ops-in-avalanche-hit-ladakh-airlift-6-critically-injured-people/articleshow/137144595.cms",
+      "publisher": "Times of India",
+      "source_id": "toi",
+      "verification": "REPORTED",
+      "published_raw": "2026-12-29T20:39:43+05:30",
+      "fetched_at_ist": "30 Dec 2026, 04:47 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "66839915b71a43b4",
+      "title": "DRDO successfully tests advanced long-range Pinaka rocket - The New Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSzRKZENiT2ZMdy1ZLTdsdFhPOUNETWRncHY3QU9nYWxWaE5TN0VXNzBpSjAzbVZWeERIYTJzdVdJUFlCRm5Qa0pZM0NRU04zd2xyWVVzZVNEM0JtNGRLUVV4V19ZVWRXRlctVG1rdnVJeWVkaE83NFZqQS0tTnlGZmhwSE0yM1ZkNW0ydlVjUC1iWWdzZ0tzZWdNT3EyNk5Kem9Zc2FTYzBqVkxx0gG6AUFVX3lxTE1EZnd4NzJpVGRzWDRRTGk5NFJVSU94Y3ZHTjdRRVR3c09sTjAzX0Z5U2RLd2ZvLUFOdFJ1Rm5XWDduTloxSnNkVHdWTEJOVTNOWHVlbWl2Q0RZNzVtOW01UWVkbHRib19aMmFWaURKcHZhVDFWaV81ZHMycmM0akt2N2p0RHNTY0VLTXBKaFlmYllRWjVxTnZzS3VmUUNoN1MwTFpTaWpGS2x3WTQxeWRCTzFuWmdLZGc2dw?oc=5",
+      "publisher": "Google News (India)",
+      "source_id": "gnews_drdo",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 18:39:14 GMT",
+      "fetched_at_ist": "30 Dec 2026, 04:47 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "27ad5045da266b0e",
+      "title": "DRDO tests advanced Pinaka long-range rocket at Chandipur - India Sentinels",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOTBVQnBWTXVtVkRqUTlJbWxSWlpHVDNGZ1BodUF0SVRGd29vUDVFVlIweUJNREk0ZHlzd2JFV0drS2wwTzBYcjIxWTFXNW9EZmpKYVJQSTdTLXprUEJOdlUxTzVpUGdWZ3NtTDJHTWpHaEdyeTJ5SzBBSngxM2pIRWVEdUNWWEhzX0hzbjFMNGI4WFdKTFQxNjBPNjhJRTRjV1RRMi04VHd5Smo1ZzliVDd5UTVJQQ?oc=5",
+      "publisher": "Google News (India)",
+      "source_id": "gnews_drdo",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 14:46:21 GMT",
+      "fetched_at_ist": "30 Dec 2026, 04:47 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "afc256614bf12515",
+      "title": "DRDO conducts successful deep dive trials of High Endurance Autonomous Underwater Vehicle - Press Information Bureau",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Tb3lQbmlVTEluU1VxdFZCS2NZVGJsMzdWMGpKUUpvdW9ITnlJdF9CYWkyZHl5dmxMZ2Y3dF8zS0R6NzBNTTdQZkJXRC1Ua3phOU9HX1ZfVC1GelliNkNYeWJtTm90V3lF?oc=5",
+      "publisher": "Google News (India)",
+      "source_id": "gnews_drdo",
+      "verification": "REPORTED",
+      "published_raw": "Fri, 25 Dec 2026 06:52:00 GMT",
+      "fetched_at_ist": "30 Dec 2026, 04:47 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "37aa57581588cf14",
+      "title": "DRDO tests advanced Pinaka rocket capable of hitting targets at longer ranges - India Today",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVkRoWjNDR2VFaElTUkI5MjgyeGl5ZGZabEZsQnFmSHBHTmRVNFNQcGxfeC1WQTh5X2pTVWJhWlNEeEswRE1yUDM3c3pfTjJxaEw1T19IZFZPNFJmSWZPZUlfUWl6d2FPTWFBTTVPQlM4b0dPWUtINS1FZGNxZ1FIZnlYRWFXaVB3S2g5dTRjWi00MU5UUmZQWXNWVnFpZXo0dkFXb3ROTzh2Y0950gGyAUFVX3lxTE9ndl9sZGVSMkpJU3VaUWdKdndodTJwUmtzeElxSEVWTFJ6ZlBRZXVJajliREpPZnlhRU9vS1EydlcwUXc3U21rTXpUSGpabXdheHpILXl4T2xKbUJZMUlHQWM0c0pVTWFEVmhyTmp4bmI0UFBOZUg0Z1NtVXRwdll4RDRCOUpVRVNGNDBTM0VESGZWVmg0aDM3bWlnOUhCWXBNcXpZTnVyUmpKRGtUTVJGNFE?oc=5",
+      "publisher": "Google News (India)",
+      "source_id": "gnews_drdo",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 18:32:56 GMT",
+      "fetched_at_ist": "30 Dec 2026, 04:47 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "bf7d765f55ef05b7",
+      "title": "DRDO flight-tests advanced Pinaka long range guided rocket, meets army PSQR - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQZ2xKZV82WXk3V1huNW5OR3NPWjNSWXBiZ1BHQ3djQWdDdWxTREh5cEtBbV9lOWg1aHpfblVqampjbmZraGFBdTd6WUpGbWQwV0M4NExpYkxucU1RMnlTcTcySEhNTEJweEw3UG83Zng4c2VhVnJtUjhnTVV3RzZuc3poTmFoRXZlRUpaVHRRT1JLS1Uxb1p1NHlzOS1oLVF3VE0tQ0xUMWVzX3d3Q1p5emxKNV9rQk1oZjYxSGx2QnpVTGNOZjNhQkZqR09BVjVrek5KdGhZQUNJZEVxRDlKT0E5OUdqTkNuejdBU1FXUVZ4MzM3dlZ6Z1llY9IBgAJBVV95cUxPZ3JyS2x1bEI0cm1aTjhON0pKb2ZNT21xbm1jRDJnbVZGZDYxXzJveV9YUVlIck5xdkRIVkExZ0M1U2pObUxJb0pkdVRxUWhzUWhKcVhXbmExRTM4amFfRkUwTnpsWDljVzdxTS1fa2ZHY3NOMTJvTm1GM2VHYzl0blJ3X1FDYlpmU2lDb1dHT01yc3QwT0pmTm01UE9BS29aOXRVZnFqS2thWXB6NkJnUXV5amZ4NWxNZEd4UGxxQW1CZmE0WTZ2UzZhMjhQNnZtOGx2MnhrUGt5aGVZdzN2UGQ3Yng5OVJhTDFodVdGTjRBUlQwTHo1bnZ2dXJ6OE9C?oc=5",
+      "publisher": "Google News (India)",
+      "source_id": "gnews_drdo",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 16:06:23 GMT",
+      "fetched_at_ist": "30 Dec 2026, 04:47 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "95d97289bba03040",
+      "title": "DRDO test-fires advanced Pinaka long-range guided rocket at Chandipur - ThePrint",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVEpKSDdJa21yS3RDZUdMM29tNmRZXy1qd254OHAwalR0T1lzdnlTay1Ed0Z3dUVrNjZEZEFRbkh1dXp4WWhwd0NQNlhPTzBlU1ZhcTUxUkVTX3I1bmhTSVY0SmZkRXE5QUItU3dNVFdBSGh2WTVSUUx1MXdUYnlVU0hvNEF3YTBUdnFmNFZvZVVFejFJN29qaFhEYmJjOW5ZdmM4MHVQN2NGQdIBrwFBVV95cUxNOGhLNkI1QWVCa1ZVWERHa3h3UDA1UlRONFN0YThBeHVHbnd4blpSLVB6R05oT1Nib3V3WmdiTk9uaTNXSnBCbkJxMGFwYUFxdXZvTzN6b1RZOTgtUU81dEM2Wm5iZjJ5OGRIWV9iUGVKaVhjYWlyekdiUzlKLXZSY2duRlJ4MktzLXBDWTh5SnlmVDc5TkhHZXNBV2czb0VrcDBFZTNHSElEWFhIVlZV?oc=5",
+      "publisher": "Google News (India)",
+      "source_id": "gnews_drdo",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 15:16:57 GMT",
+      "fetched_at_ist": "30 Dec 2026, 04:47 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "7f6631ebeec41eb6",
+      "title": "DRDO test-fires advanced version of Pinaka long-range guided rocket; MoD calls it major milestone | India News - Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOY2diX3ctbTJnMElWZl9wUXlFbndoanRoVWVzMnNUY242VGFibWNiMDgtbW5yRWE5LWEwdHkzS3J2T2RuRGpkQ3BNRzEyV3JUWXFPdFVsb1ZfeEFYLVpldFhmNUlfRk9QNkZkaEduYmdYbHlxYVRKV3FVU1RMZ0lCSG1IZkl6ZEZFWGNpcDYzTDZDWTI2SDYwMExXYTRxSTJFQmc1UFRxWldlNmFfV2VrMG50cEZsaGtPMEhrdnliTGRCdnpIVTJwZ01GNzJHWFdjSndzSHVxOHpNNFJuZEFweFJUeFFaM0U0Z3M0M1pXRznSAfYBQVVfeXFMTzhkN0JCY0VpYzItVkJTZEZzYjNYbV95dmhYWEpKVnF3bUpwWDk3UElGTl90YUdUd2p2SXA3RFRFRm9EUXp0dVlZNDZKWGRNM3Y1Z1JPUHVXalNTZGtuSG5sSE11TlgxOXRzdWJkTlAzYVlvTXAzNWRoVk1fM18xYVN6NGRiZFlWaXd4SE9sLUI3RmYtcEkxbk14NTNDUUFjT3FQQ3FsT3pnbVhOeEYzOWtWek5Jd1lqN3dHMEdyamx2b3dPWlJ4S29lN2FSNU51cWFWLXBXWUVFNDFpa0w0cHZzRFFnR20xbGtySU5acHp4REt5dHJB?oc=5",
+      "publisher": "Google News (India)",
+      "source_id": "gnews_drdo",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 19:38:31 GMT",
+      "fetched_at_ist": "30 Dec 2026, 04:47 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "e57c4747ef216319",
+      "title": "Rafale, AMCA, S-400, BrahMos: How Strong Did India Get in 2026? - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdU9QaVhDRUppVEl4YjB3Vnh5U294Mmd2X0s3ZjhLQ2ZNX0FzY0RJVE9yTjRjQzRNYVFlUnpIaU9lMVdjNWxvVkhDS2xNX3Q5b3cyQ09aVjc2YkR0Z0FaZVJ4S193WV9fMEhqSmg5alJFTEgtNkhTcHhqdmgtOGdKMXV1NER1SWVzUkVPZU5MNXNJVUt6V0k0YXNxUU1tQllLcXYyaHlIZUloU0FsZUgxbzkxb0JmQVdQNC00QWZoelJpanBQQmxoWGEyRFBvbDNWcnfSAdcBQVVfeXFMTUVnQjJ3dzZaNzlwVkYwRW5UQlNYamh1OGpRcXhqSzZxdnBwVDVxTTlHbFpkM1pxTU1CNnA4bVpmcTdSTHB5VW5HXzdTQVVYVmJHdkxLaU5jRnJYR2pLWmMzVFdwVUY4UjQySmw3cGJwU1MzR1VIWGV5ZHFRT1NxTTRsOVhfSzgzLXNsWXd3RUc0QWROX3pxeDU0TVVwNDMxcWp5Q2doSWk4aVpxamFqRUo1OWtMMUFSczY2LWdqWFBwd0JYa0N5dWc0UFBYY2lGUDFJMHlzNW8?oc=5",
+      "publisher": "Google News (India)",
+      "source_id": "gnews_drdo",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 14:39:00 GMT",
+      "fetched_at_ist": "30 Dec 2026, 04:47 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "e3b841dd47b8bebb",
+      "title": "India's BIG Defence Power Play In 2026: From Record Exports To Rafale, AMCA, S-400, BrahMos Deals - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPc1U1Nko3RnhRTXZkNGtfMVgzaUtDLXNqWjJIWkZEa05aRy1VMVRrU0x0RlZyZ1Bxa1VxV3BuSnp4cGJ4TEpzaXRjYzZza0VnbTJuM0tRenRueWZrZXZOSTY3TFo5YXZSNHBrUEpRbDJfUTIwMHBGTUpxcVdGWENmT2NxbW45WU1DNURiYnVmNlNNckM5MHhUV1lvd2haMEhsVkxpRDNzTUZrdGFwRXBCY3hMRHh2M2VtUW0xWHl2emF6NDhJaGxxbzNGOWw4LUdia3ByeW5pdGVYY2E1UTJEbWV3NGcwd0hlN1l4YTdXbHc2c3hvdVEwakxBTlhhdWPSAYQCQVVfeXFMTXZta0NPd3lXbE5QZWVyUVNsS1QzSGl4UG5Hd1YyaXRERU5BSVpoLVRCSlA5ck1PRUh3NXBoUFViNW1RR0JRVGx1MGEwVVVHcXhGWVFXeUNCUU5hcFFXY1NvbkFfQ1lNT2pvWXp4b3hJcWlaaDJRdS1uUmIydTRXeVlGS0x5Mk5zWU1OWXAwTENCcFlwMUpETW1lWlM5Z0xVTnJpbXhpUFVIemlGclZHUE55TjhRMGxHSmZlcV9kbnBwcTdjMVFVT0dtb1B3dzB4ZFRUVVlsR3VOcU1BUHJWNnJQVUdTRDZ6Tl93aE5DcUxkTmNFU0RFU1JicWZDVXpheU9mcGQ?oc=5",
+      "publisher": "Google News (India)",
+      "source_id": "gnews_drdo",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 18:19:00 GMT",
+      "fetched_at_ist": "30 Dec 2026, 04:47 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "460c660e36b5556e",
+      "title": "Packing a punch: DRDO’s long-range Pinaka hits target at 120km range at Chandipur test range - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaVdlNk5XTEJKMjI0b2FlYk1YeUZNbWc2NGhqTS1leFhON21Zd0FNLU4tVHAtU3EtUzFRNHRyUHdHNWoxbFVNS2Z3cFdHWjMxcl9JMEFlNnMtVUE3X3FfZzllOXBVQWtQalBIQUgxYTk1VXVYQUt5bnl0aFBZbzdLaGRKQlpFY3dWOEEyb3NfV3RleEY2NnJ3ZnZKbnI3NlJGRUZGRW15cHZTR0lZVEdsZnlnOFprQldwY0lraW1BTkpYWENDelVFRHo4cnhmd2xxUmQ1X3dTUTB3VFJNZlk2cnl1SXR1U0MtVWtVNTBnRdIB9AFBVV95cUxQRVo0UnM4RVYtMk5pMHQtQWdZOHFvRXkxVVZuM3lXTjN3SllrNFRKYUc1MWlDaHdqREpxUzJrdkhwQ21teWFKdUtFMW1WbGZJTl9Ud1hYZkJOUUxwWlljSHBZN3A1VUdEUmpTd0RUTlFSZm5hczBRb2VPclN6enV5WXZaRGl1ejNmZlFZZGtMamlmSTNaM3pPbHo3RVRpcnVCRFpfUHpmdGpuNGllendKY19STXVveEVfd0tlc2pHakZhbmV2X3pLNnRGX1pFc3JUa2lmNFpIWG5KelRIQ3lLWG03Z2gxak53bnZja01RTDBQVGI3?oc=5",
+      "publisher": "Google News (India)",
+      "source_id": "gnews_drdo",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 16:34:00 GMT",
+      "fetched_at_ist": "30 Dec 2026, 04:47 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "2e898ca5cd81fa6c",
+      "title": "DRDO’s 120-km Pinaka long-range guided rocket successfully tested - The Tribune",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeHVzRXJ1RnlGUURvTnFZa0xLWEpobGNWVkFTMmFUTjk4LVNSaTVubU9uMXA3cF90VDN3X1lVLTgyeFBTQzhid3BpR1d6WEhCU2pGZERmOUtVN1Q2YmdsN2diSkJkX1lMbGFXdW5UQU9aNmVYaS11V1lCUGdjV1JYSzRrLUtrMlNXZnVuM0Q3Skx2YUZkcS1EVG5weDZsckstbWlmQTBDT2czTWvSAa8BQVVfeXFMTjI1UzMtaVdRb24tdGdnMmtYTzJCY2Z6Tjl2bjVrR2ttWTNOQm1VVVlkS3dSNHlpSzdpRm1VMWgxZkI1SjlDSUZmT2ZLUlFvWkxCbHNIR00zS1dPMzBtU3Z6QWZTOTEtYjBzalZUY0Z0Nnh1cUFubGVWZ2l2Z2FWR3ZURlJlbHQtcmNEX2dzcUxHTzdFRzBFc29UZzFpam4xaDNoTFpkeFZIdmFHbUo2SQ?oc=5",
+      "publisher": "Google News (India)",
+      "source_id": "gnews_drdo",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 15:10:59 GMT",
+      "fetched_at_ist": "30 Dec 2026, 04:47 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "731ca08860601591",
+      "title": "DRDO Successfully Flight Tests Advanced Pinaka Long Range Guided Rocket - https://www.newsage.in/",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrQXdUcHkyZU4zZ2lhcEN0QVhiQ2pYLXFzd2hzQlpQbkZpdFJvUVBRVHZMWHlrRE1yM2dRVXpqRUdVNFlpMXJkXzJHSzBVZGh1cjNBbXNmaExjeDlrRWNVaE1QLUVJLXY0Vm9wbHgwdUs3R0IzSVE?oc=5",
+      "publisher": "Google News (India)",
+      "source_id": "gnews_drdo",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 16:18:17 GMT",
+      "fetched_at_ist": "30 Dec 2026, 04:47 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "84f101dd5824b3ee",
+      "title": "DRDO successfully tests advanced Pinaka long-range guided rocket, Rajnath Singh hails feat - Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPd0Yyd19pdUZ1TlJtOVZUQ3Y4aU1XUVlydVpucVJVbWZTN01lTG43c3RObDBncEw4TkR1U2h2M3E1Q1hEZENGVmVJaVA2eW82X0l6M2ZBN3ViV05wQUJBREp0WEhEYnBuYlRyRy1SOTl2Yk9uMk91TUxWYkpPYkFZWjNES1NxNjFOblpRdkdBZlRySmcwUS1fTFZUQ3JtOC03RjVvTkFkZmZKUGVEMlRnVHhKWEExaGVQTHdwNHNiYVBlVmd3LWxRY2xRYkZrSXZLNnBneHF1V2pNZFnSAeABQVVfeXFMT2NpX3JHaFY0UHhFZHB6Q2JhUkcyWXp2Mmh4bFJ2YkxXM3hvSDhNR3diWE1pOVBaM252bXFtbmV6blZaWlVJdUJUeTVzajdQd3Y1N0VfRFVrSzJLeWNzYk0zeGVMTF9oWE9OUWJtb24wcHY0QU4wUzlMcENYeGlMRE5pMFkxYzAzYXFZWjk4YktXQ00zLXNuU1Iwc1BjNGQ1N3didDhUYU1tNTNZMkctT2NybjNRZWdXV3pvRzlzZUhLeXFBbk1yUFpNbTJlRG1URzVYT0tDNG5IejNyQXBvVko?oc=5",
+      "publisher": "Google News (India)",
+      "source_id": "gnews_drdo",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 15:03:14 GMT",
+      "fetched_at_ist": "30 Dec 2026, 04:47 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "73bcba30b4f65b35",
+      "title": "DRDO’s Pinaka long-range rocket meets Indian Army requirements - The News Mill",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa3NqaHlYeXFDYUxMTllYY0tmZHdzR0pmQkZfS1V2MHl0NFB5WWxBNUdrbkMya3VFeTlJNzBrSWtYTzAyX05ubTIxQ2U5Yk9jaUx4S2ZOSjdoM1R2Tmo0LUxPaG1rMjNEQjRLS1dIdUVlWF8zci1Ca1UtMWF5YkZ3OEhOdGRZS1VkR3pfQS1KM2JFVzY1c3hBcDh3?oc=5",
+      "publisher": "Google News (India)",
+      "source_id": "gnews_drdo",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 15:32:34 GMT",
+      "fetched_at_ist": "30 Dec 2026, 04:47 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "fd38fd43aca5f81c",
+      "title": "114 Rafale deal cleared: India’s biggest defence buy moves forward ahead of Macron visit - The Financial Express",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQc0hLQzdpV0hkeGhkb0syZm5sYVhqT1VJaUtSejR4MlVqd3dsMEVzYlZkMDZVSGtfTnhNX3BMdTJ2UXpHeWhzZDdobVlMaFVCekdZS3dsREJrSndOVW9jYWEwOTJLOF9kSThCTjl3d0I1TGN2V3pyZUlUWXZYQXJXVXVNYU5oOGpETDk5blBkRVJ2d3VhTlVZMG1oRUFpNHFmdUdXYlNLREVFNmQwRXNoWjBzQ0g1TW9OczRyUkRVd0UzZ0R3TXBLakcyUHdiZFliZkUtaUFR0gHcAUFVX3lxTE94VFRBMHV1M3hGclhsaHp6eWxJU2l4Q0R4Z0VJN2NDNHpvN0V1cmMtSFIzaU1SWjQxRDgwUFlvSGh5MkVLNTFZREdfM3Z4T3E0eVlTVThWSHpSUmtRMzRJNXBJNW1BUEpYVWhuMjFRZnQ4RG12cE4tM09JbUNPYkhqUkowVkJabk5ROGEwRkJyMGlIYnlvWmtLZnVuQ0FVcnN0WHpxQ3JEUUNfdWN2cGRYYkpmSVJ6dm9NUnh3U3JQSUdYTjFxV2FaYmlkVlphZHlVc1N1TjlzcWV0Nmg?oc=5",
+      "publisher": "Google News (India)",
+      "source_id": "gnews_mod",
+      "verification": "REPORTED",
+      "published_raw": "Thu, 12 Feb 2026 08:00:00 GMT",
+      "fetched_at_ist": "30 Dec 2026, 04:47 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "0346d3b2127531c5",
+      "title": "India’s Modernisation Challenge - Asian Military Review",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSXpPeVlpRnR2ZFVnUE53TlBVSm4xM3BoVHhmQnVXR1RGdFhsSDl6bGZhLWlsQ0FMSFB4aXdVa0FSWWx3T3Fhb01hWXZQVmpGeVVOS0dOYmRWSE9ROUhPZ0pCb3NSeUEzR3FKT3JvT05QZFJ3cU5RbkV6SjBHa2lPRg?oc=5",
+      "publisher": "Google News (India)",
+      "source_id": "gnews_navy_iaf",
+      "verification": "REPORTED",
+      "published_raw": "Wed, 13 Mar 2019 07:00:00 GMT",
+      "fetched_at_ist": "30 Dec 2026, 04:47 AM IST",
+      "status": "review_queue"
+    },
     {
       "id": "5413b1c3d7ac1789",
       "title": "लोक सभा अध्यक्ष ने श्री के. आर. मलकानी की स्मृति में स्मारक डाक टिकट जारी किया",
