@@ -1,11 +1,11 @@
 {
-  "last_sync_ist": "29 Dec 2026, 07:08 AM IST",
-  "total_records": 149,
-  "new_this_run": 129,
+  "last_sync_ist": "29 Dec 2026, 08:16 PM IST",
+  "total_records": 187,
+  "new_this_run": 38,
   "source_health": {
     "pib": {
       "status": "ok",
-      "new_items": 9
+      "new_items": 20
     },
     "drdo": {
       "status": "empty_or_blocked",
@@ -17,15 +17,15 @@
     },
     "theprint": {
       "status": "ok",
-      "new_items": 20
+      "new_items": 1
     },
     "raksha_anirveda": {
       "status": "empty_or_blocked",
       "new_items": 0
     },
     "indian_express": {
-      "status": "empty_or_blocked",
-      "new_items": 0
+      "status": "ok",
+      "new_items": 1
     },
     "hindustan_times": {
       "status": "empty_or_blocked",
@@ -36,8 +36,8 @@
       "new_items": 0
     },
     "toi": {
-      "status": "empty_or_blocked",
-      "new_items": 0
+      "status": "ok",
+      "new_items": 2
     },
     "tribune": {
       "status": "empty_or_blocked",
@@ -45,22 +45,440 @@
     },
     "bharat_rakshak": {
       "status": "ok",
-      "new_items": 10
+      "new_items": 0
     },
     "gnews_drdo": {
       "status": "ok",
-      "new_items": 30
+      "new_items": 11
     },
     "gnews_mod": {
       "status": "ok",
-      "new_items": 30
+      "new_items": 1
     },
     "gnews_navy_iaf": {
       "status": "ok",
-      "new_items": 30
+      "new_items": 2
     }
   },
   "records": [
+    {
+      "id": "5413b1c3d7ac1789",
+      "title": "लोक सभा अध्यक्ष ने श्री के. आर. मलकानी की स्मृति में स्मारक डाक टिकट जारी किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356695",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-29T20:16:42.811914+05:30",
+      "fetched_at_ist": "29 Dec 2026, 08:16 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "0ceeadbf458638c5",
+      "title": "वीबी-जी राम-जी के लिए अनिवार्य निधि",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356730",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-29T20:16:42.812018+05:30",
+      "fetched_at_ist": "29 Dec 2026, 08:16 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "4d6b27842836a255",
+      "title": "वीबी-जी राम जी का प्रभाव",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356729",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-29T20:16:42.812043+05:30",
+      "fetched_at_ist": "29 Dec 2026, 08:16 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "0d2f699e17b52541",
+      "title": "वीबी-जी राम जी के अंतर्गत संपर्क सड़कें",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356727",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-29T20:16:42.812061+05:30",
+      "fetched_at_ist": "29 Dec 2026, 08:16 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "cc04424ec80488fd",
+      "title": "ग्रामीण अवसंरचना को सुदृढ़ करना",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356726",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-29T20:16:42.812077+05:30",
+      "fetched_at_ist": "29 Dec 2026, 08:16 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "13435ec7769cbe0b",
+      "title": "सामाजिक न्याय एवं अधिकारिता मंत्रालय ने वरिष्ठ नागरिकों की देखभाल की बढ़ती मांग को पूरा करने के लिए बुजुर्गों की देखभाल वाली पारिस्थितिकी तंत्र को मजबूत किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356732",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-29T20:16:42.812091+05:30",
+      "fetched_at_ist": "29 Dec 2026, 08:16 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "9f32949cf6f40725",
+      "title": "वीबी-जी राम जी के अंतर्गत शामिल अतिरिक्त कार्य",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356723",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-29T20:16:42.812115+05:30",
+      "fetched_at_ist": "29 Dec 2026, 08:16 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "68c6a133f303cc3f",
+      "title": "राष्ट्रीय सरस मेला",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356722",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-29T20:16:42.812133+05:30",
+      "fetched_at_ist": "29 Dec 2026, 08:16 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "de066db0d629f98a",
+      "title": "बुनकरों, कारीगरों और किसानों की आय में सुधार आर्थिक सशक्तिकरण की कुंजी: श्री गिरिराज सिंह",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356697",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-29T20:16:42.812146+05:30",
+      "fetched_at_ist": "29 Dec 2026, 08:16 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "957787033bd9debe",
+      "title": "भारतीय व्यवसायों को बाजार तक पहुँच के अवसरों का लाभ उठाने में सहायता के लिए एफटीए उपयोग पुस्तिका का शुभारंभ",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356728",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-29T20:16:42.812162+05:30",
+      "fetched_at_ist": "29 Dec 2026, 08:16 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "dbc4d4091476a33c",
+      "title": "प्रधानमंत्री ने अर्थशास्त्री श्रीमती शमिका रवि की पुस्तक प्राप्त होने पर प्रसन्नता व्यक्त की, विधायी निकायों में महिला आरक्षण के साकार होने के संदर्भ में इसकी प्रासंगिकता बताई",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356644",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-29T20:16:42.812179+05:30",
+      "fetched_at_ist": "29 Dec 2026, 08:16 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "a8b545afe7f97f4c",
+      "title": "पिछले तीन खेती के मौसम में ओडिशा में खाद की कोई कमी नहीं रही: श्रीमती अनुप्रिया पटेल",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356690",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-29T20:16:42.812199+05:30",
+      "fetched_at_ist": "29 Dec 2026, 08:16 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "ea3119f02685d77e",
+      "title": "असम में घटिया उर्वरकों के विरुद्ध सख्त कार्रवाई और मृदा-अनुकूल कृषि पद्धतियों को बढ़ावा: श्रीमती अनुप्रिया पटेल",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356698",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-29T20:16:42.812216+05:30",
+      "fetched_at_ist": "29 Dec 2026, 08:16 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "84bca8942874e59f",
+      "title": "भारत की राष्‍ट्रपति ने देहरादून में राष्‍ट्रपति उद्यान का उद्घाटन किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356597",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-29T20:16:42.812234+05:30",
+      "fetched_at_ist": "29 Dec 2026, 08:16 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "9a2830a23bc40aab",
+      "title": "आईसीएआर के प्रथम वर्ष के अध्ययनों में नैनो उर्वरकों के साथ पारंपरिक नाइट्रोजन और फॉस्फोरस के उपयोग में कमी की संभावना: श्री जगत प्रकाश नड्डा",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356649",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-29T20:16:42.812250+05:30",
+      "fetched_at_ist": "29 Dec 2026, 08:16 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "a76a90ce9be95190",
+      "title": "खाद उत्पादन में आत्मनिर्भरता को बढ़ावा देने के लिए सरकार ने एनआईपी-2012 एनयूपी-2015 और एनआईपीयू-2026 रुपये की योजनाएं शुरू की हैं: केंद्रीय राज्य मंत्री श्रीमती अनुप्रिया पटेल",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356661",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-29T20:16:42.812269+05:30",
+      "fetched_at_ist": "29 Dec 2026, 08:16 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "b1bdcb65b74f7eb1",
+      "title": "रेल मंत्रालय और नीति आयोग ने आर्थिक विकास को बढ़ावा देने के लिए रेलवे विरासत को एक माध्यम के रूप में उपयोग करने हेतु आशय वक्तव्य पर हस्ताक्षर किए",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356720",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-29T20:16:42.812290+05:30",
+      "fetched_at_ist": "29 Dec 2026, 08:16 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "0b14dee7dd1772c8",
+      "title": "खाद्य और सार्वजनिक वितरण विभाग ने थोक उपभोक्ताओं के लिए चीनी स्टॉक रखने की सीमा बढ़ाई; आयातित चीनी के लिए दी गई छूट",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356666",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-29T20:16:42.812310+05:30",
+      "fetched_at_ist": "29 Dec 2026, 08:16 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "d9847f07b856a4d9",
+      "title": "एनएचडीपी योजनाएं",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356740",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-29T20:16:42.812328+05:30",
+      "fetched_at_ist": "29 Dec 2026, 08:16 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "49ddcbd3a7efbe51",
+      "title": "कपास की कमी",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356700",
+      "publisher": "PIB",
+      "source_id": "pib",
+      "verification": "OFFICIAL",
+      "published_raw": "2026-12-29T20:16:42.812340+05:30",
+      "fetched_at_ist": "29 Dec 2026, 08:16 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "614bc5e16abc1996",
+      "title": "Sagar Defence to supply maritime drone systems for Fast Patrol Vessels, Coast Guard training ship",
+      "url": "https://theprint.in/defence/sagar-defence-to-supply-maritime-drone-systems-for-fast-patrol-vessels-coast-guard-training-ship/3138335/",
+      "publisher": "ThePrint",
+      "source_id": "theprint",
+      "verification": "REPORTED",
+      "published_raw": "Mon, 28 Dec 2026 12:05:11 +0000",
+      "fetched_at_ist": "29 Dec 2026, 08:16 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "7af95664f360ce89",
+      "title": "Tamil Nadu sailor killed after drone strikes vessel carrying 17 Indian seafarers near UAE",
+      "url": "https://indianexpress.com/article/india/indian-seafarer-dies-after-drone-attack-on-vessel-carrying-17-indians-tudar-bellarmine-fernando-mv-ocean-freedom-drone-attack-uae-11025038/",
+      "publisher": "Indian Express",
+      "source_id": "indian_express",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 04:30:31 +0000",
+      "fetched_at_ist": "29 Dec 2026, 08:17 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "8254386733befaa1",
+      "title": "Evening news wrap: J&amp;K avalanche toll rises to 19; Kharge targets BJP, RSS over Adivasi-Vanvasi row &amp; more",
+      "url": "https://timesofindia.indiatimes.com/india/evening-news-wrap-jk-avalanche-toll-rises-to-19-kharge-targets-bjp-rss-over-adivasi-vanvasi-row-more/articleshow/137141257.cms",
+      "publisher": "Times of India",
+      "source_id": "toi",
+      "verification": "REPORTED",
+      "published_raw": "2026-12-29T18:41:10+05:30",
+      "fetched_at_ist": "29 Dec 2026, 08:17 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "3a92ad4773f25311",
+      "title": "MEA 'strongly condemns' drone attack on merchant ship after Indian seafarer's death",
+      "url": "https://timesofindia.indiatimes.com/india/mea-strongly-condemns-drone-attack-on-merchant-ship-after-indian-seafarers-death/articleshow/137134666.cms",
+      "publisher": "Times of India",
+      "source_id": "toi",
+      "verification": "REPORTED",
+      "published_raw": "2026-12-29T14:52:05+05:30",
+      "fetched_at_ist": "29 Dec 2026, 08:17 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "a7a72c5e1b7392b6",
+      "title": "Tejas Mk2: How this fighter differs from the current Tejas fleet - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMkJhVVN1Rmp1aFJVVVZaNG1rVzJBTVhhbDJEb1JaVUdMRm9VM0VOWEcwLWV1VEd0YVhvcUZSbTJWWE9lOUtVelpTb0cxcERJZ0V3blZ6aW42dWNvUmNNcjNxeUVkVzBRaU05ZDVvc1FFUGtwMy0xaVgzUExxR3lKcFpld3JXTVlxRzNxOE9tZmVQYU5WX3N2OEREUmpiU1VLY2paOGkxamlTZ1RSTmRubkQ2UGpHdl9CVm5XNmhQaGVtOThOSm1QRFV3NkNreDc5dkI2MtIB2gFBVV95cUxOTlVKdjRwNDUwd0xhOEpSUWxCUnUwelJPLTZDbkZHZDNRZkp5QnF3VWV6elJtS2F0OVRrWkMxZkpSVmhkWmxGLWc2Rm1UOVh5SzhoN3ZsMkctLUtxN19ZcXl2M2tqQ0NtV0NRTWoxcGtkQW5tbWphNUd0VGxXa1lXdmpTNmFHcktBZElmMEVWNmtaUDdldmhzdTd4UEMtQW9QRXJaS3c1T0hKV0xhRXVYUDc1ZVhhTHVMRThyR2FRQjZvOGk0QlRRYXV3ZElVRWs4NkRiNnZhRUpLZw?oc=5",
+      "publisher": "Google News (India)",
+      "source_id": "gnews_drdo",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 06:48:00 GMT",
+      "fetched_at_ist": "29 Dec 2026, 08:17 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "6e883200654502f5",
+      "title": "India puts Kaveri jet engine to the test to boost aerospace independence - South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc0dfN2J5WVgxekRGcU9jSjFrcG9McnNRWTBPN1NwQzhlRm9Ua1ZCa0tsM1VpNE9wMUdhM1ZGT0t3MGJ0WnZqNm5NRkM4SU1rMEduay1TXzJvWHlDNVpnWktjMW9PdTN1M29FX0Z1SGgzZkRUQXBQaUV6UlNmZkV1ampmSFlYMHlzUEFhSi1uZ05sNWpIYThFVFY2ODlVd1FBaGRxZ3RBNjZwYm82S1JkQlZyMkdUVzdRZ1lHRkxyZndlaGhGbjE1U9IByAFBVV95cUxOa2s3NnJZN2piNFJqYXQ0NVBLY0E3ZTFEU0JkTkFvWjFoYzkxX1k1OUI3dGJTTHBNS2VMaGxPZmV3Y05IRXhpV2ZHb183dDRTMTdxQTEtNFRwUzNIS2RLYVBRWWpPczhIRFlVUmFMREZZS29vcDZDMnpxTHZNSWI2RG1WTV9BbUVRVWdzREIycTRuNG1pcHY4Y0IyRXBkM0ZVaERVVVZKc1Nxb19kUmYxZU9Zd2xQeXlIWnVaMWdZQTR3NlFNbEtVMw?oc=5",
+      "publisher": "Google News (India)",
+      "source_id": "gnews_drdo",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 12:23:36 GMT",
+      "fetched_at_ist": "29 Dec 2026, 08:17 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "6324bd006e7a526c",
+      "title": "DRDO conducts successful flight trial of indigenously developed High-Altitude Platform - DD News",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZVl4NHlOakFxeDNEc0g4MU11YUVlT2ZsRW9YV0huckhJek9remhuRlRnUUk0NUl3NEVsTXRqaWY5UEF5UkF2eVM4U1FjNG90QVFpSWM0OXRfZGY4c01fdk91a0hYTkRPbUZiOENEdUFROTFrV1AtcnNFbF9JcGduZi0zLTRpRWo1RXRiTzRaS2hmQUgwUl9Oc1NMM1ZELUFLWXp5Q1l1TDF3RC1pQjFiX3dR?oc=5",
+      "publisher": "Google News (India)",
+      "source_id": "gnews_drdo",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 05:31:52 GMT",
+      "fetched_at_ist": "29 Dec 2026, 08:17 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "2b55cf40151c87c8",
+      "title": "Tejas Networks and Pratap Technocrats partner to deliver three BharatNet Phase III router packages | EquityBulls - Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE40SUQtRXJodF9GLVhBenZyQW83bkJiWnJVM0RYMG50QV9seTJ6bWVXY293WU9KWXI3ajhV?oc=5",
+      "publisher": "Google News (India)",
+      "source_id": "gnews_drdo",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 12:52:12 GMT",
+      "fetched_at_ist": "29 Dec 2026, 08:17 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "6e2f8ae61869c38a",
+      "title": "Reliance Proposes Fighter Jet Engine Manufacturing Complex In Andhra Pradesh - ETV Bharat",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQzdGdEVyWGFaXzQyTXc5bmd3OXl0NGpVM1lGMDNqVWl1Ul9XMEVOWUdvZmVDWVpuYWw4V3hsenpKajNBbkFRcUZWT2t1eUI4VU4tdUNIQU5nYzUyWWhTRmlCcmxQWkpGOXBNdWRYSWt6dFdMWWw2aEZmVk1YQWg1c2NtYnZBb2s1aUtWYzh5TnRpQklRaDBLaXpvMFhTUlNQMkdjdGdRT0lGbjBFdHZscGxOVm1HSkY3TWpWWEdOOEp4SENrUzhudtIBzgFBVV95cUxPdHpuUFNTNmZoV1lMSDJnU0RJc21KaGpFTFpKYnJEUS1PQUlUVUJxM3VSa3VBMmhLTG40UnQxNE9ETEVubjIwLW5aRXFzMHVNWDlFUmlRX3VFUENaajZYSnpwM1h5ZmFySE1Hb1NFcnlkWkFOb2tfTENmTlJZcHpFZXZseTRwYlkzTFpDdFpzVnhJN2lXMmowQ2lxR3ZTdkRfdnA1d0tLZDhzeGZOZ2tGTlNaV0F3TFprMi1MUFRuQk42VWpncGI4V1BzWncyUQ?oc=5",
+      "publisher": "Google News (India)",
+      "source_id": "gnews_drdo",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 11:38:06 GMT",
+      "fetched_at_ist": "29 Dec 2026, 08:17 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "0806115890fae9d2",
+      "title": "Tata Elxsi gets ₹4.79 crore contract to build life-size Tejas Mk2 model for Aero India 2027 show - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQem51UVR6Zk14a3RlR1lCMklvSmZCN1hSVjhJNVVjYVlnM0hTX2VDanlWMHYtUjJJSUZLNUlTZDA1T0xXSTV2bVpLMGN5MU5VbWd5VFRwWnFSbzlEeHQ5OW1JQzhYUXQxVnpTNG9Zc1hnQ2Jxd3FlSHhlYjRmS0FYdnZrUElmSDYyWDE5X2tqamwxelhmbFQ2amJ0bF9WYzVBc0N0azlGaVgxUzVKell6LXJDMC1IUU9IQXQxaV9WeXhoc1dwY1NycFRRdldZRVZBRVpTbERZVFU4cWx2a1FpZXdUZndGZWVaVkHSAe8BQVVfeXFMT09WaU8wb05KVmRhTlZhVjZma1A5VjYwS2ZRNTliaF9mWXZQLWpCMWY1WkFqVUlpRkEtMkplWlljNkJJeDc2TDFFUlVBZ0JQX3NEZ09jUmhueXFNMjhHdllUOEE5QnZCaGJ5R0pldlhhT2Y5TnR2WWhrSURhdXdyZTBkeUZHLW1fa1dlVTVKb3RnTG1reXFad2EwMlF0Z1IzNFpCbnI3Wl9xTmRrdjAtcHJ2NjFnaHJHc0ZSdjhGMzJiNDBXY3hZVnZKNC1nLVY4WEJUb2Z5bW1IUGdWZEZPR0FzT2Vqb0VRV0t6SV9pc3c?oc=5",
+      "publisher": "Google News (India)",
+      "source_id": "gnews_drdo",
+      "verification": "REPORTED",
+      "published_raw": "Mon, 28 Dec 2026 18:19:41 GMT",
+      "fetched_at_ist": "29 Dec 2026, 08:17 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "e5033bad5915a2f3",
+      "title": "'Major Step In Atmanirbharta’: Rajnath Singh Hails DRDO’s Successful Pinaka Long Range Guided Rocket Test - NDTV Profit",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONkdhNHJuSUVqY2JqZ19KaTNLdVBDeDFZeHJGNTNNbzc5WlpyT0M3UjJWOTRrRS1mYnFTUjdkRVg1d1g5T1IwZmFObXk5VDNfb3REUFRGdk9DdEV0R2FLaXRhU0NMZzcyR0wwWXk2ZWN4UUREc19XeG5ySlRfckpPbGlsSE96WnRfTW5ZVkUtVjJYR3NVVXBzMWJHeHhDamstVmYyZGNBdzlhZmNZeGZFckQ3djl6YzdybFpMVGRVSmx3anlKNlJDQURSZUc5UFg5ZUxkNkE2VmJFYmdJ?oc=5",
+      "publisher": "Google News (India)",
+      "source_id": "gnews_drdo",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 14:32:17 GMT",
+      "fetched_at_ist": "29 Dec 2026, 08:17 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "7858b2bf1e417faa",
+      "title": "Indian Air Force Modernization: Squadron Shortfall, MRFA and Tejas - Envanter Medya",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ2M1d0s5bXJ5V2ZNMnJrSHNjS1FJNE83N0RfT25qUUE4LWFfYjlNcWNoRFhmTGJDYTUyYlVDcHNjYXFtczkyMnBzN1RzdGNKUVVKa2lOWjhUemdWdUJXSVRCeXV2VFBhazhYY2RkdVJTVEdHcWFyOFFLT0hnaEtVMkZ0cV8?oc=5",
+      "publisher": "Google News (India)",
+      "source_id": "gnews_drdo",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 08:10:00 GMT",
+      "fetched_at_ist": "29 Dec 2026, 08:17 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "08ed982e3a0ef2bc",
+      "title": "Bharat Forge-Led Consortium Selected as L1 Bidder for India's AMCA Programme - SMEStreet",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSmR3WExYWlI2aFZ5N25HREZ5VUQ5clN2NzZoV3V1OHNjN09zYk1Eb1I3UG5IZmtSY0tDbkdvQWUxbjRaZVZueWtmVEtUUWdpamhLaG40QVotcEZSUi0wLThYYVAxeTNab3lSSnFDRDNma01oTF9WYjRuX0MtOUUwYmNDekk3VU45V1F2Q19Cc9IBjwFBVV95cUxOSmR3WExYWlI2aFZ5N25HREZ5VUQ5clN2NzZoV3V1OHNjN09zYk1Eb1I3UG5IZmtSY0tDbkdvQWUxbjRaZVZueWtmVEtUUWdpamhLaG40QVotcEZSUi0wLThYYVAxeTNab3lSSnFDRDNma01oTF9WYjRuX0MtOUUwYmNDekk3VU45V1F2Q19Ccw?oc=5",
+      "publisher": "Google News (India)",
+      "source_id": "gnews_drdo",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 06:57:58 GMT",
+      "fetched_at_ist": "29 Dec 2026, 08:17 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "36e46cf3759da985",
+      "title": "Bharat Forge-led consortium wins race to build India’s AMCA stealth fighter - Aerospace Global News",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR3U5R2V6aWF0NnUtNll1YUllanY5UFVwUEFneUtvYlg2NUF6RVhhU1N5MDNYbWt2MllTTlRuamhFQ1NRRGhHWXVmeXdQZTZRTHg1UXlxMTV4YkI1d2hRelplMVlRMWl1ajdNS2loZ0RQdXNxYklrbkpOV213djZsbVgxd0RnbnNJS3ZlelRGNHBYQQ?oc=5",
+      "publisher": "Google News (India)",
+      "source_id": "gnews_drdo",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "fetched_at_ist": "29 Dec 2026, 08:17 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "790b2c367b519501",
+      "title": "From HTT-40 to Prachand: How HAL expanded India's air power in 2026 - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVWhTeW9oVXM1UENoNVhubXZSZ3dReTVrRFhqZy1MSEVGcVNDWjlyd01ISHpBNDBkUmZ6N3pCSU55WVo3OVNzOTFUQm84UHpWZDhmdm9ibXE4NDdPZV9reDVLS1NneXFaa3FHamtPa1c3YXJTSkdrMlg5WFlqc3Z0QlNQbW9pYmxfVjRfN2JiOWYzR3lJSl9FY3djM24xQkhDdmNvaUVmODYyUjdQSmIzTUdZWFpKeHZFSnlYdnFWbVlhZWdrQjFBOHZoSmVQWTVGdTVEMEVyMNIB3AFBVV95cUxONGpTQjV6dU5BTjFxamdqYmt4TW9rSkFjTjBIdjl5VmNTQklFOUpQcGZKRWFtMDdsd0pmR2Jka2F3SEFJd3JZaU0zUUM2WWRuV0NoajMyR1VLUDI4TU5YbklSU1FBU1JzUjBob25YTkFkLVhFNDJla1Nhb2NmRWJkVmIzbkJkb19HNV9EaGxJUWZJTXJpNWZuazNyVVR5Yk1PZy1mNVVfWlRWUlp0RjJiV2NzNEM5Y0d5QVpMT0kwUmxGN0lQejE0azBJbGNkdnltTjRSN0V6UVVtMmFn?oc=5",
+      "publisher": "Google News (India)",
+      "source_id": "gnews_drdo",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 05:41:00 GMT",
+      "fetched_at_ist": "29 Dec 2026, 08:17 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "3e8fffa52f0ce851",
+      "title": "DAC approves defence proposals worth ₹67,000 crore to boost armed forces’ operational capability - DD News",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLVRRdGF1aVlSWlFqdTVGQ3VKRDlGSjh3LVRBSGNxRzFsdjRsakFfNGU2TkRVYW1VcEJtYVJRbXBFVGhBOTVpTWNZOW1MWl9EaXU2QkhNUnhGSENJZGxNT2pwWTlqNmRpeVlFVnlkT29kVHdQaS1VZFRJdUV4RzRjZUVodko4M1gtR3hfUFhmRU55SjBJcUQ4RnBuY2piWXlVSWtrMGVOTk53UC1ua1BNcWIwUjN6SnV4SC00bGdwdVN0a0J2cE9z?oc=5",
+      "publisher": "Google News (India)",
+      "source_id": "gnews_mod",
+      "verification": "REPORTED",
+      "published_raw": "Wed, 06 Aug 2025 11:00:58 GMT",
+      "fetched_at_ist": "29 Dec 2026, 08:17 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "81602e9c406a0e5e",
+      "title": "Indian Navy to get more teeth against anti-ship missiles with ₹440 crore Shakti EWS deal - India Sentinels",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcDh4SUtBMzV1ZzBvdzRodjVleXdaazhfNmFHLUpheGlfd1FXWVU5ek4tcjk5c2pGSnZoXzhGQkZnVE9LWk1rUHp2ZnJnUkNPSjhhbkh0NHppcFhJc1FzLUNRbTZYT0hiZ2xYMGJyUzFLWmVPMmVocVRWZGNNWUtmcGRfbG13amhNVzFvWmMzbGxmcDV3LS1BNHlDTlJlSzhINHBZYzVGNFluNGhjaUhfeEZPNnB5alg3eUdTelRjOXYxb3dXaEJVNUpDMkxFMVZUd3hqRWFSX0I5RWoxU2c?oc=5",
+      "publisher": "Google News (India)",
+      "source_id": "gnews_navy_iaf",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 22 Dec 2026 18:53:35 GMT",
+      "fetched_at_ist": "29 Dec 2026, 08:17 PM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "61fa0d83330dc947",
+      "title": "Myanmar Blocks Indian Navy From Strategic Coco Islands Visit; Rejects Chinese Spy Base Report Near Andamans - EurAsian Times",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWVkxdUN1OVQ4MXNlaUd2d0FYRHFDUXJrNHhFTVhUWU9SSGhsQVozMnBfVVI0Nm5tSnN1Tzg5R0RZZXRPeHdMN05fMGZxMWhrbl80UGlQQjRrVnZDc1ZSSFN3OFZGQUhrdERqOUpEQnZ6cmJ2S0t1bE41ZWdXV2lEbGpFYms5eGRpb0xzUlh1RkcxNW000gGUAUFVX3lxTE5ZWTF1Q3U5VDgxc2VpR3Z3QVhEcUNRcms0eEVNWFRZT1JIaGxBWjMycF9VUjQ2bm1Kc3VPODlHRFlldE94d0w3Tl8wZnExaGtuXzRQaVBCNGtWdkNzVlJIU3c4VkZBSGt0RGo5SkRCdnpyYnZLS3VsTjVlZ1dXaURsakViazl4ZGlvTHNSWHVGRzE1bTQ?oc=5",
+      "publisher": "Google News (India)",
+      "source_id": "gnews_navy_iaf",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 14 Oct 2025 07:00:00 GMT",
+      "fetched_at_ist": "29 Dec 2026, 08:17 PM IST",
+      "status": "review_queue"
+    },
     {
       "id": "cc75f9fe2972efa1",
       "title": "भारत की राष्ट्रपति 29 दिसंबर से 2 जनवरी तक उत्तराखंड और ओड़िशा का दौरा करेंगी",
