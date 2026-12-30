@@ -83,5 +83,5 @@ jobs:
 
           # Pull latest changes if you pushed to main while the script was running
           git pull --rebase --autostash origin main
-          git commit -m "chore: auto-sync defence sources [skip ci]"
+          git commit -m "chore: auto-sync defence sources"
           git push
