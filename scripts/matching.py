@@ -4,6 +4,7 @@ from datetime import datetime, timedelta
 from email.utils import parsedate_to_datetime
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
+from headlines import display_title
 from sources import DOMAINS, IST, NAMES, OFFICIAL, clean, key, trusted
 
 # Include variant names explicitly. Short words and family names need context.
@@ -48,14 +49,55 @@ def normal(title):
     return re.sub(r"[^a-z0-9]+", " ", title.lower()).strip()
 
 
+# General coverage must name a capability and a concrete development.
+# A publisher name, service or politician on its own is not a project.
+NOISE = re.compile(
+    r"\b(?:bharat ?net|tejas networks?|zorawar singh|tejas express|fibre broadband|broadband routers?|"
+    r"armed forces tribunal|aft ruling|disciplinary|red ink entry|court ruling|hc overturns|"
+    r"removed from (?:the )?.{0,50}post|plea|petition|court case|"
+    r"lauds?|pays? tribute|tributes?|community s contributions?|graces?|assumes charge|"
+    r"takes over as|flag day|graduation parade|centenary|beauty pageant|mrs india|"
+    r"tagged under|latest (?:news|updates) on|news updates photos|photo gallery|"
+    r"jobs?|syllabus|job openings|sports|rankings|stock market|opinion|editorial|folly|"
+    r"from record exports|power play|worry for india|year in review|year ender|"
+    r"debates? .{0,55}induction|doesn t want|makes history|amid calls for)\b")
+HARDWARE = re.compile(
+    r"\b(?:warships?|submarines?|missiles?|rockets?|frigates?|destroyers?|armoured|"
+    r"fighter[s]?|artillery|tanks?|torpedoes?|ammunition|ammunitions|weapons?|interceptors?|"
+    r"howitzers?|radars?|uavs?|aesa|air defence|helicopters?|drones?|aircraft|trainer jets?|"
+    r"satellites?|patrol vessels?|ships?|craft|corvettes?|rifles?|robots?|engines?|"
+    r"electronic warfare|stealth|canisters?|airlifters?|aerostats?|lmgs?|naval systems?|"
+    r"defence (?:projects?|platforms?|equipment|acquisition|production|exports?|procurement)|"
+    r"military (?:systems?|equipment|technology|hardware)|ai model|underwater systems?)\b")
+DEVELOPMENT = re.compile(
+    r"\b(?:tests?|tested|test fires?|trials?|procure\w*|contracts?|orders?|deals?|clearance|"
+    r"clears?|cleared|signs?|signed|inks?|agreements?|deliver\w*|induct\w*|deploy\w*|launch\w*|"
+    r"develops?|developed|production|built|builds?|wins?|won|awards?|manufactures?|export\w*|"
+    r"upgrades?|upgraded|requests?|prototype\w*|negotiat\w*|acqui\w*|commission\w*|approv\w*|"
+    r"partners?|partnership|rollout|rolls out|unveil\w*|delays?|target\w*|bid\w*|"
+    r"select\w*|sets up|enters service|hands? over|handed over|supply|supplies|"
+    r"receives?|gets|make|procures?|showcases?|displays?|inaugurates?|overhaul\w*|"
+    r"green lights?|advances|joins|secures?|invests?|expands?|completes?)\b")
+LISTING = re.compile(r"/(?:tags?|topics?|categories|category|search|archives?|authors?|keywords?|news-by-topic)(?:/|$)", re.I)
+
+
 def match(title, official=False):
     text = normal(title)
-    if title.count("+") > 1 or len(text) < 20 or REJECT.search(text) or "| Tag |" in title:
+    if title.count("+") > 1 or len(text) < 20 or REJECT.search(text) or NOISE.search(text) or "| Tag |" in title:
         return None
     matched = [p for p, pattern in PATTERNS.items() if pattern.search(text)]
+    if not official and not matched and not INDIA.search(normal(title.split(". ")[0])):
+        return None
     if not (official or INDIA.search(text) or set(matched) - {"s400", "mrsam", "bmd", "c295", "mh60r", "eng", "idex"}):
         return None
-    if not matched and not TOPIC.search(text):
+    if official and "hadr" in text.split() and re.search(r"\b(?:launch|deploy|commenc|complet)\w*", text):
+        return ""
+    if not matched and not ((official or TOPIC.search(text)) and HARDWARE.search(text) and DEVELOPMENT.search(text)):
+        return None
+    if matched and not (ACTION.search(text) or DEVELOPMENT.search(text)):
+        return None
+    if not official and re.search(r"\btejas\b", text) and not re.search(
+            r"\b(?:iaf|air force|hal|jet|jets|aircraft|fighter|lca|mk|mark|aerospace|drdo)\b", text):
         return None
     if len(matched) == 1 and ACTION.search(text) and not re.search(r"\b(?:folly|opinion|explained|why|vs|roundup|recap|year in review|could|may|might|rumour|plans to|eyes|likely to)\b", text) and "?" not in title:
         return matched[0]
@@ -79,6 +121,8 @@ def accept(sid, title, link, stamp, via, now):
     if sid in OFFICIAL and via != "direct":
         return
     title = clean(title)
+    # A syndication suffix such as "- India Today" is not evidence of Indian involvement.
+    title = re.sub(r"\s+[-–—|]\s+(?:the )?" + re.escape(NAMES[sid]) + r"$", "", title, flags=re.I)
     pub = date_of(stamp)
     if not pub or pub > now + timedelta(minutes=5) or pub < now - timedelta(days=45) or len(title)>330:
         return
@@ -88,12 +132,17 @@ def accept(sid, title, link, stamp, via, now):
     if not trusted(link, *domains):
         return
     official = sid in OFFICIAL and via == "direct"
-    if via == "index" and len(title.split()) < 6 and not ACTION.search(normal(title)):
+    if via == "index" and len(title.split()) < 6 and not DEVELOPMENT.search(normal(title)):
         return
     project = match(title, official)
     if project is None:
         return
     parts = urlsplit(link)
+    if via == "direct" and (not parts.path.strip("/") or LISTING.search(parts.path)):
+        return
+    if via == "index" and not parts.path.startswith(("/rss/articles/", "/articles/", "/read/")):
+        return
+    title = display_title(title)
     query = [(k,v) for k,v in parse_qsl(parts.query) if not k.startswith("utm_") and k not in ("amp", "oc")]
     url = urlunsplit((parts.scheme,parts.netloc,parts.path,urlencode(query),""))
     return dict(id=key(sid + "|" + url), title=title, url=url, publisher=NAMES[sid],

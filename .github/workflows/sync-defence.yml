@@ -1,14 +1,14 @@
 name: Sync Defence Sources
 
 on:
+  # Archive commits arrive every six hours. Check hourly for a missed publication.
   schedule:
-    - cron: "17 */6 * * *"
-    # A second opportunity if GitHub drops or delays the main trigger.
-    - cron: "37 1,7,13,19 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
     paths:
+      - "official-feed.json"
       - "scripts/**"
       - "requirements.txt"
       - ".github/workflows/sync-defence.yml"
@@ -30,29 +30,9 @@ jobs:
         with:
           ref: main
 
-      - name: Check whether a recovery scan is needed
+      - name: Decide whether to scan
         id: gate
-        env:
-          SCHEDULE: ${{ github.event.schedule }}
-        run: |
-          python3 - <<'PY' >> "$GITHUB_OUTPUT"
-          import json, time, os
-          from datetime import datetime
-          data = json.load(open("data.json"))
-          last = data.get("saved", 0) / 1000
-          recovery = os.environ['SCHEDULE'].startswith('37 ')
-          retry = not recovery or time.time() - last >= 6 * 3600
-          if recovery and not retry:
-              try:
-                  saved = json.load(open("official-feed.json"))
-                  retry = any(not f["ok"] and f["key"] in saved and
-                              datetime.fromisoformat(saved[f["key"]]["checked"]).timestamp() > last
-                              for f in data.get("feeds", []))
-              except (OSError, KeyError, TypeError, ValueError):
-                  pass
-          if retry:
-              print("due=yes")
-          PY
+        run: python3 scripts/scan_due.py >> "$GITHUB_OUTPUT"
 
       - uses: actions/setup-python@v5
         if: steps.gate.outputs.due == 'yes'
@@ -90,5 +70,9 @@ jobs:
           git add data.json updates.json sync_state.json
           if git diff --staged --quiet; then exit 0; fi
           git commit -m "Refresh defence reports and project histories"
-          git pull --rebase origin main
-          git push origin HEAD:main
+          for attempt in 1 2 3; do
+            git pull --rebase origin main
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 5
+          done
+          exit 1

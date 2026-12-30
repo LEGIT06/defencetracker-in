@@ -66,7 +66,10 @@ function article(row) {
   return h("div", {key:row.id || row.url, className:"log"},
     h("small", null, [prettyDate(row.published), row.source, row.via === "index" ? "Via Google News" : row.confidence,
       row.related && "Related coverage"].filter(Boolean).join(" · ")),
-    h("a", {href:row.url, target:"_blank", rel:"noreferrer"}, row.title, " ↗"));
+    h("a", {href:row.url, target:"_blank", rel:"noreferrer"}, row.title, " ",
+      h("svg", {width:14, height:14, viewBox:"0 0 16 16", fill:"none", stroke:"currentColor",
+        strokeWidth:1.5, strokeLinecap:"round", strokeLinejoin:"round", "aria-hidden":true, focusable:false,
+        style:{flexShrink:0,verticalAlign:"middle"}}, h("path", {d:"M3 13L13 3M4 3H13V12"}))));
 }
 
 export function Briefing({data, busy, reload, keyword, publisher, confidence, filtered, offline, days}) {

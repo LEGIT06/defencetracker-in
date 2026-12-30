@@ -2,7 +2,7 @@
 
 [Dashboard](https://legit06.github.io/defencetracker-in/) · [Updates](https://legit06.github.io/defencetracker-in/#updates) · [Sources](https://legit06.github.io/defencetracker-in/#sources) · [Sync history](https://github.com/LEGIT06/defencetracker-in/actions/workflows/sync-defence.yml)
 
-GitHub Pages serves the root of main. GitHub Actions checks public sources at 00:17, 06:17, 12:17 and 18:17 UTC. A second trigger 80 minutes later checks for a missed run. Scheduled runs can be delayed. Run **Sync Defence Sources** manually from Actions to start an extra scan.
+GitHub Pages serves the root of main. Every six hours, a push of official-feed.json starts a full sync on main. An independent hourly GitHub Actions check looks for missed archive pushes, overdue publications and failed feeds. Changes to the generated data files cannot trigger another scan. Scheduled runs can be delayed. Run **Sync Defence Sources** manually from Actions to start an extra scan.
 
 The browser reads one published data.json on load, every five minutes while visible, on reconnect, on returning to the tab and on Reload. A failed request leaves the current view intact. The browser saves the latest validated public data locally when storage is available. A check older than seven hours is marked overdue. Browser Reload never requests a privileged write.
 
