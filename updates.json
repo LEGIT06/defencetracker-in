@@ -1,148 +1,149 @@
 {
-  "last_sync_ist": "30 Dec 2026, 08:01 AM IST",
-  "total_records": 188,
-  "new_this_run": 13,
+  "last_sync_ist": "30 Dec 2026, 07:11 PM IST",
+  "total_records": 84,
+  "new_this_run": 12,
   "source_health": {
     "pib": {
       "name": "PIB",
       "status": "archive",
-      "read": 49,
+      "read": 22,
       "routes": {
         "direct": "failed",
         "alternate": "failed",
         "backup": "read"
       },
-      "collected": 1798597769000,
-      "last_good": 1798597769000,
+      "collected": 1798631875000,
+      "last_good": 1798631875000,
       "latest": "2026-12-29",
       "new_items": 0
     },
     "drdo": {
       "name": "DRDO press archive",
-      "status": "archive",
-      "read": 2,
+      "status": "no_matches",
+      "read": 0,
       "routes": {
         "direct": "failed",
         "alternate": "failed",
         "backup": "read"
       },
-      "collected": 1798597774000,
-      "last_good": 1798597774000,
-      "latest": "2026-11-30",
-      "new_items": 2
+      "collected": 1798631880000,
+      "last_good": 1798631880000,
+      "latest": null,
+      "new_items": 0
     },
     "et_defence": {
       "name": "ET Defence",
-      "status": "index",
-      "read": 15,
+      "status": "direct",
+      "read": 4,
       "routes": {
-        "direct": "failed",
-        "index": "read"
+        "direct": "read"
       },
-      "last_good": 1798597889000,
+      "last_good": 1798638114000,
       "latest": "2026-12-30",
-      "new_items": 11
+      "new_items": 1
     },
     "theprint": {
       "name": "ThePrint",
       "status": "direct",
-      "read": 14,
+      "read": 8,
       "routes": {
         "direct": "read"
       },
-      "last_good": 1798597889000,
-      "latest": "2026-12-28",
+      "last_good": 1798638114000,
+      "latest": "2026-12-29",
       "new_items": 0
     },
     "raksha_anirveda": {
       "name": "Raksha Anirveda",
       "status": "direct",
-      "read": 26,
+      "read": 10,
       "routes": {
         "direct": "read"
       },
-      "last_good": 1798597889000,
+      "last_good": 1798638114000,
       "latest": "2026-12-29",
       "new_items": 0
     },
     "indian_express": {
       "name": "Indian Express",
+      "status": "no_matches",
+      "read": 0,
+      "routes": {
+        "direct": "failed",
+        "index": "read"
+      },
+      "last_good": 1798638114000,
+      "latest": null,
+      "new_items": 0
+    },
+    "hindustan_times": {
+      "name": "Hindustan Times",
+      "status": "direct",
+      "read": 1,
+      "routes": {
+        "direct": "read"
+      },
+      "last_good": 1798638114000,
+      "latest": "2026-12-30",
+      "new_items": 0
+    },
+    "india_today": {
+      "name": "India Today",
+      "status": "index",
+      "read": 3,
+      "routes": {
+        "direct": "read",
+        "index": "read"
+      },
+      "last_good": 1798638114000,
+      "latest": "2026-12-30",
+      "new_items": 3
+    },
+    "toi": {
+      "name": "Times of India",
+      "status": "index",
+      "read": 7,
+      "routes": {
+        "direct": "read",
+        "index": "read"
+      },
+      "last_good": 1798638114000,
+      "latest": "2026-12-30",
+      "new_items": 7
+    },
+    "tribune": {
+      "name": "The Tribune",
       "status": "index",
       "read": 4,
       "routes": {
         "direct": "failed",
         "index": "read"
       },
-      "last_good": 1798597889000,
-      "latest": "2026-12-29",
-      "new_items": 0
-    },
-    "hindustan_times": {
-      "name": "Hindustan Times",
-      "status": "direct",
-      "read": 2,
-      "routes": {
-        "direct": "read"
-      },
-      "last_good": 1798597889000,
+      "last_good": 1798638114000,
       "latest": "2026-12-30",
-      "new_items": 0
-    },
-    "india_today": {
-      "name": "India Today",
-      "status": "direct",
-      "read": 1,
-      "routes": {
-        "direct": "read"
-      },
-      "last_good": 1798597889000,
-      "latest": "2026-12-30",
-      "new_items": 0
-    },
-    "toi": {
-      "name": "Times of India",
-      "status": "direct",
-      "read": 1,
-      "routes": {
-        "direct": "read"
-      },
-      "last_good": 1798597889000,
-      "latest": "2026-12-29",
-      "new_items": 0
-    },
-    "tribune": {
-      "name": "The Tribune",
-      "status": "index",
-      "read": 13,
-      "routes": {
-        "direct": "failed",
-        "index": "read"
-      },
-      "last_good": 1798597889000,
-      "latest": "2026-12-29",
-      "new_items": 0
+      "new_items": 1
     },
     "ani_search": {
       "name": "ANI",
       "status": "index",
-      "read": 21,
+      "read": 5,
       "routes": {
         "index": "read"
       },
-      "last_good": 1798597889000,
+      "last_good": 1798638114000,
       "latest": "2026-12-29",
       "new_items": 0
     },
     "bharat_rakshak": {
       "name": "Livefist Defence",
-      "status": "direct",
-      "read": 2,
+      "status": "no_matches",
+      "read": 0,
       "routes": {
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798597889000,
-      "latest": "2026-12-23",
+      "last_good": 1798638114000,
+      "latest": null,
       "new_items": 0
     },
     "hal": {
@@ -152,7 +153,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798597889000,
+      "last_good": 1798638114000,
       "latest": null,
       "new_items": 0
     },
@@ -163,7 +164,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798597889000,
+      "last_good": 1798638114000,
       "latest": null,
       "new_items": 0
     },
@@ -174,7 +175,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798597889000,
+      "last_good": 1798638114000,
       "latest": null,
       "new_items": 0
     },
@@ -185,7 +186,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798597889000,
+      "last_good": 1798638114000,
       "latest": null,
       "new_items": 0
     },
@@ -196,7 +197,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798597889000,
+      "last_good": 1798638114000,
       "latest": null,
       "new_items": 0
     },
@@ -207,12 +208,72 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798597889000,
+      "last_good": 1798638114000,
       "latest": null,
       "new_items": 0
     }
   },
   "records": [
+    {
+      "id": "d83359061daf4fd71968",
+      "title": "India's Pinaka Rocket Gets Deadlier: DRDO Tests Advanced Version, Pakistan Takes Note",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPenk4eVp6UUE1TFc3enhOdnJWZURhbEROeHNMaW1vTU5zUHVhbXg2S0FqbXh4cmRIZE5XSW45NHo3Q0lhb2JXX1ZTaVhjeEhHTGx6aEtZbkNqdkJOWnJ6VTFYaGJrWHg5VnpPa3pmQjMtWDlqcEtrNE4zQ21pQmlyalA3NHgwSE1VaHlDbVFtRDhKNjJRRVRVRGZwUkRqM1ZvbEY1d0xQaGJ6S2kzekpnd2NVQWZHakp1TWpWSkdWMldzRUpWbl8wQ2RockpYczdyTnQzWWNXeEdzcERYd0F6eVAwNDhJR1R2TFE5eTZ5bFAxZ9IB9wFBVV95cUxNQ25ieFVOelFxWV9QQTY2UmpSWTVoNHlrekFyOC1nUndGQmtwLXZjYWpmaU53UHNhMHlZSngtRTB6cEgtNkhWZDh4ZWplTmR4TGtucjRqcU9YOUxqZzNaNy1nRW9FNjU4SW9FTjNhUHpqZFdiUnhmajBKem1YVjhaMGdHMXBBak04cWtPd3lYRHEwOURPaGpMNkR3bHJrZzRPUXYzODlTazJpSnRhVHNfNEhHZFZMN3NIbVk5TU1lRnE5S0FOeGtFZXBjTGVpaVZLeHQxZTYwY0JtU0hLQzN3a1FTVXVqVnIwZ0ZUZGlvaXh0MTNLZmFj",
+      "publisher": "Times of India",
+      "source_id": "toi",
+      "verification": "REPORTED",
+      "via": "index",
+      "published_raw": "2026-12-30T18:53:00+05:30",
+      "fetched_at": "2026-12-30T19:11:54+05:30",
+      "project": "pinaka"
+    },
+    {
+      "id": "23c4d8a85582e5fab53d",
+      "title": "India gears up for reusable test rocket",
+      "url": "https://defence.economictimes.indiatimes.com/news/advanced-technologies/india-gears-up-for-reusable-test-rocket/137159054",
+      "publisher": "ET Defence",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "via": "direct",
+      "published_raw": "2026-12-30T10:39:41+05:30",
+      "fetched_at": "2026-12-30T19:11:54+05:30",
+      "project": ""
+    },
+    {
+      "id": "2837147a39d3fcb4cf19",
+      "title": "‘Parakram’ and ‘Prashast’, 2 Fast Patrol Vessels of Indian Coast Guard equipped with AI-based system, launched",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTWlHWHFxMDBaaE05NWRsT0JpSlNLU2U0MXhNVGstMU81TVplem80WnNaMHhWM0gtVXNHamktSW9JVXBnMnIyNzhYb1VQT0ZmeXg4bEl5b05jM0dfLVFTMzJrUEpNWl92aE81WUhGVTNWRDk3UW42TGhFbVZkT1pzZWdVX0FuVUVIbTl5bHJZekdJQUxhMDhwLUgtMTRYOTRMaldDeHgyazg3SkFwUG1uZncwUVJBc0psZFh2OGpnQzVDMzVoUFEyU3RyMjVsNTRaRE1PeWdEd2VYMm1hTWfSAeIBQVVfeXFMTTR5WGxhQlJyV0cyUFdqa0EzME43ZnhYYUZYQTJJVHpTMWJ1Wk1KQmtCU2V1NTN4UDJhN2FUdTIxNmtreW1XcHJrQ0QxV09jMEhRTFZhUEZ6OW9XendNeUJKZTIzcHhrYlFrR25LTGNUR0VkTkt3NFp4cE1LS0dTYTVaNmNKSHZ0aFJraXNseFNkajJmTkFNMTdZd2dCOUx1UWxmdmRpYUNqQnRyVDN4eGE5WTViTk1KSTFQQXRUS01jdjRpa1RQRkVmeEItRGhvclpzWllJS3FySjJFQjB3LUJkUQ",
+      "publisher": "The Tribune",
+      "source_id": "tribune",
+      "verification": "REPORTED",
+      "via": "index",
+      "published_raw": "2026-12-30T08:45:47+05:30",
+      "fetched_at": "2026-12-30T19:11:54+05:30",
+      "project": ""
+    },
+    {
+      "id": "7348c9edc481e1799fe7",
+      "title": "DRDO’s Pinaka packs longer punch, hits target at 150km in precision test",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaG5UcmFIVG1sazdROWFaQ0lhQjZZV2pIMjFSaUpMb1RjNlpJN3RkSktrMGszaVhiRThwcHBHMnRPZUlyWDhWSkFxV0g2RTFPRkVBbVFjb0pnN0thRkhpQ3hBR1JvUlU2ZjFoQWlIamx4RXEwWG5FRUNHUWtrY3ZZQ0E2cHo2aVRfMTNFZTdQZG5lOWZoY0dpVS1pT25kTXJES1NJZzZacFBPTTdhRGZMLXlnNjVDb2dOeVpiYWhuSWlwSkY3SHl3cW1CZ0d1OEl0b184dVQzcllQZ9IB3wFBVV95cUxPTzl4dDNqTHlrMVVsWEx3TFJjYTRSQjl4UjBYUHQtaUM5SHdRckFnQ1pHenRJc2x1VkprdDUtOWZFVDBkRlM5cnA0QlB2akIwX1plcTM4cUpac003aWdHUGpRRWFrdXV0aHoxX3daMFRWMVVHMEo2V1dZTnhqd21HWXlSUzZZaTF5VkwtaWIwX09HaF9CUjlMa2NBcnBMd0Vqc0pLYWVGZkFTWEN0bWJCck5ZTlFVUkVKcERxWnVkeEFXWUtBbDNJOEVkcktLcWtVZXVGWG5ibnB4MXJjTkE4",
+      "publisher": "Times of India",
+      "source_id": "toi",
+      "verification": "REPORTED",
+      "via": "index",
+      "published_raw": "2026-12-30T05:55:00+05:30",
+      "fetched_at": "2026-12-30T19:11:54+05:30",
+      "project": "pinaka"
+    },
+    {
+      "id": "911e662baf884e3ef4c8",
+      "title": "DRDO tests advanced Pinaka rocket capable of hitting targets at longer ranges",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44QUNqZ05NdldOaU9ObTkwN3dwZU5WQkNQbzBld29GUmo5cmtvQ1AyRDhWbkpiQkVIN3pjaWF4MUc0UzZ6SFRCdktTLTZJcm5oUkJBdzlaS1BZWlVXb1owallSOXRGVGMwUGdreg",
+      "publisher": "India Today",
+      "source_id": "india_today",
+      "verification": "REPORTED",
+      "via": "index",
+      "published_raw": "2026-12-30T02:36:38+05:30",
+      "fetched_at": "2026-12-30T19:11:54+05:30",
+      "project": "pinaka"
+    },
     {
       "id": "1a9c9a41768368e43654",
       "title": "DRDO test-fires advanced version of Pinaka long-range guided rocket; MoD calls it major milestone",
@@ -238,18 +299,6 @@
       "project": "pinaka"
     },
     {
-      "id": "06f5b8ef67653c997a5f",
-      "title": "Indian Army soldier removed from Battery Havildar Major post after Exercise Kavach incident in 2024; Delhi HC overturns AFT ruling on Red Ink Entry plea",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PeDFHSzU1dDI4c2xzWHkzQk1ISzJmOFJma1RiZ1Q1ZVBVVlFvLXEtTnZpYnFacWNISU5waGcteFN6N0s3UmtZSnRybDkxLXJlTG4tZG5nbDBRd093OFhlZWpR",
-      "publisher": "ET Defence",
-      "source_id": "et_defence",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-30T00:12:13+05:30",
-      "fetched_at": "2026-12-30T08:01:29+05:30",
-      "project": ""
-    },
-    {
       "id": "bb1f4a3eb1d2af0b1847",
       "title": "DRDO tests advanced Pinaka rocket capable of hitting targets at longer ranges",
       "url": "https://www.indiatoday.in/india/story/drdo-pinaka-long-range-guided-rocket-test-chandipur-3071270-2026-12-30",
@@ -262,28 +311,16 @@
       "project": "pinaka"
     },
     {
-      "id": "c3e9e06ea89b85038db9",
-      "title": "IAF sets up Kargil Task Force to coordinate Ladakh avalanche relief operations",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOG5HVzlVTGFPeDRhOEpyV0RHZk9lM3ZSRklaZENoTUhLcjlTSXFuVmpwNlRVc2ZnYVVLU2l4WEx3aTljWjZidVlSTmRjOUxrWFNfN1hsX09XLUgxSllOa0pFdzRReWs3T1NSZnNWeExSZzlFam1haWpRRldzaW5mVUZMc2dQZzVaQWRsa0E0RGJYS2ZlQUJYNHcxU1JUM1NaZ09xeDBQMlM2QUtMdVlZQXRlMEwwcHhQejFWXzlnUUxVOGt5ZmFzTDlTcnpzV2M1aFhmbkdJRTRfU2M",
-      "publisher": "ANI",
-      "source_id": "ani_search",
+      "id": "1df97c5c905e3cb80ad6",
+      "title": "DRDO tests advanced Pinaka rocket capable of hitting targets at longer ranges",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVkRoWjNDR2VFaElTUkI5MjgyeGl5ZGZabEZsQnFmSHBHTmRVNFNQcGxfeC1WQTh5X2pTVWJhWlNEeEswRE1yUDM3c3pfTjJxaEw1T19IZFZPNFJmSWZPZUlfUWl6d2FPTWFBTTVPQlM4b0dPWUtINS1FZGNxZ1FIZnlYRWFXaVB3S2g5dTRjWi00MU5UUmZQWXNWVnFpZXo0dkFXb3ROTzh2Y0950gGyAUFVX3lxTE9ndl9sZGVSMkpJU3VaUWdKdndodTJwUmtzeElxSEVWTFJ6ZlBRZXVJajliREpPZnlhRU9vS1EydlcwUXc3U21rTXpUSGpabXdheHpILXl4T2xKbUJZMUlHQWM0c0pVTWFEVmhyTmp4bmI0UFBOZUg0Z1NtVXRwdll4RDRCOUpVRVNGNDBTM0VESGZWVmg0aDM3bWlnOUhCWXBNcXpZTnVyUmpKRGtUTVJGNFE",
+      "publisher": "India Today",
+      "source_id": "india_today",
       "verification": "REPORTED",
       "via": "index",
-      "published_raw": "2026-12-29T22:44:00+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
-      "id": "62a0a20771d401c8879f",
-      "title": "From airlifting stranded civilians to dropping supplies: IAF bolsters rescue efforts as avalanches cut off parts of Kashmir, Ladakh",
-      "url": "https://www.hindustantimes.com/india-news/from-airlifting-stranded-civilians-to-dropping-supplies-iaf-bolsters-rescue-efforts-as-avalanches-cut-off-parts-of-kashmir-ladakh-101798560008918.html",
-      "publisher": "Hindustan Times",
-      "source_id": "hindustan_times",
-      "verification": "REPORTED",
-      "via": "direct",
-      "published_raw": "2026-12-29T22:20:30+05:30",
-      "fetched_at": "2026-12-30T04:47:00+05:30",
-      "project": ""
+      "published_raw": "2026-12-30T00:02:56+05:30",
+      "fetched_at": "2026-12-30T19:11:54+05:30",
+      "project": "pinaka"
     },
     {
       "id": "7b38b9d36ce2964a534a",
@@ -298,16 +335,16 @@
       "project": "pinaka"
     },
     {
-      "id": "b6d3544720c25bf6a727",
-      "title": "IAF steps up relief operations in Ladakh, evacuates injured, airlifts 28 civilians",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQkJLYlpSS2NfaUJ2eXBsVGhjeENWM0pGN3ktU0g3M1lVRFlkY0xFa2Y4b3FEUXZwbW9ab1VUV3A4bkxoanRuVXdJNjljVGZCLThzRWJpVzctYjZZQ1NCWFV3V1VabWtXQVAxYXdFODFjS0JFNVhTSVgyOVBjV0JodXdDcnVLcTEwajJEWjRJTHJyR09NS2lFWUNtMFhRQlNRam43aXlWRU9XZl82eC1nY0dXWWtpUdIBwwFBVV95cUxNT01fZ3lYSEFtMmRibVJVMjlIcGRsNWVBdmZnS1NDWEVnUGtPcE10LVlDVV9MSElfQTRsS3A5NHN5ejlubTRzRWthRVQzdGRoYlFxc0lCZ2txQzJndHk1VU14X2xuS1lVakFfakx2N0NfNVF3UmdOLWhXX2xYTEVVVDltN2YwSVJIZ21xQ2x1TGVRQUdGQ2RWZXNadDJkUkFkc01vLXN2Y0pUYWsxSlZEcE9Pd2NlaTVtZks3dlJua0IwNkU",
-      "publisher": "The Tribune",
-      "source_id": "tribune",
+      "id": "cd871c481aaaffeaa952",
+      "title": "Packing a punch: DRDO’s long-range Pinaka hits target at 120km range at Chandipur test range",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaVdlNk5XTEJKMjI0b2FlYk1YeUZNbWc2NGhqTS1leFhON21Zd0FNLU4tVHAtU3EtUzFRNHRyUHdHNWoxbFVNS2Z3cFdHWjMxcl9JMEFlNnMtVUE3X3FfZzllOXBVQWtQalBIQUgxYTk1VXVYQUt5bnl0aFBZbzdLaGRKQlpFY3dWOEEyb3NfV3RleEY2NnJ3ZnZKbnI3NlJGRUZGRW15cHZTR0lZVEdsZnlnOFprQldwY0lraW1BTkpYWENDelVFRHo4cnhmd2xxUmQ1X3dTUTB3VFJNZlk2cnl1SXR1U0MtVWtVNTBnRdIB9AFBVV95cUxQRVo0UnM4RVYtMk5pMHQtQWdZOHFvRXkxVVZuM3lXTjN3SllrNFRKYUc1MWlDaHdqREpxUzJrdkhwQ21teWFKdUtFMW1WbGZJTl9Ud1hYZkJOUUxwWlljSHBZN3A1VUdEUmpTd0RUTlFSZm5hczBRb2VPclN6enV5WXZaRGl1ejNmZlFZZGtMamlmSTNaM3pPbHo3RVRpcnVCRFpfUHpmdGpuNGllendKY19STXVveEVfd0tlc2pHakZhbmV2X3pLNnRGX1pFc3JUa2lmNFpIWG5KelRIQ3lLWG03Z2gxak53bnZja01RTDBQVGI3",
+      "publisher": "Times of India",
+      "source_id": "toi",
       "verification": "REPORTED",
       "via": "index",
-      "published_raw": "2026-12-29T21:25:04+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
+      "published_raw": "2026-12-29T22:04:00+05:30",
+      "fetched_at": "2026-12-30T19:11:54+05:30",
+      "project": "pinaka"
     },
     {
       "id": "9d6a9275cad50157da50",
@@ -358,18 +395,6 @@
       "project": "pinaka"
     },
     {
-      "id": "c5519a43fc57ce03d6e3",
-      "title": "IAF & Army intensify rescue & relief ops in avalanche-hit Ladakh, airlift 6 critically injured people",
-      "url": "https://timesofindia.indiatimes.com/india/iaf-army-intensify-rescue-relief-ops-in-avalanche-hit-ladakh-airlift-6-critically-injured-people/articleshow/137144595.cms",
-      "publisher": "Times of India",
-      "source_id": "toi",
-      "verification": "REPORTED",
-      "via": "direct",
-      "published_raw": "2026-12-29T20:39:43+05:30",
-      "fetched_at": "2026-12-30T04:47:00+05:30",
-      "project": ""
-    },
-    {
       "id": "5d9ce89cb0415e32a23a",
       "title": "DRDO test-fires advanced version of Pinaka Long Range Guided Rocket",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZzlzU1JXa1VncjRTMEV4NzlIZVRFVmR2dkY2S0ltcjUxRU5kTXVIaHVSMmJtSWFDOU5hRlNNTFFrU0FHV3RGV0RSeGlud1B2WnQ4Yjl5b0tFSHJLNE04VTdpUWtQNlZjZjZSMGRtRjVZVGthdEhxXy1mb2JRaTYxUEJRR0ZTaXVWVXF6VEdDTGxkUzhXcURuXzFQVVpad0tCVDZfcNIBqgFBVV95cUxNYl91VlFaRk83cTlCUzhPbkVjVVBCWWpJOGRUODgxMm9mLUxMVzFUVzdkNzVfYWY0d05NaFh2ZmNQVFpZWm94RGdJd2NfX1FNQ0VJa1RyZHVWeUNheXBmVzBIQXRUWUs5NzE5anVKQ2Q5TVJQUFZzWU5Ja3dLWEd0WkY3X0EtQ3Y5cU1BRlkzZjFzV29wdk5OUFo2UnZwcUJCTkRXd3FMcWpQUQ",
@@ -418,76 +443,16 @@
       "project": ""
     },
     {
-      "id": "76b6a2b76f228f4152f5",
-      "title": "Japan widens defence ties with India after security overhaul",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNckZUS3hmYm5JbENOZEZ4WjBBWFZseFlqQmNaUWUwU0hGTjI4NVlwUzZkcElPcWdzajhYSlF2UlRvaDc5UnpROTMyU2xTUGJPNXoyNXR1QlpscTItZnhqTnpMU3pqZ3M2NUlaa2Z3M29tYlc5a0VnWEs1bklQckxvSldWeVpjX2ltT3B6SURTQU1SOFQ1cE9UOFpSSXF0LVZTdHRiVVJJa1BKQ2xwd2RmQTAtR1NmNTRMemxzeDNMelVwQzAxc3NKa0RmV21TcWxHdG9XY2xZVdIB3AFBVV95cUxQMk5fS0RzRDFaTlBycHJNUWU0Mi1qWWp6UkZwVVk3a1ctLTlUQ2xOalpmYkR5Z2xRbi1DT1AyQTRSTjFnOVI0elZCNjdHMjJwQUEtemQ1czNYcUR6eFQ3b3Jac0VocFZReno4U1RCbGx3M2pvRUxnLXhScld3TEhKemd2MExpdVBhY1VfMFN2TjVUZDBacnpCQXRmRXV4ODlycGhzNnJPNTZnamZ6MmZFQnNhV2hseHRPbTN1bkg4WXVUV1dUdXMwRDdJcnVXN29tamh1X0hPeGhodXlu",
-      "publisher": "ET Defence",
-      "source_id": "et_defence",
+      "id": "cd174b66f0c1ed5d1bb6",
+      "title": "India unveils its first military drone technology hub at IIT Kanpur to boost defence innovation",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5iMWNEUktRZXhUZEhpVWFoZDRfU2FLVFQzbDNROE4zR2NfdWI2cDNndWhTendobW1hbjBoeHBnM0RVWFlEQjI4cmVIcFI4STBIU2djeEd6VUZNYUlEcThubnZoRmJES2c0SnVhOTdLOXhBNWM4UE4tYw",
+      "publisher": "India Today",
+      "source_id": "india_today",
       "verification": "REPORTED",
       "via": "index",
-      "published_raw": "2026-12-29T17:40:27+05:30",
-      "fetched_at": "2026-12-30T07:37:00+05:30",
-      "project": ""
-    },
-    {
-      "id": "07d45bded69ac2bbba14",
-      "title": "India’s defence year of big bets and bigger gaps",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSTBsaGVnWVpibHd4OU5zd1dkbUhVa3ljTTZ3ZEZYM003ajdUUXhXVWZaN2NaaUJfbHFjVllMRW1lSG5LMnprdlRHejBiaGtXeWJjMHJPbkoyN25idnJlWUQ4UWxZc3RrOGZxRE4tNXRSNkkwT216dnFIS3M3eGxObFNGc21LUk5xZU8yLXFkMHNIMlFYX0hNQy1SVUdjMVFCQnVUWUtGU0V5TUljTVZrWDBWUHp5WjZZUmwyVFVZVmEwUdIBxwFBVV95cUxOQjI0ZHF5cWpQMjNQZzVON2lvTmpQczFCUnNycVdyVHB4ZUpveGJCbjF6M2wtWTRPNlJiN1hjTElMWktpVnNfQzZNZ1dkejdYZnMySDhOZnN4VEllckppSGtzWTZBMUdWY0NkeENwbV82ODJwUjI1RWVhUURfdGlWSmxSaGI0S09lU1hua0xudzFwemVWeVZBWHpwQWhaRzdOUkQza3ZYallpSHBkUVR4SHhGMlJNZVFEYzY5Vm1kVjJzUUtFdmtV",
-      "publisher": "ET Defence",
-      "source_id": "et_defence",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-29T17:40:27+05:30",
-      "fetched_at": "2026-12-30T07:37:00+05:30",
-      "project": ""
-    },
-    {
-      "id": "ae1987215e50acf84bcb",
-      "title": "India’s defence year of big bets and bigger gaps",
-      "url": "https://defence.economictimes.indiatimes.com/news/military-systems/indias-defence-year-of-big-bets-and-bigger-gaps/137138744",
-      "publisher": "ET Defence",
-      "source_id": "et_defence",
-      "verification": "REPORTED",
-      "via": "direct",
-      "published_raw": "2026-12-29T17:02:07+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
-      "id": "b2276bbceec67a831aed",
-      "title": "Japan widens defence ties with India after security overhaul",
-      "url": "https://defence.economictimes.indiatimes.com/news/policy-partnerships/japan-widens-defence-ties-with-india-after-security-overhaul/137138725",
-      "publisher": "ET Defence",
-      "source_id": "et_defence",
-      "verification": "REPORTED",
-      "via": "direct",
-      "published_raw": "2026-12-29T17:01:26+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
-      "id": "79af8f0799a996e59e79",
-      "title": "How the Czech Republic could boost India’s defence manufacturing push",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeG91UjFPbmNockh3azI2R2dWcHg4RW9fc2RaaldzZ1ZweHI2QnZCZGdJQ2JwYXNfZW94b3FtektwTWFSNThVQ0dpRFE4dFgzN2xidXg4Q0lrUXRLckp0Zmo0a1hnYzF1MmUtWkNDcjlnLVNzRmtoX0xwWDVYejZpenhfLUtzbFI3ZGt3ejhkMmsxbDIxdlhiWF9LTW9nWE1Fb3YtX1RaVXlHLWdSMUhyUGZuUEpoTDIwRHfSAcABQVVfeXFMT1NGZmxUSU9ldzNNMS14S1lEdVQzaWg5YTU4Q0R1bGlLblNueXJoV1ZMM2JsRjBYVmJ0OW9IMmx4b2dZU0F4cDZheHVfNElTU2NqYkdEa0lfVTlZRGFKZEpmcEF1aURzWHl4MEtEMGVFM0FQY0Q3d2tueHVqRjIxdHRzclhpN3VLS1RPX29CcTlHejQ0SmZLZ1pwbllEd3dXdW9zbnczbHdGc1dyZXlmQ0hleEpnWkxRdTNubGd6VURN",
-      "publisher": "Indian Express",
-      "source_id": "indian_express",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-29T16:36:25+05:30",
-      "fetched_at": "2026-12-30T07:37:00+05:30",
-      "project": ""
-    },
-    {
-      "id": "81bee088bdabb048456d",
-      "title": "Civilian night operations at Srinagar airfield to begin soon: IAF",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZFFsRUU3N05rYWo2YXJONEV3b0Q1RlhIS0V3eU5UZ1VsNDd6am81Q2Z0SE1fanFON2lJYzF1OVc4NktwZklBT2J4NmZyR1dKckRsejJXcFVDTmJmaVJ4UllYZmtTRHpBOVVlUGNvRHNJTXBmWWVMTjFVVF92dDBLNE1yTGdSeXNhNHBTVTZtc2RwNV83QTNqVzU2b2JqdWllT2htUjln0gGqAUFVX3lxTE11MTlVOHAxTExnNE1MeGgwd2NPSE13ZlA3YTJoU0RISGpLSzZWdU84QjREOFplQXpTRG1HTWRpWDI1MUtNMmdDYWtCMDA1YTA0YlNTdkZSdzlIVkZwOGcxUGZVbWJMUHV0T0FJX1ExdjNQZVVUSGF6OGJJdEk3NVdKblkyaVYxNFJJV2Q1c3otSFpud0hSN053U2JKX1Z4WDRDU29PcHZZVkVR",
-      "publisher": "The Tribune",
-      "source_id": "tribune",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-29T14:04:24+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
+      "published_raw": "2026-12-29T15:16:22+05:30",
+      "fetched_at": "2026-12-30T19:11:54+05:30",
+      "project": "drones"
     },
     {
       "id": "8a0c8d42944bcb5bcd2c",
@@ -510,30 +475,6 @@
       "verification": "REPORTED",
       "via": "direct",
       "published_raw": "2026-12-29T12:13:19+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
-      "id": "83225b6ff74add546b77",
-      "title": "2026: India’s Defence Pivot: Scale, Sovereignty, and the Test of Delivery",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYmZFSnViOG5kOTUxeU80QXRoeF9jdDYxeTRzVTdiN2FOUHJqZXlWMTc5dTVBZ2NyZmNraHlNdklRbHJOcHlGTGdhNDgyVXFXajRKOHRhcjd0Ml9oTkFQaDEzQkRBeGxxVFlBelVMZzB2SnZRYXliWkc3aVVlSERyUThhSjF5bFZjZ0hmdGh5VWJlWlN0aG9SRlF3RG1Edw",
-      "publisher": "Raksha Anirveda",
-      "source_id": "raksha_anirveda",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-29T11:41:32+05:30",
-      "fetched_at": "2026-12-30T07:37:00+05:30",
-      "project": ""
-    },
-    {
-      "id": "be55ca9184e3c462edd1",
-      "title": "2026: India’s Defence Pivot: Scale, Sovereignty, and the Test of Delivery",
-      "url": "https://raksha-anirveda.com/2026-indias-defence-pivot-scale-sovereignty-and-the-test-of-delivery/",
-      "publisher": "Raksha Anirveda",
-      "source_id": "raksha_anirveda",
-      "verification": "REPORTED",
-      "via": "direct",
-      "published_raw": "2026-12-29T11:41:32+05:30",
       "fetched_at": "2026-12-30T07:54:20+05:30",
       "project": ""
     },
@@ -575,7 +516,7 @@
     },
     {
       "id": "45022117115cf0c821e4",
-      "title": "IAF LAUNCHES HADR OPERATIONS ACROSS AVALANCHE-AFFECTED AREAS OF KASHMIR AND LADAKH",
+      "title": "IAF launches HADR operations across avalanche-affected areas of Kashmir and Ladakh",
       "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356753",
       "publisher": "PIB",
       "source_id": "pib",
@@ -608,42 +549,6 @@
       "published_raw": "2026-12-28T20:48:29+05:30",
       "fetched_at": "2026-12-30T07:54:20+05:30",
       "project": "amca"
-    },
-    {
-      "id": "c7e85ff5446916f9b1bf",
-      "title": "Indian Army debunks fake videos claiming Bangladeshi troop movement towards border",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRzZ1NHBNMzJZdHdnVFJmSTNHaXh5eDBVclV3a0FRdEJIX1g1ZWVvQ19sZG1JdHlkaHRodGlGU2p3Rm44ZXRld1NOaHRQVkdvNEhyQjVBM3Z3dUJJQnZGSE9TeGtLcWNNUmw1Z2t3SE9hbTJtaG84UVJ1NER2VnI2czZSdHpLZzBSUHVUeDdHMmtROC1tbWxrZ2hHeFM2dmNrU2NGbUFEb2VBOWVlUWRmVEhOSDY1dlphRkFlMUMySTUteDDSAccBQVVfeXFMT0hqOXJIMUE5VjVPWmtsNV85UUxHNmw5ZFN1dVc5R08yWVBCdTFXOFIzTTNuWWZOa281YjcwNmh1VUpraHZsY3UxcVNJVXZHXzNDVC04R1N0TlBZRzBwSWdyaUV5SWQyLUdTYTlBZDUwQVE4MzZuTnF5dmtERThTMnlvemRnQW5ZelkyUnVid0FTQ2pIdDdMajZ5TVNFMk9BVFNLTm03aGFMNUlZeWpaNUF2dGQ5N096X3JWZW9NMmlTTF9JaEs2VQ",
-      "publisher": "The Tribune",
-      "source_id": "tribune",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-28T19:20:56+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
-      "id": "7dd6009fe11b85b7526c",
-      "title": "Path in AI Technologies Wins Best Technology Proposal Award at DRDO’s IRDE for Intelligent EO/IR Imaging Sensors",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdGNMdW4ybjlSVnl0MF96Q3VxYkx5Ykg4aDFZVzVTOWRvNzFzM3FtSDBnRG5KcUZwbVlJQkNwY2dVd2RwVllYTDFSNGxNWXNiWFhSdjVzX3FyRWc0OFlYYmlnVE5zYU5BTklQazdXMU95M3RmbnBDQ3YtTEdDNzdLbTdLaFNZTGE3X0hUVUtsRUJndUlvNVJJbFNXYkVaVGNObmV2M2k3aUdfVmdTVmpDaHlqWlNfZEpWajctODNLdmFwTEtsM0xGcjY4ZFNBVlY4WjVlTUxaYjYxaUxGWlFBY3Zla3JSZ0ZmSG9V0gHvAUFVX3lxTE9DcW5mWGR6QWYtd1RUQlFNYnQ2Z0ZhMG9KY0w1eHZGQnVWRmotWUVoMEc4VG5oV0RFRjZ6TlhwV1QwbDJpcklZdkxRMG1rUG9XTGtlcEgzSExldTktZVJyRTJpUllsbHZCUkplNkR4VVMxMHExSGRQUWxyY19OdldZYjU0RUdYbTY2cG40R1hCZ1JmRGtqWnlteGdNbmdiMks5S0RMQnN6UnZ6VHdqMktnbFpDSDFLYWJ3Tm9VM0NIZjZ6OVJIY1FrMDFsNUJualRIbjlndGpxeDdIVkNxVDViNjdfQ1VpX0FHVG03M253",
-      "publisher": "The Tribune",
-      "source_id": "tribune",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-28T18:18:18+05:30",
-      "fetched_at": "2026-12-30T07:37:00+05:30",
-      "project": ""
-    },
-    {
-      "id": "882d9af41298e6de82ea",
-      "title": "Path in AI Technologies Wins Best Technology Proposal Award at DRDO’s IRDE for Intelligent EO/IR Imaging Sensors",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQMkVsWHFaMUR5RGV3U2N5Wkh6ZmNSQWd1MDRHTTdhS3ZzbDFJdlM5bXEteWxxTTEtT2E0MjNKUGcyQzl1b0FLVVB2WFJ5aHhpX29iTmlMWEN2OTFqTm5DM0dXTDBDd0dnQTdpbjBPZDg0eTd3Zm5vcllqYlFCeGVqR1JMWTl4VmhrcjdGSHFRYXNXNG10aXlxV00tUzNzSTlFQUZRclhyd0dMZS1wdzRobWJlLVpsSkZmamJwdWlBX0lqUFIwUVVzbTQ3UVpvSFA0NkMzQy0tOGZ1U2dmTFdlNGQ5dm9mT19MdDNVMDMtdnhTR09neHlvcTR3",
-      "publisher": "ANI",
-      "source_id": "ani_search",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-28T18:15:55+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
     },
     {
       "id": "d3ba50b03288e6d89661",
@@ -682,18 +587,6 @@
       "project": ""
     },
     {
-      "id": "de1e3f92b4dfca97a435",
-      "title": "BharatNet Phase-3: Tejas partners with Pratap Technocrats to supply routers for multiple packages",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOal9xaXhCdk5HaTRLb2ZIUERid2J3Z0JKSFNIOGtqZm4waGl4YUkyUEt0MmJ6a0thODh1VWIzUE1pYzhTSTNyTVQ4anM2ZHFudm1oeFJ1c2hyWV9hc0VfRVNsX2FQVk5nVkp4V1hHTmZuTndXN3dCd0lyNGhyZWRQT3R2OXF4RDZjMWpQYkUtZkhBUE05X2dsaGFEbmJWRVU4OUxiYlZBakxDY1ZabWQzM3pXNklKTkFBZGtIZEZVdVF0QmZ0bWIxSmdRTkVvdXZMMDZ3UXBBclFYN21FRW0xbnZ5U2w0R0NScGpqN9IBigJBVV95cUxPY2NGVjdTZ1NSUm4zaXpiU2N1QjhneG5QTnVtb0o2MXlOSHVzcWVhYnJRZ0ljNkhmM21obDE1cE1wQ0FycEZidTI3RDZnelBmZFIzS190RzBhUWM3WnVNQTVMRm9pLXp4MWd2YmVodEV6cXViMWN0WVlGdTRraXdxVDFYek1haWI1bWd6a1FWdTkyOTdiZWRYaER6N0V5aWJIbTdrZmRRZTRPY1NLWDQ3RGJKd29sc01TN1ZvTERHNTRpTzYzd0E3WkF1QXFWU2tqbUpyWnJ4Unk2eXk1bERqVXU0aXRBdlFQTmo0RTN6RmVuVTV2NjFoMXBzcENSRnJRVmpTU0NoakVaQQ",
-      "publisher": "ET Defence",
-      "source_id": "et_defence",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-28T17:29:00+05:30",
-      "fetched_at": "2026-12-30T08:01:29+05:30",
-      "project": ""
-    },
-    {
       "id": "1768c9fc6f3237ca86aa",
       "title": "Sagar Defence to supply maritime drone systems for Fast Patrol Vessels, Coast Guard training ship",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSkItSmZodHRDOGl1amRxc3JqWkthT3dCaFJLQWZsREdZbWl5TVB6ZWx4VHJhNGpOaS1RV1lVamc2Nzh5aTk2Z1FuZ0dsbTA5eE44QklJUlJHSll3NVRvdnFpc0NQdVp2NmFYZFp0dVF5RjhYMWZZTjA1QVp3UmtYVU1WMFRPaHlLQnJoYlB6eGdKMkwwZGc5ZkJ0MGN6MURCRlR2b3d0U2Rjc1M5dDd6blZCeTVJTldhZ1BLaHBVUll5U3EydGdVbFd0UnB1UdIB0wFBVV95cUxNWVFTZDlnRkhNVE9rV2hkcEg4Ri1KRDhNOWM4b1JuNThJUEhleGFzMV92ejFBZ1k3Um0xOWc2SGo2VVVMTGpoZGYtTDBwRFZRNkVpVENnaEZWTWJkU0oyNjNHRDd3b29pWU5INDl3VjZMcGJIc2tiSVRZZmlMVGVJWTJoanJxREhmNHBFZEJUdEZBcG5ZV3g3bE9SYWFLUENXNHBXSWdQaHNXdWVlT2RqU0ttTFRFcmpURVprMXVIXzRDaXlYRW1vQk9lWlNGbzQwVHNr",
@@ -702,30 +595,6 @@
       "verification": "REPORTED",
       "via": "index",
       "published_raw": "2026-12-28T17:05:11+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
-      "id": "3b0b4deb57cb3679603c",
-      "title": "Indian Army Weighs Longer-range Artillery Push",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOazhUSG5HSUtiRmRYU1NrdFEwRU0zOFJXdXdybXpQdEtzOUVxQ3hjX2FxbzNwdXprdzBUblVDSVVBdmF6UXo5elVyUFRlY0tVNWdxc2FQaThaN3dya1BkSmg3RWNJRkFEUWczS0hDZW1LRG8wbmZ1aUwzQmFIWEYtVQ",
-      "publisher": "Raksha Anirveda",
-      "source_id": "raksha_anirveda",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-28T15:56:03+05:30",
-      "fetched_at": "2026-12-30T07:37:00+05:30",
-      "project": ""
-    },
-    {
-      "id": "970732e50cabc825bb0b",
-      "title": "Indian Army Weighs Longer-range Artillery Push",
-      "url": "https://raksha-anirveda.com/indian-army-weighs-longer-range-artillery-push/",
-      "publisher": "Raksha Anirveda",
-      "source_id": "raksha_anirveda",
-      "verification": "REPORTED",
-      "via": "direct",
-      "published_raw": "2026-12-28T15:56:03+05:30",
       "fetched_at": "2026-12-30T07:54:20+05:30",
       "project": ""
     },
@@ -742,51 +611,15 @@
       "project": "amca"
     },
     {
-      "id": "e9fbe0626f0b90289927",
-      "title": "IAF clears Kargil runway, steps up Ladakh relief",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObTRJNjN4YXRRcXJWOVZlUzl6Zkd5ZklQS2NKaER1ZFdoMGpyeVFOWnIxbVlYUVpnbU1Vel8zdmIwck84RmlQX0VfS0pscGR3Y0dJM0RpMlBucUtjLURVenBmVlpPMHNjOFlQOEVyd1BmOWxScjRRMV9zTUQ1cjhUN2VRVVZ0R2NmU1VNNXBRd9IBkwFBVV95cUxPNnpGOXZZMjJaN25Ud0xGamE4dkZ1b0VfMFdZUmRFMFpadXhGY253WjRBUkk5X09mZnZlejdneF9vYXBBdUpGQlZieHc4d0xOMl91bDJmR2hONklJdkpRSkpqaFA5Rklxa3BVRHRwTlljUTdfQ05TWWF3czdMblZXQmF0RG5OY0RZWWJMLXkydzB3bUU",
-      "publisher": "The Tribune",
-      "source_id": "tribune",
+      "id": "54c8fad835ebcda5a047",
+      "title": "Pune-based Sagar Defence selected for supply of drone systems for 14 fast patrol vessels being built at M",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQOHBIREdsWjNYQ1Y5WndXU3JHa0Nucmt5NUU4TkNEMzg4MV9oSHR0MTdHcEdMcGZrbTNLYTRybktzcWN3MWlfOFBFeS1LZXJfak5zY2NmVklZaHlvQTF4YS1vUTdnY1JJaFRoZkMxTEZfUDBZWmJpcXZxaUNLVEdZd0dSeFI0Vlp1VW5adHY4Q2lCaDZHdUJDSklPTkExUVZySTNPSVdmYno4ZlBPYUhiZ2N5c0tVNkg5Q0ZVcHY2d20yekhzdjNGVVkxSFR3Mnowa2ZjTUsyc0YzVXVxd1hSMFFhNmVfZDg2WUFaZi0yQlVjTWhfQ1JpVXJNN1l6MFBubGdoVlhqM29mUFFWbjJVOVFxRnNEdW1LcHlQQUFBaVJOczFQ0gGqAkFVX3lxTE11Z1hma3N6UEFmQVpaZUh1ME1LYjQ5R0t0SXlmX2E3blFZdTljTEJNVzlLRVA3bEp0Wlc5Z0ZVY1EzbEs2R05DcUU4VE90WlRkSTNVaktZb1FjcEpoNVdKdWs2d2VDTENEWXhNSTJ6OXIyODhDQ2lqc2d3VzAzUS05RnQyUDktYnNFU2RENkZhc2h2b1lwcTFhTmc2b3JEeXhHV2F2ZjAyZjhNODNLNFZ3MWJzYi12UksyRkRmd3dSbFNpSmotXzdNcXNPemJubGVwNGRhcVhvZ1ZaYklRbUhPVmNNek9iRkl2dDBEUkJvTmx3TnNGZW9RUlBNZktWZmNQNUJzZGg3OWljcjNZb0hnOFNxWUx5UlBHTDUwZzl6M1M5aHRiUktZVEE",
+      "publisher": "Times of India",
+      "source_id": "toi",
       "verification": "REPORTED",
       "via": "index",
-      "published_raw": "2026-12-28T13:30:00+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
-      "id": "bd72b94967d029f2a3c5",
-      "title": "make in india defence manufacturing",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOT01Bcm90TlBVMjNOaS1ESjJMMDYwYVZUT01wUWdsNHp2b2VqT3g5UjB3ZVdMODdmNFYzSzhmbWRvelhDbUJwY0tTemlEWFdSZ2k4c09GTDNSUzBtTFREdm15ZHhTRHpnSTNZbnlISjlHLVlQYkFLRXFWaThNTkNWVnFjbmhWMG8",
-      "publisher": "ET Defence",
-      "source_id": "et_defence",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-28T07:44:25+05:30",
-      "fetched_at": "2026-12-30T08:01:29+05:30",
-      "project": ""
-    },
-    {
-      "id": "a421b3448628fafbf6b1",
-      "title": "Russia leans into local defence deals with India",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTTNuMU1WdHR1QnQtYkVIQzRwYy1qTVJfdDZuX1pJRHpjeVZvT2d4Slg1VXdQbjNicUZOa1liMVh0SVFsZFlGXzJ3aFFGTDFmOGlsb2hNQ2hNVWxRRm9pdllJZF9yRW52dmwwaURKb09qcWdZS3YzQnN2SlhKU1phdkpSb2ZqWFlPZlFJVlFGcFlPMmM2alVSeVNULWZFenNBUHFqZWcwMFhwcDVZcWRKQ3VCOXlGaG13UjhGTVF2aWJMdkHSAcgBQVVfeXFMTUYtVnRkNF9wY29ldEMzX0poTm5ocFZEeGxabGl0RDItQlpWVXZhMG04OFF3bnhYRmtmVzVpM0hhYXRFb1RxNUN3MGk4WHhqbjk2WUhpRmQxWXJqYllQMzJzamRKVG9RSWhNclF4MXRsbHJKczE1cHRvVkFOMk51STFIU2Z1M0t6SWlTVjhHZjNveGc5Vnh5bmpEdGxkNzNkY2ZpNTN3UEoyY09VaEdSTmNnMGl2dUtSZk9ORWUwUnUtejBvVkNLUlk",
-      "publisher": "ET Defence",
-      "source_id": "et_defence",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-27T23:43:45+05:30",
-      "fetched_at": "2026-12-30T08:01:29+05:30",
-      "project": ""
-    },
-    {
-      "id": "94ae5674ab58caf88f67",
-      "title": "Indian Navy gets its first woman hydrographer in Goa",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT29sTTZLWmhwVmZvNVFGQlV5b1BKSE8zUkxEUF9XU1hoaDZ3b1VJTzZTdzF6bk00TjEwbEstUnViNzRMWk5qOWhvOXExWG5RYjJKdmtHalltai1OMG5TNEtzMlAtd3FyMmYxN1E2clc4REpkVkJMelQ4cGNxS2I3V3FnVF9lZmhHUGFIQmRYekpRYWI1ekJaN0pxRWRfeldGQjI4VEY0R0ZYdUlxR2lFRTZHbDhSS0tKb0dybEI0d2JSU0puRHc5TNIBzgFBVV95cUxNM0J4VDZmSmRudkN3U0x6UGxhQmFjTlM1U0g5SnJrUmxHcmZjZlZDaW5IQzFtb3poYWJ1ZDk0aUE3SXJGd2JPdEU0YTVUMDlKMGt0Y2Zhd2dNbTRFQ3RCdG9NcjYxbmZJUkI2Z2NERi1YckQxNTVFcnZ1NW9BZDhDenNMS2J1aFZvak5fcG0tNU91UlFyTDktZHdZVlJTeEF0Q3BLOWJBUklPT3gzNkdHSUgtcndkdlc0b1Z1S1pyUENsWlFfSjZ5Q3Z3VldYdw",
-      "publisher": "ET Defence",
-      "source_id": "et_defence",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-27T23:43:45+05:30",
-      "fetched_at": "2026-12-30T08:01:29+05:30",
+      "published_raw": "2026-12-28T15:04:00+05:30",
+      "fetched_at": "2026-12-30T19:11:54+05:30",
       "project": ""
     },
     {
@@ -800,54 +633,6 @@
       "published_raw": "2026-12-27T23:43:45+05:30",
       "fetched_at": "2026-12-30T08:01:29+05:30",
       "project": "heauv"
-    },
-    {
-      "id": "4c20babb53d169c9a83e",
-      "title": "India's defence tech boom gets real",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSU5qUE1Gc0pxdk5Fck4tUjhkc1JkTmxfV0U5NUg1MUlCMkJZZDBISzZ3NE5GRkpFenRMd2VoMDdmYXE1czAwT3M1Z0gtSHRpVl9RNVJEa05JckU1NUZ1S1d0TjdiUm1UZGFHNGJlTWJiQXBUU2k3eGhrQTJVcERoQWJmUmVaVXBxd3JyQk1Hbk50ZWRfVWE5d1R1U0gyeDIzNERrN1Jn0gGrAUFVX3lxTE1XS2ZaUy1iNGs1S0ZTbnk4S1A4UkZkaTNGdHV3RnVKaXNJUVRSZmRjUGs5aWp3ck5zcU9udnlMOHlWVy1hQ3VNd1RHc1hSU2pyYTMzMjNuYmRRQ1ZPLTZzRmFZcnpfTjByc3lpcjVhS2RRR1VfMVdJaGxDRUVkclJIclA2ZExWdElsemxWYnRwbXRveDd5WC1pUXRlUHZfcGVsdVJmTjM3X1Jlaw",
-      "publisher": "ET Defence",
-      "source_id": "et_defence",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-27T23:43:44+05:30",
-      "fetched_at": "2026-12-30T08:01:29+05:30",
-      "project": ""
-    },
-    {
-      "id": "6a88233965987c15ae81",
-      "title": "Why Turkey’s critique of India’s fighter jets misses the point",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYVFRRnRpb05HUU1xMFJfUW5PTXhnd1JkZHhSeVN6NmdLR3c4Uk9QcE9qTkk1X0c5S2dQM09aQU1FZGhhZXR3ZlRhcHFISEU3QlJBNHdWMG5IYzNXVkgta3NTTmwzR0pkb0hLaWpwczRKenlaVEFiNnhmdEpYaDN0WUZqX3pNNjJZanQxdTJRdEVnOWVjRDR1ejMwSk9CVU1CSF9GME5YcWEyQXJERzZzSFdlQzdoVDE0RHBzYzlNVUxtRHF0ZjRzUkF4TEt3d3fSAdQBQVVfeXFMUE5URnh0MGVFeDFkZnBnMzZJdXFWTE1GeXJpSUI3eUdGemRfcDRhVk5MdEhRYUM1cXlMLUwwOTVVR3hHOGlWa2g3Y0tFb2U0VERSQTcwMGdubExyWUthVGpIdDlPRlF3SnRmZk9YQ3VIZ2dLV1BIbWkwTXphNEdMTDFHZ0lTZ21XSVQ4Z19CWENsNDRtcUVnZ1c2LWh3aXIwOUpCa1U1c09IWW9HM0J2cFlKSkoxTktaTk9HUGZNeHI2M2dtNUFYNUwtS3VWMDY3S2taQWQ",
-      "publisher": "ET Defence",
-      "source_id": "et_defence",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-27T23:41:48+05:30",
-      "fetched_at": "2026-12-30T08:01:29+05:30",
-      "project": ""
-    },
-    {
-      "id": "df42f2d3997038825be9",
-      "title": "Russia leans into local defence deals with India",
-      "url": "https://defence.economictimes.indiatimes.com/news/military-systems/russia-leans-into-local-defence-deals-with-india/137089450",
-      "publisher": "ET Defence",
-      "source_id": "et_defence",
-      "verification": "REPORTED",
-      "via": "direct",
-      "published_raw": "2026-12-27T23:40:09+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
-      "id": "caac9f47644131b32ab2",
-      "title": "India's defence tech boom gets real",
-      "url": "https://defence.economictimes.indiatimes.com/news/industry/indias-defence-tech-boom-gets-real/137089427",
-      "publisher": "ET Defence",
-      "source_id": "et_defence",
-      "verification": "REPORTED",
-      "via": "direct",
-      "published_raw": "2026-12-27T23:38:57+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
     },
     {
       "id": "90bc69fb664da569da7f",
@@ -874,54 +659,6 @@
       "project": "amca"
     },
     {
-      "id": "9c66be6bf0018ac0fb34",
-      "title": "Indian Navy gets its first woman hydrographer in Goa",
-      "url": "https://defence.economictimes.indiatimes.com/news/military-systems/indian-navy-gets-its-first-woman-hydrographer-in-goa/137089370",
-      "publisher": "ET Defence",
-      "source_id": "et_defence",
-      "verification": "REPORTED",
-      "via": "direct",
-      "published_raw": "2026-12-27T23:36:03+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
-      "id": "ae555f4034f472a660e1",
-      "title": "Why Turkey’s critique of India’s fighter jets misses the point",
-      "url": "https://defence.economictimes.indiatimes.com/news/manufacturing/why-turkeys-critique-of-indias-fighter-jets-misses-the-point/137089256",
-      "publisher": "ET Defence",
-      "source_id": "et_defence",
-      "verification": "REPORTED",
-      "via": "direct",
-      "published_raw": "2026-12-27T23:33:04+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
-      "id": "15bfe00e5fae12abbb2d",
-      "title": "US defence bill seeks to strengthen intelligence cooperation with India",
-      "url": "https://defence.economictimes.indiatimes.com/news/policy-partnerships/us-defence-bill-seeks-to-strengthen-intelligence-cooperation-with-india/137089184",
-      "publisher": "ET Defence",
-      "source_id": "et_defence",
-      "verification": "REPORTED",
-      "via": "direct",
-      "published_raw": "2026-12-27T23:28:51+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
-      "id": "af1087a56acd8c127d49",
-      "title": "Indian Army extends helping hand, carries pregnant woman through deep snow to ensure timely medical care",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPa0Y0V29meU1YVXZoS0tfVkZmOVRqZEJjbEx2dUpaeHlxU05udmc0VF9zSGc1UjNDa0dSeHFrOTBkXzh2d0N5TVA5RWxaYUs2MzJzQ0VDZ0xEU285QTFsWlRxVWVYSjI3bDFEc2tfZlE5NTM0clFSQlBRcm1Uck9EWlh5NVdjYm40U1VMM01MV2J2ckIzaVVrX0E5Q0dCN1F3OFRoakRxUHNhdUY3Q0xQTHZ6b1d2WU1pejRHQzMyLWM1d2ZERjZMZS1WOEZIVHRrNnRPaG1rck8tV2RDeW9keGEzZVc0Q09GVVNHQWtxTEtKV0prUzNvdmJyeks",
-      "publisher": "ANI",
-      "source_id": "ani_search",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-27T20:24:00+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
       "id": "1287ee973df220d11406",
       "title": "EyeROV First to Complete Indian Navy Order for Indigenous Military-Grade Underwater Robots Worth Rs 47 Crore",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOY1JnbTJGUGg2aDVOTks5YUhRLXBPWGpBU3dDYjQ4NjVSV3E3bWkzc1F2Zl8ydTBzRFNydWZoTWlrZHRUTHVERzhVSzZJVUhyVFI2WmxkMHRwTFVFSGcxdGFMTFlZN1doaG92NjZibDVmam83SmpFWVNvUnlfb290ZTQ5VncwZmdKRzlJdU5kSkVWV3g0UVdxSWt2QjBQaXYtNkFMSVZjdjNrM21ScWFNbzBCZjhiX2tDeXJXeTVrSjEyVXJhU2VreUdxdzQxRWRoT1hR",
@@ -931,54 +668,6 @@
       "via": "index",
       "published_raw": "2026-12-27T17:50:28+05:30",
       "fetched_at": "2026-12-30T07:37:00+05:30",
-      "project": ""
-    },
-    {
-      "id": "d1dcb67a4cad428906a0",
-      "title": "‘Unparalleled courage’: Rajnath Singh lauds Sikh community’s contribution to nation’s defence",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVnZ3UmJIWEVOcF85aGJ0STc5ZTIzZUJuRnQ4T0lnZjZxNWFFcnVJWHY5WEJ5MVJYX25uRDFVMURadEpHWWVWN1dhVXhFekozMi00di1VSWtxVlYxbTlBSzZDQ3kydlFidWtDUXg0TDNjV2VQcENzQ01zR2Z5TlZad2V5dkE5aW9zbHRzOURhV2RTMnc3UVo2eVJsVFh5bFc3Y0RFU1N0RFNIem9S0gGzAUFVX3lxTE84ei1GQ2xJZVVPNUdCYTB3enV6d0JLRWFBSWZwSEhhWkp4Z3dIRDlLOVF2TmhNQnh0cDBTbXdlZVpXd081YjRYUW9kb2dKeU55RjhZekF4Z0wzUG9TckJrVENvdVJrWHM1ZHZ2bjFFQ0dzQ19YM1lIQ3lxYVdaTVBCMFZfa09vZVVhaTZlWTk4T19uVmJGNDY1R3F2YVJGYVkxbjMxT1ZhejBSU0VIeDZKdkpn",
-      "publisher": "Indian Express",
-      "source_id": "indian_express",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-27T04:09:35+05:30",
-      "fetched_at": "2026-12-30T07:37:00+05:30",
-      "project": ""
-    },
-    {
-      "id": "f0b03d07c8a77e74f69e",
-      "title": "‘Unparalleled courage’: Rajnath Singh lauds Sikh community’s contribution to nation’s defence",
-      "url": "https://indianexpress.com/article/india/rajnath-singh-lauds-sikh-community-contribution-to-defence-11022229/",
-      "publisher": "Indian Express",
-      "source_id": "indian_express",
-      "verification": "REPORTED",
-      "via": "direct",
-      "published_raw": "2026-12-27T04:09:35+05:30",
-      "fetched_at": "2026-12-30T07:57:07+05:30",
-      "project": ""
-    },
-    {
-      "id": "9d87e9c82bdb6ad288c6",
-      "title": "A new flight to glory: Former IAF Squadron Leader from Phagwara shines at Mrs India World",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOalBwZ0V3MlZ5N0kxZWwzenJWUnhoZXlRRlRtS0NJZXpLLWY2Vno1OTVnM3FzSlZjQ0VRRGMxSWFJNV9lNUo0eXVLOGtKclhyUUpxYzVVQ2VKZ0c2WS1hV2MtWU9nRkhZMDZoeGdPWEdNa3BTR1p3YWRra01LZkcwQnItQkt3VjVzSjFsY1gtZ0FEUFhSck5RVzdVZEhKdTd4NVZCMmhhUFhJb1hoeVZMdno5cktDbFlCY1RkM0swVElVT0ZVeFlxeTJzRUtWUTZaQ3Jv0gHXAUFVX3lxTE1GM0dwNVZpSHFkMi1mYmZ4MC05ZkhRX0xEaXl2SUhNcENzTk1SQVZaN0tEOEZxLW03cjBTQ2hMc0pId0MxZ3QzbjUtZWlieVJGX1JuX1lGWHNkR1F0NjVvNzJEbWNfME01NWtaMV8xb0MwOVBDQ3B0MUUzWXY5ZzdVZzBITlhlb1NLUEtoZ2k4cFRkYWd5TEEtQ1MzYU5ZSmk0a3J1VmZiOXBtXzRIVnVVUDBzVFNPQWRHVy1IaTRWS0ZzdGZMWDhsckJzNVo4enlBWHhGdHlv",
-      "publisher": "The Tribune",
-      "source_id": "tribune",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-26T20:06:40+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
-      "id": "0b2efb2201142d90cd88",
-      "title": "Sikh community’s contributions unparalleled in India’s defence: Rajnath",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd0ZRMXQxVHh6THhVWnZjUDg5eFpXVE1vb1czblQ1bEVYY09oaU84U2hjLVdEd0hHYU5YN0ZNeHhGT004NVdrMkFTNkFtTDNZeGRzc0RXcTJaZUl3eVoyeUcyQ1hsMTM4WWNTcms0dEFGRFZLRWZGMUExbGFTUklwb0VnOEZyR0Z6M0dqNEF2SlIwWFpHT28yTmhXYms1a1JYV0dma1N30gGrAUFVX3lxTE9YUEZIX0VQZkJHOVdHSjBjbEZVSU9scXJkbFBoQWlJaHotdTc2dmpfX0VIbVZYMkh2dThJV3Jkb2lWbXY0dktPRzJwQUJqYjVQZVNLam1MdjBNUU1iTnJDOVFjSHI5bXZrRktpc2NVT25XZUZrbWpDR09felIyNzlpZ3ZwMTdIel90eklIQWZlcWJiZ1M5bzBDVWxUZXpTLXpwdTdjRTgwUGVCWQ",
-      "publisher": "ThePrint",
-      "source_id": "theprint",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-26T17:16:02+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
       "project": ""
     },
     {
@@ -1018,16 +707,16 @@
       "project": "heauv"
     },
     {
-      "id": "63033bf60268aeeb46b8",
-      "title": "Meet Ankur, the indigenous aircraft on which future IAF pilots will learn to fly",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSDVieks0YkUzRXZNb3FBaV83cmU0MFFUZDdsV2gzUzkwWTVkY0E3YWlKaFJOckF2VThaMmtpRVFidHg0U2RPZjd4TmpfcE5YX1JzZF8yblMyTUhkb00yZjVvLVpkZkhPQWpBdnNkTjZMQlM3UWxSN2NlTnBtZW9MY3paakw1Ulk1RnN1T21BRldYb01OUkdrOHFuRUlLRmJ5X3lDNDR6d9IBrgFBVV95cUxPTi14OHpneDZURWtuamMtRER0V0hmbHlIU1dNQko5RVdYZmZzNWUybUtPYmlLY1k4VzUxMnA4d2Z1OVB1akN3ZFJFZlUydktsOVVGTk9OMmZ6TkM0aGxlVHdXLW9BSGV2RGJfYkdjZ0pHLTRtSE1BdktVc2FKVTBZZkNSV0Nlclp3dUdKd3ZEUHNrTFZCTTZFVTRsNVdTc3h6VmlOODNQRkl5Yl9JZlE",
-      "publisher": "Indian Express",
-      "source_id": "indian_express",
+      "id": "a202381f0a533ad187e2",
+      "title": "It’s official, Bharat Forge-led consortium confirms it has won Rs 15k cr AMCA project, will form new comp",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQZ0xrQ296QnFpRThQMjc1RE1DTDZDc0JBNnhOWlFHT2VhNUxTV2ZybUY3YWI0RkVPb19GWlloMXlzZTQxaVZUNWRGSzVsLUhGVnc4WmkwUVhoSDJacWJURjJkX1RmeEVKT2paUDdZblNXcHk2WXd4QWRfQ0VqQ2ZPZ3RhQmozZEJOT196NEtqMDVpbXBFNWl2WGhIU1d0LWtnV0R1cHh4c0ZRdGd3cVlZTk44cHBZNWE1VVUzWWF3TnFFTzB6RnBFM2dBUC1aZlNKLVFJTjYzbFFXcjlOVEVmZTJIMlpidEc2cV91eGpTeTNMNGdvSUpYZjBwZTRBTXB0M21KOVhn0gGLAkFVX3lxTE9Qcm5GRmlCZXBSZGpGeldySFdqcmwwNER0ZThhLUpDWGI2WWJIUThDR0hNb2M0LXdjUFR3Y21EbVFFaS1PQURoTlBjUC1keTZQZ0FWWHdueWdZU185ZWwwNzZ2MUNBeFhLSkt1VDJzMlc1MGlUcHJJbGNWVzRrTjllMkJJcUl4Nkl4V1I3OXZGUXZUcUxxVlhYWnFmWEZnY0IxVThWTkFwaG9FTGdsYkI3UmViWG5CaFJsWTh0d1R4MEM3T0pBU3ZLVnJEdGl6VTV3VnZtb1F5dGE4S1BjX2ZURmprekpVSzEwektBUkhqUUZVN25nWjdoNGhyX3NrRFNJdTFpUXhhbExwYw",
+      "publisher": "Times of India",
+      "source_id": "toi",
       "verification": "REPORTED",
       "via": "index",
-      "published_raw": "2026-12-26T10:32:07+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
+      "published_raw": "2026-12-25T23:07:00+05:30",
+      "fetched_at": "2026-12-30T19:11:54+05:30",
+      "project": "amca"
     },
     {
       "id": "d2328277df0d313a0547",
@@ -1040,18 +729,6 @@
       "published_raw": "2026-12-25T21:03:04+05:30",
       "fetched_at": "2026-12-30T07:37:00+05:30",
       "project": "heauv"
-    },
-    {
-      "id": "69bf7726f9bb2ebb9b51",
-      "title": "DRDO Conducts Successful Deep Dive Trials of High Endurance Autonomous Underwater...",
-      "url": "https://raksha-anirveda.com/drdo-conducts-successful-deep-dive-trials-of-high-endurance-autonomous-underwater-vehicle/",
-      "publisher": "Raksha Anirveda",
-      "source_id": "raksha_anirveda",
-      "verification": "REPORTED",
-      "via": "direct",
-      "published_raw": "2026-12-25T21:03:04+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
     },
     {
       "id": "909a074404f2447eb673",
@@ -1076,6 +753,18 @@
       "published_raw": "2026-12-25T20:59:10+05:30",
       "fetched_at": "2026-12-30T07:54:20+05:30",
       "project": "amca"
+    },
+    {
+      "id": "d2e3a1fd6bbee2b561dc",
+      "title": "DRDO conducts successful deep dive trials of underwater autopilot vehicle HEAUV in Arabian Sea",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOaXdoTjB6OEl4VmJBZDM4eDRkbXgxdVo0UWVEWks5ZWw4OVMxdFRjeExyZkVvclZfUFRlaDd4RHR4aFJ3ZlYxcTRNRE90Tk02dHpUY0czMXhXcFJOQjZFTi1ucjFpU0pKckdtVkRPY3M1TU1HYWpzSlluWXFZbHY4bk51YTRpYUdtS0VSbEdDWnhETWJuVjllaXZiRUZJQkFXaWpnN255dnYwM2dpeDBLSV80TFlxODc5SFNXN3NkRlNuNDhNRVYtMzczdTI4OUU2RzdtazVWTjc1WFEwMkoxWlY2SDRxWnJCWE5MaXU0V2tTTXNLX0JJYXowT1dFUdIBgwJBVV95cUxPVGNnT08xWTNwTDNDZTRXa1ExZVVYQ0x0bFZJWFE1UEpNNVFEQ0dRaWpSWmxtU2ZmSzhtNWpXM05EZDd1dC1YM2ZlYUM4R04yakNjMkhLWjJ5RENEaVEwVnhOQ1FDR2FaUGV6ckVkeVlreGl4QWFFdnVBOGVKRFFfZVpIb3pMTUtZZVV3WUd0LVE0THhZUk90aF9FWDFpVm5HcGVKNGtfVTZzVS1jalRVUWJPX29ZaFFWXzJHS3ZxMmlhVkVYVVlId2JHSWlpQl8xMFV2a1pLcWJfNFBRbUNpeUJhSERPalR6V0tEdVhqdERVY0t0dnBGeFNiSVI1WmpPMVJF",
+      "publisher": "Times of India",
+      "source_id": "toi",
+      "verification": "REPORTED",
+      "via": "index",
+      "published_raw": "2026-12-25T20:34:00+05:30",
+      "fetched_at": "2026-12-30T19:11:54+05:30",
+      "project": "heauv"
     },
     {
       "id": "c3d0958480b40ceae670",
@@ -1114,6 +803,18 @@
       "project": "amca"
     },
     {
+      "id": "63b32bf05128a56ca01e",
+      "title": "Deep-sea breakthrough: India's underwater drone HEAUV aces trials in Arabian Sea",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZUlrMGVnbEVaTGlaRW5fTnJJeUpTX2l2Z3pVUmZhZjVqYi1ncTktOEVtemc0cmNBeE1KNmhwN21KSDcyTlNzRGNaVXB2YXZqTzFXRFNxX0VQSVNzYjBhcDVzai11VzZJa0dXYl9PM1hMaU9qcEUzMmREY3dPdmVOa19jS0NuVWEtWEhpT2xVUklYT181QU1kNzN0eFFXLU1JRkR0WWxPSzNreHVqajRhUUktQVFXbFVXeC1jbTl4bkdDVHVMdDR5TGE5R0MtRUJRS18xaVNBa3RnOGNNQmt2T0k4eDBNWWlQ0gHuAUFVX3lxTFBJZFpyeXV2TC1yaHRkczFLMU5kNk5EX1Y5NVIwNXl4SFpYY0hpd0hzeEpFQzVmWHJBZlNqVTY0MU9Fc0xrd2pvOUFMZ1FPUVlaWUxlUVpnendVeHpVVjlPZkdwWjdiam8zSVVKUkN6djVYUG5BT1A3RE1VVVdDYmxXRXMwN1h0S3lBNmtCQnRHaXRGMGFORlRzSllXMVh2WlU1RTd0TDBDanloNlRBUVhhd0ptX3ZodmprZjgwUnlFdzB1Rm1tdHg5OHR2dFByc2NIbGdRODdRbV9aWHR6bXFmUm9JaUpRNjhJeXFnQnc",
+      "publisher": "Times of India",
+      "source_id": "toi",
+      "verification": "REPORTED",
+      "via": "index",
+      "published_raw": "2026-12-25T16:00:00+05:30",
+      "fetched_at": "2026-12-30T19:11:54+05:30",
+      "project": "heauv"
+    },
+    {
       "id": "bfdbe5df45a587c2fa94",
       "title": "DRDO conducts successful deep-dive trials of High Endurance Autonomous Underwater Vehicle",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdUg0cUVMTHNzYldxVzJDd09rdWk1M3NKWFdzVUJsaEN5QWRtVEhrbjNGSllYQTVVNnVZUkNYUmpSbF96cmpuVUhvWDZqU3c3OXA2WFJQczF6Yk5OMXc2cG1CMnBTRUVHUURvamNEVTRGOFdJSnlYRXp2X0RzLTRLUjVaZjZzR0NvZDFyZm5mWG8zQ0N2cU9wRjIzS0RaNjlmUnpyTDdsbDRzdnFSSGpBcnhEWUpuelIyR211a25veUtxZmw2a0RFVUs3NDk5c3p3WTFnQnZZSXoxaFZqM1pIcWNGd2NMRWozTlE",
@@ -1138,18 +839,6 @@
       "project": "amca"
     },
     {
-      "id": "8f6a7463b0f09d760866",
-      "title": "DRDO conducts deep-dive trials of autonomous underwater vehicle in Arabian Sea",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR05hZEEwTlpzYmpreXdaN1BwMjN5NmtwT0NCTDI4NXVPUWhHdTNMVUFUT1NOTS1lbENPVGg5aWxIUWdYNEZRc0FIbGt6cktBRVFIYUVfdEpCU2dTS0U5SGI4X3hsSUxiOXF6cDFHVmE1RHktSGtMVm95bHNxbjhKdGphLWpQS0NIRjdDb2ZaaGpTTllvTzc3RGRMY1k5RHFoNEVTQXk3eW1oZmw5a2FwZ3h4U3d5eEZrS1ZiXzhR0gHCAUFVX3lxTE1kQVZvQ1VoMTY3UkJ3TXp2Q3hlZkRkdnc2U0Jmamw3Q243OWVRTlNwcUc1Ykh0ajRQLWQzRU1XLWMxY1o2ZkdyMDFrd05TanMyY3hQM0NaZHlzV081QmNjYWk5dnB2ZDEzMWdyX0ZvYTFfUzhEWEZzZGhSU1V5TmVWQjJJY3l4X3RNaXJXX0dfekx3TVFJbXFSRmJ0d0lEUWxHbUt6Z3h4LVVPR2ZYUVRfQnhVdTd5YlJQQ0RXWks5OVJ3",
-      "publisher": "The Tribune",
-      "source_id": "tribune",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-25T13:46:32+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
       "id": "c8aa3a388e268b0e6097",
       "title": "EXCLUSIVE: Bharat Forge-led consortium formally told of AMCA win, purchase order likely by March-end",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQU2ZhUkEwQmlESVo0czVick5sZklyZjdLOUMzSG1XbWM5bDFHQW1uQzE2Tl9qQnA3eURXejJVWlViQkVtV2gtVy1rc0tMeEIwNTZZODRuS3hOTS13emRhcktPNmV3NTZCSXVHTTlJRFFpYmp2UFdiXzNIenFnTDd6eGJhbzU4Ymp4NEZ4QW9pMTY1ZjVMbWhHUUpvRkJ4YXhnTDl0X2UwOFpxcVV5OVlTelhxZXROLVF2a002TXZSajZTT3VXeXRkT1BXZVFKTGhS0gHWAUFVX3lxTE4ycVZYRUVQUjhDY3lzMENEdkRtZW9kR0ZyYnhKOXBzTWY3WktYaU82aFUtb3l2MnJoVkxlUFlCcVBPRTZMa3lCZnZTcUhrLUZ4dGdMX3hQNGpMM2k0SzVxUDJhV2pjZW1IdlYxWVBTM3V2b21zbHd2eWxoSmtPV0JyVS1JVm5xbFBMeUtiSEJSaGJ3bzZOS0tjeVN6QU1WNWFPWmZ4dUtfU1pIQ2hOY0JzWGswdE1YcFAzTVI5eERaVnlpczlhVDF0RF9DLTl4cmMyT3ZheFE",
@@ -1160,18 +849,6 @@
       "published_raw": "2026-12-25T13:23:00+05:30",
       "fetched_at": "2026-12-30T07:54:20+05:30",
       "project": "amca"
-    },
-    {
-      "id": "ad845c64e46655aaa42e",
-      "title": "The Threats Matrix 2027: Threats, Priorities and Desired Capabilities for India's Armed Forces",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUURYUmU3cFlFSWVsVXIyRW9vaGJtYjRxTi1XSTZSQllZYnl3R0VxWk9VeldJX0hOWlVqeDloQnA0YXRNMHZLYTZxYXZDZmxSYnIxTi1GRHdNcUs3WTFNQlQwTVlVeW9ya0hOX2hGNkQ2dWRFTGNmalVIMzZlRXcza0ZINUhtYWMyUlF6MWJMMkhpN1ZqQlJzeDM1Z1lRM3R2UC1SVzVwbjBqRG95ajU0RHA4Ymp2SzB0WHVNUA",
-      "publisher": "Raksha Anirveda",
-      "source_id": "raksha_anirveda",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-25T12:44:52+05:30",
-      "fetched_at": "2026-12-30T07:37:00+05:30",
-      "project": ""
     },
     {
       "id": "f35ced40384db8ceef7a",
@@ -1210,102 +887,6 @@
       "project": ""
     },
     {
-      "id": "ddf496eceb2d259796f0",
-      "title": "Adani Defence says expanded footprint in 2026 with Prahar LMGs, Prachand fuselages; sets sights on ToT",
-      "url": "https://theprint.in/defence/adani-defence-says-expanded-footprint-in-2026-with-prahar-lmgs-prachand-fuselages-sets-sights-on-tot/3135671/",
-      "publisher": "ThePrint",
-      "source_id": "theprint",
-      "verification": "REPORTED",
-      "via": "direct",
-      "published_raw": "2026-12-24T18:50:31+05:30",
-      "fetched_at": "2026-12-29T07:08:00+05:30",
-      "project": ""
-    },
-    {
-      "id": "ae6ad4adeb693f7570be",
-      "title": "Adani Defence says expanded footprint in 2026 with Prahar LMGs, Prachand fuselages; sets sights on ToT",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZHpyVzJTVmdPaDJ2RTJ0UXgzaUxmRWg3SmxVbVlIVVA4Rl8yWlJIMF9rUS1aOTBuODNzMkdXSVA5VkpyWHFyU3hUemZJZmFjcVIycTFBNVF4VmN0RU03dXlhbGMwalNYQ1R6WUlza0ZnaG13eURaZ0VteDhBNEtXS2RTWE9jN0I3NzVkVFhtZWZsa0xLZnZwLXJZZlRzc2tIdzhqZEcxNFlPRVNhUHdnY1RrdV9kR2RuMnJ4dmZYc1ZOVWhmbzhKNmUxdkhLTTMwOVFB0gHYAUFVX3lxTE1JVlcxakQ1WG1GbUk1S01WNUNFc1hla0VOdVMtcWJXZlVMa0dWOFBMX0pHcnlSMGp0a2VuRHcwSkVCcGJVMEdIaHcxU0tzWC1USzhPd3R0TmlxX09ta2VuNzBHaFp1TVd1VXNPajZpX1d0amdrbkNobkYwS0Jkb3gwYmUtWmYxZ2pBZ1JRZ043cjJNbHB2RFZXYnFTWnRqazZCeTB1Z1FSRVBtVHVjZGJCZ0xkaDdNZy10OEtONnE1VmNncFdzLW00QjlLVHVYemtLUG80enNwcQ",
-      "publisher": "ThePrint",
-      "source_id": "theprint",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-24T18:20:31+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
-      "id": "c029fde557fba14cc456",
-      "title": "India, Tajikistan hold bilateral Defence Cooperation meeting in New Delhi; review capacity building and regional issues",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPcDIzM0xXLVRkakJ0UFp6UmhlVnJzZm4yWVpLVEpiaFhoVW8yWnU3VzBXYnNoRUtVdHlVaTN2MEgtZXZqOGhqSzZ2NFB6N2VLVDU2MlNiVkJqcmw4LU9RUGdQd0pCWm9CWlZBdVFZOGkzYVBSLUZoSHFjLUxjNzAxdjBENHZMTGhxWE9XcDlkdmJHeUFHcW51dUNjdUlTNW9uWjZvaGxUVlJjLVVBQVNFTzJwaExVei15TzJTUjJTNlR4aHNOajBxQnRSNEtIdUVST3pya01BNUFpalZTWEdGNmdiendtdGt6bUJfWF85WdIB8wFBVV95cUxQSXRQRHZwMmdYSlE5N2xpUFZmV2RCNVR6cHJETkh5UXdJcnpwdklLSE5QRktnMlVENGdOZzhnRGNvUUJHVlRBWm1tS1pSUE1QWnhzcktHY3AzX3NyUnI0YzJ1VzN0QXVONUE0LWFQNWUwaHNiVTlKcFg0OFR0YVlRUEswWHVYVlF1WkdPdEZPeTMwU0RoUEtURVJnWHl0eC1rbkN1Z1I3N1drVnRhbEkwTXFINlFBMDVVV0pIMkxlR0tLdklJbXp5OFhGbndscllEWTdsNUI4RDZVTmJjN0tOWnhCOEhZdmxKQldsMTVWZHM2Z0k",
-      "publisher": "The Tribune",
-      "source_id": "tribune",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-24T01:22:13+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
-      "id": "09292d72c8a2fb1f6ffb",
-      "title": "India, Tajikistan hold bilateral Defence Cooperation meeting in New Delhi; review capacity building and regional issues",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOcGZCMWV2bXZDRW1wblVVTU5jSWVQWVVsMHhweXhBaHlacEVqcC0zVEl2X3FWU1dMNVhHczgzUHRWczdZblY3UDlXZi0xVXR5OEhjQ0JvbVFxRUdac2pJTG5jdjZJX3U3cEE1MUtwQXo5R3Nqa1B3dlVaMjctR290UFFhbWk4eUdOSUFDMGhRbnJHTlRfU3NQYTdxdVJoTmduQ3I1ZkJFRENrcXFBMEsyNnU4d3dmUmlWSjJiWFlsbVZEQ0IxLVZxNE1FRlE1TG1oQ19fbW16V0RJMU1VdTdsc0NIZENnMmVWeXlQeDZlTUY2NzFhZmtXRXFweXpEc3pN",
-      "publisher": "ANI",
-      "source_id": "ani_search",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-24T01:21:00+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
-      "id": "d90f4bce17afd3594b4d",
-      "title": "India and Morocco work on expanding defence ties amid evolving security landscape",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOVlxVjdLaWkwazdhejhQY1pIeVYwRF83S3JGU1ZJUElmQS1CdGFiLVhnMjY2Z0Z6VE5wbEJiSGxoQkplSWpkU2E2WmVrdTBpSWp4OVZJTEoxMnJ6Zk5USWFrNVM1SWVRZFE2ODEtcXJlWnlMTkJfb2J2VEtjbXhBb1VjNVEzZ1A5bS1Od3NMTExPSlJMNE4tWkQ1eGxqcWloUmVCOW5kOGhhZ1NKNEVsbDhDZmtxaHUzWXl6SjBWVdIBwwFBVV95cUxNV0tzdXE3TnNjZ1dkU0taUExrZVExWjhuRzBRbVgzSndid3RrRFRyTC1fc0I3c3JHeC1ma01uWnZmc0o0NUp0bU5pN3NWdmZIVzdWWkZZTktKbmNxcnF4bFFWaUJLOHhmVDF6aXVJUkJ5bmtDLU9TME5pWjlJbFlrdkZBdkZJSXozSkpET08tZ0pkR1hyWEM1TU4wNWoza1hjeERXZnNKVTRMQ250WFp6NFVsMnh5ZUhadWpSRlVrS053N2M",
-      "publisher": "The Tribune",
-      "source_id": "tribune",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-23T23:07:21+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
-      "id": "93e16b4e288f7b0108ad",
-      "title": "India and Morocco work on expanding defence ties amid evolving security landscape",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWGxvOUIxM1FWckdMOWlQS1RTMEtmc3FDY0l0ZUpFT2Jnai0zUWxvUkNtWE1KblVQN2w3QlR2NnRzYkEtVmtoQTh1WnF4RjZrZkhPbDl5Q1o3TFdWT0hRbUt1WTdDQ1hkUktWckZUYW9TQmM3ZzlXUWJyUXNwZWNjbDBGUnd5QU9EalhRUE14T0tUZS16S2FrTzNZbUplTTRLLVl6Q1Iyb3BOTzE2YkhHWnRGY1FBYzBkQjNVbFRrUjE4ZUp4aksyNDB1WlJvNzNTdHVJ",
-      "publisher": "ANI",
-      "source_id": "ani_search",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-23T22:59:00+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
-      "id": "0087af25cf6d7447ecd4",
-      "title": "IAF airlifts 27 stranded passengers from Kargil to Srinagar",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQXc1Q0dyUTJOSUExMEhnaW9ROW04VVo2TThrelREX0s0V3lEY2ZHeVpnLWV3LVFFcHBtTVYyc2d0Mkx6N2JWZ2VlcnA2OFQ3U2w5LWJCRXBKNnVQdlBxTnRBZFg0NXpMUHFPRk5URElPUFBieUN3WFJQeGNjT0s5M3RIZWlkMncyY0N4SnlTVmszQnI0Y3otTzh0WFZ2M0nSAaMBQVVfeXFMT2FTc0dmWUg2RC1QUGVhOHN1UWVzd3A4UjRrN0lsVEpkRlk5UUlGd2Q0WkNVOVROanE1akZxSngxYVpKcW1oUk9TOFRDM29ydzdxUDd0TXpnNVNHVHpwQUNOQ1NYWk1zdUJnREI2QTFacVREdWlUZnVjaFVoYndkTmNiN203R2R5cVdqeG9oc054SEVfMmdFdDVlRTllN2lhTHpQVQ",
-      "publisher": "The Tribune",
-      "source_id": "tribune",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-23T19:01:47+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
-      "id": "3afb97dd17b6b2b3de8a",
-      "title": "IAF airlift 27 stranded passengers from Kargil to Srinagar",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSXpZRHhmQUZXTHc0dEUxQVhUN2VkUzh1RmRORmhyVkpPSFNFQnBabm9odE9CZWY5VTBzS29JV192dEZhbG8tR2hObnNOY3N1aS1TMG1paDd5VDY5VnUyUThqZzl4UXVzVUc4ZF9DcnRZRDFCY2pMVUh4YVU0REdPSEVTb2RMU0p0T25nRXRCRmVvUlhwUXRfd9IBngFBVV95cUxNUVU3M2pSMzF6VnJPUTdabDZRZ0UzdnJsVndxRkJ5Wmt1M0V2WGdETUxsOGRDTGVKVE44OW02bXZGakxaSU5tRnM5OFZNNFpSLUx1RzFyYXhPOHM5YWk5NjRYbGhOMWIyWkw3Nmo5aEdJaGRBZHNqRmp4aXJVbDk3eEpudEpzbXY4cDNEN09qY2kyVExxMHNabE9PdVdXUQ",
-      "publisher": "ThePrint",
-      "source_id": "theprint",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-23T18:17:10+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
       "id": "4627b8507d16db7d4baf",
       "title": "Strengthening Coastal Defence: GRSE Set to Build 22 Interceptor Boats for Indian Coast Guard",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUGRPNXVKUHo2ODd4NnJZMHcySzhJMFdkOVo0V3FDdEJqeE5oWjNCMWhUSFZMblJJLVNVUnBRR0pGeVVrMlZBeDBUQnJTM1djSGc2eUhuNDRoZjFXLUR6bDRFbWJqaWwzRFJGMVNWbzllcGhEdDdickNYQnhWU0hBeE50SXlTVEF2dHFXV2tNY19rcFowN1R0STh3YUdBYUNGMnNmaFlyeGpRQndWaElXN25TOW5KeUY0ajhadQ",
@@ -1318,42 +899,6 @@
       "project": ""
     },
     {
-      "id": "e4081545f351ff7d7cdf",
-      "title": "India, Morocco explore avenues to enhance military, defence ties",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYXcwQzBmQUd5dk5lNzJDOUp1S1J6aWttejhqdndRTTQ0NFhrWl9vcVQzdVBiLXN3Wjg3S1k3dXVxcDM0WlA2ZjVYTXJKWjlQT3p6UFJoMGphNGtDZ3p0M2VXRzVxSzNNVk9McEw0ejZyWWxpRVNiR2lUT19XUjBJV0ZOU29lMDlSazhHZjVVOVJiSEdhelFaTkFGSHdoQdIBowFBVV95cUxPVXMxWl9NUUVkQmJBYTN2YnBuNE1JR0d6dlp1ZjBzV2wzU1ZfTXhLTEkxcDRSamZoNC1HQjlROFhRWjV2SHhia3JwTjFmTEZYRWM3dkJrSjZFeGhGV0xEZ1lPd283VUg2NE9xbGhwRUFBVy1QTk5tcXhyMEduVThCbllpUTlVMVdZa2xfTXFMd3FSTzJPcXV0TDBIWHdhWTdjYjdZ",
-      "publisher": "ThePrint",
-      "source_id": "theprint",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-23T17:16:58+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
-      "id": "010e53cfcb929b9d7ad2",
-      "title": "Armed forces of India, Morocco discuss security environment, ways to enhance cooperation",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSVNMWFVLay1XUThOUExESmJQUXFsRS11dHkxNnJIOV9GN3lLemp1MFBvT2tfRXpNX0lLSXdvcEVaZHRSQkVrNmVVbTVVbzNpaTJCZmNQVHE4Y296R253TGY3UkpITlNoZEJvN0ZnMHpkNUFFUlo4RWppYWw5ekd6UU1pclplM1RscEVMZ0ZzR3hBUFpKVFN5TE41NHBDVXlJMXlCcHdwazRNMHpHaFVsWjBqSlJMb2tlR0NONFNtaGczaDBRWXfSAcoBQVVfeXFMT1dnWFBYTEhmeXBkRnNSSk4xR3VpaHF1T0JRQWV1d0ZvYnpqZWdod052ZnN5S3o0c1lDblZUejNyeG5NS3BkUHdYTnF5MjdlT3BoWklNYWp5LUVDQ0FTNEt0cWlHbTRNN1FTSm1tWlNUUGUyUGliNmNqMkV1YnktLXg4ZXFRNWU2akxDSEhXUUZYTEFWNFJOWmRTWHJFR3IyRndhdXo5WnROUC01YmJ1bjBaM19QS2VjNVJYZFdOdzFVemtJeDUzd3B1dw",
-      "publisher": "The Tribune",
-      "source_id": "tribune",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-23T16:07:16+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
-      "id": "04e30e5be49dd14c3957",
-      "title": "Armed forces of India, Morocco discuss security environment, ways to enhance cooperation",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNREtmX2RXU3RNeC01OTFYTTN3dGpyV0NpSk9pc3A5TEtuTVM2ZVZhQmNrTWUxRDB6aUFMSFhNenB3RVRpWkoyT0xNRFV0YXVsbHd5STRUZlBkR25ud1RETC1FYXpvYlN5THBSbDhpNF9wcGxYbkNyaWEyano1NUtOaEtHaGhfYXZpdzVMa0Z4eWx1SU1XMzhzcnlpdFZ6eUs4SE92Z1U1UjZDeXE2SHNsMVczV1ZVVTVFMEtZZ1Jpa1VyNUt4UTZsOS02M2w0R25qSzBKSXpIT19qZw",
-      "publisher": "ANI",
-      "source_id": "ani_search",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-23T16:04:00+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
       "id": "a60a1e03fb9f97ceb9d0",
       "title": "Air Force inducts indigenous trainer aircraft Ankur",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQURka1NUcVFrRm5VNVVEc0pYdnBHWVJxem9RT294bkNMcDBYOHBTZG9oYUtqaU9VX1dYbEN1YnNTOU5SbUQzZU5TcFdRZ2tQbnVzeXVUczhPR1JadFJ3Zml3VjBXZzU1UVloOGJfaFY5dy0yV21JV0k4ZjBsaVA5UnpaVGJtMDlVN2h3cVBQTEROSC14dDVxVlNDT21jWkRuU3E00gGqAUFVX3lxTE5ETElKZGFaSU9WZGZQVkRmMFQzYWh4U25jRm5IVzFYSlZvTXlpMlJoTElSbzlJLS1hZUVrM2VMbXllOXZSbzQ5dGQ2V0pUc3Z1cFYyRXZreDNfVndjM1ZmNFNuNUJ2TDQtMFJSUm1yYjJQNkxUd0p4TFJKclNzdlRVSllVb0hydnhUUUhKeWFNTmF6b3BGRE5YV29EMVhUbFhwRF8wMTVpX25R",
@@ -1362,78 +907,6 @@
       "verification": "REPORTED",
       "via": "index",
       "published_raw": "2026-12-23T14:11:40+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
-      "id": "6efba7b7a85ac229433f",
-      "title": "AMCA Without HAL “Folly Of The Highest Order”: Ex-HAL Biggie",
-      "url": "https://www.livefistdefence.com/amca-without-hal-folly-of-the-highest-order-ex-hal-biggie/",
-      "publisher": "Livefist Defence",
-      "source_id": "bharat_rakshak",
-      "verification": "REPORTED",
-      "via": "direct",
-      "published_raw": "2026-12-23T12:33:07+05:30",
-      "fetched_at": "2026-12-29T07:08:00+05:30",
-      "project": ""
-    },
-    {
-      "id": "1b0462a88569b27b58cb",
-      "title": "AMCA Without HAL \"Folly Of The Highest Order\": Ex-HAL Biggie",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOd3lheWRWQ0xPZ05XSFZuX0hsOTBGQW5kX3p1S3Mta1RwbzE4M0NGazd2VU5Jb1RQa1MyOEhSMTBkRVNTbm1iTzdqS09BVkUta2NmRVFGSlZ1aEtGUkRRR1AwZzdnZkRHSXBWcFQyS2dmYmJRNmN0RjVHZHhZbG5UU0doQVllckJNbHNFUlFIcW5Tc1BQ",
-      "publisher": "Livefist Defence",
-      "source_id": "bharat_rakshak",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-23T12:33:07+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
-      "id": "d27fc4ba56bd71f2f5a8",
-      "title": "IAF Inducts Ankur, Sets 80% Indigenous Target",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1rQVFhZ044dmFFREdiNzNFM0ZWcU9kWXhtSE5uNDcwZFBNWHVTdUhKb1BWX0swTE1xcmRobTdsbWtuelBtRUdYSjRnTmptV3d0a3VBd2dhNDRLRklhdlI4OE9RWDRlR2pyeWNKeW1hQ0htb0U5bWhsWEozd0c",
-      "publisher": "Raksha Anirveda",
-      "source_id": "raksha_anirveda",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-23T12:14:29+05:30",
-      "fetched_at": "2026-12-30T07:37:00+05:30",
-      "project": ""
-    },
-    {
-      "id": "bebb9a04f3536e0ab859",
-      "title": "IAF Inducts Ankur, Sets 80% Indigenous Target",
-      "url": "https://raksha-anirveda.com/iaf-inducts-ankur-sets-80-indigenous-target/",
-      "publisher": "Raksha Anirveda",
-      "source_id": "raksha_anirveda",
-      "verification": "REPORTED",
-      "via": "direct",
-      "published_raw": "2026-12-23T12:14:29+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
-      "id": "4272381bccaa5734d43c",
-      "title": "VICE ADMIRAL ANIL JAGGI,AVSM, ASSUMES CHARGE AS CHIEF OF STAFF, WESTERN NAVAL COMMAND",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354123",
-      "publisher": "PIB",
-      "source_id": "pib",
-      "verification": "OFFICIAL",
-      "via": "direct",
-      "published_raw": "2026-12-23T00:00:00+05:30",
-      "fetched_at": "2026-12-30T07:57:07+05:30",
-      "project": ""
-    },
-    {
-      "id": "4ec8e6930df852fe5dc5",
-      "title": "India, Nepal review defence ties, discuss military training, joint exercises, equipment supplies: MEA",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUEVuY2pCc1FiR0Zxc1VJTldRLTVMNjk1eTFVbEVHQklqMEZjN1E4UjFxZGdjLUd1R05sdzliZWZmQWdXaFVPbEJNMTYxeXVQTWhITmZTNWllVXNCSzJ6VjBxMXJ5TEpQY19CSXlLVmpaeGVFakNONkxqZUw1V05nNm54RTJTcG9RWFgydjdMVjViQldwOEJ4ZEYteXh2N3EtVVpGWUliQnhRU2g1TDlHWnlvNmpmY2tqUTMyM3ZkQkFFQ1pORlo5TmdtUUlqRVMyQV9IbzdEVGQ4a0VYTDY1NGxyYzg",
-      "publisher": "ANI",
-      "source_id": "ani_search",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-22T21:39:00+05:30",
       "fetched_at": "2026-12-30T07:54:20+05:30",
       "project": ""
     },
@@ -1462,18 +935,6 @@
       "project": "shakti"
     },
     {
-      "id": "19e323825d8933b89f9c",
-      "title": "India & Egypt reaffirm strategic partnership, pledge to deepen Defence Cooperation & Bilateral Ties",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOGNIVFFlM3E2aHNrRXRDZ2RoU1hBcGloLU5taG5EdlRlakVIZUJuMERqOFRraHF4aDYtYUZPMUVmOU43VlZ1OUdRVXptaG15aFowTWtUVEk3czgzVlhZQVRRY0NHaFZ3NXNYWEtzaDNWMTNnaG1oc0hrRG9odEhrNFBwLW9MNFVpcTdwYTRpUnlsUFBmQXlCWmNiS0ZvUU1mWWtfRkRfRlFGV1pXd2VVM3lIQ3VvY1Y2Zm1XR0xURU53NE9OdjlfdWNNY1Q2UUU",
-      "publisher": "ANI",
-      "source_id": "ani_search",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-22T09:37:40+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
       "id": "e251701a7760273e2b9c",
       "title": "Aatmanirbhar Bharat: MoD inks Rs 440 crore contract with BEL for two Shakti Electronic Warfare systems for Indian Navy",
       "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353124",
@@ -1487,7 +948,7 @@
     },
     {
       "id": "9f2bf684889fa9a9d543",
-      "title": "INDIAN AIR FORCE INDUCTS INDIGENOUS HTT-40 (ANKUR) BASIC TRAINER AT AIR FORCE STATION TAMBARAM",
+      "title": "Indian Air Force inducts indigenous HTT-40 (Ankur) basic trainer at Air Force station Tambaram",
       "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353100",
       "publisher": "PIB",
       "source_id": "pib",
@@ -1496,90 +957,6 @@
       "published_raw": "2026-12-22T00:00:00+05:30",
       "fetched_at": "2026-12-30T07:57:07+05:30",
       "project": "htt40"
-    },
-    {
-      "id": "b014ee7613274c1a65aa",
-      "title": "India, Egypt exchange Hydrography agreement; agree to expand defence co-production, military exercises",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPY296T1RIY1NUbzZJcnl1Y0E2Wm9JUkUyYWpXQUplWnpRTzBmVVNNU1p0akRqSy1NZUEwNlQ1TXQtSmxNUFo5R1k0Z1h0Ums3M3JWTng3cTVqdUpEclg1WHY5UHFOTUpsMkl6c2VJck5OY3NBNUFEUEdBcFZFMjRPVTh1VDYtcU5NR0FFb2lFcXBDTndsU1BkeVc3aHc4V054VTc1QS0xUW5WMFpCY3FPdUhUakhNd25xTDhqTngxcm1nYWRPVHZMRmhneVBIWEJVS0hLY2pVdi01dHhMQ2ZjRHhMU2RkRW1m",
-      "publisher": "ANI",
-      "source_id": "ani_search",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-21T22:36:00+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
-      "id": "1c206d4bb1277287326d",
-      "title": "India, Egypt look to deepen defence industry cooperation, strengthen Indian Ocean security: Rajnath Singh",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUlNweWE5Y2N2ZE1RMXJqMFhjaURmS0txZDZINXFYRHRTd3pLTjRnSHhLVVk1ZjYwM1dwNFlTbXAtTXExSlpITDJpcXFnbHlPSl85N21QUURLZWYxZVF1RHV5UHBUejl0UHhFQWpQSm5CUlVmQUx3RXlsR0hxTXJpM2x0SU5sNFhLMVlleTVJX2haMkxRTEdSM0xKX0laSVFxZ3l3ZTNMeUhJeHZUNFRGMGJzM1pjYVpJYUtRTVFRLUpWeVFLZTZVZndvanNhMmFzMlZ1V0lZNnk2ZzdNWkZXNUhxdHBoLXE4UC03TA",
-      "publisher": "ANI",
-      "source_id": "ani_search",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-21T19:27:00+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
-      "id": "255be0224e5406a8082d",
-      "title": "Aartech Solonics Secures INR 8.14 Crore Indian Army Order for Its Proprietary AAPM Technology-Based Portable Equipment",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQZlE0WmdxRjBBa1lmYnZYSFRkeGlmZlIzS2tpOWJ3WVUtX29QOEQyeDhJVWxfQ1hLZzREdXdzdWtOemw0eEZXSEQ0WU1UZlBLRThTR1NwR09wTGtTUjlLQ01LMEtCMVIybHBOcFdycHcwNjJuWlZDOXI3Uko5Y0pQdGdWbmZwTHpfejA0cnZ3Vy1PcUxFQVNPSm5RMDNTUDBEaVA1bVhOTlNvYm5pZWxncDBtZHFMaWpmNUYyVFZqSkJGWEFZU2FTVlNJS0tzX1RxNDF0TmdYUzl1bTY0YTRGVG5iLUMxLXJ6R3RGRE1yWjRxckE2VUpqUWdSUXZhQQ",
-      "publisher": "ANI",
-      "source_id": "ani_search",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-21T18:19:44+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
-      "id": "c926ca423ba80fcc928b",
-      "title": "Union Defence Minister Rajnath Singh to inaugurate ABVP’s 72nd National Convention on December 25",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdkNyLVMyZXZuTkxBX1dUUWkzY1FVem1CLXg2WnVOWU1YYkY0ZHZTaERwRktsMkdvUUhGTnEwbVFETGhyaEhTaEhnNV9XVm95V1JWRklNaW8tLVBtVW1seU80bFJRdTBwaVFsZlk2MWZOOGRhbnBna3E3Y2ljVmZ2cmlDa0p2dTdHcGk4M1d3TTNJdmd0cDQzb2JvTWlVNGdkdjd2U3FkS3hQcllxOXZqSW01VEU0djU0ZXhoNFZweVRteS0xM3pRd21zVkhzd2oxVzEzaENtckRWX1E2T2Y0RHBZNnZKV2NNSmp1OVpwSE5ISTRGaE40dQ",
-      "publisher": "ANI",
-      "source_id": "ani_search",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-21T13:30:00+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
-      "id": "3730cd1805edfd887be5",
-      "title": "Cairo seeks stronger defence manufacturing ties with India: Egypt's Defence Minister",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaFJSR0ctWllHUkhCNU0zVktDeFV4MVpCMWVSRzktdHhSU3FreGh0N0ZhNFUxV2doLWh0UEdyY3JBX1VzajJSMnZiUGhxTWlFdE1yTll4Z3RqN3FLSGpwWTV0VkRDMXg5di0wMW9JYV9oT3N0OFk5dlF1alk4LUZDRlVsVVhKd1FfTjREYkgwY21JalBnZkdnWThnT0psVnRqY1JXU2hzR3VhWE1HTjBic3RSSHo2Y2lLdTl2UzhTWEZiUUxiS2o5SlB1UUZXeFN0c0E",
-      "publisher": "ANI",
-      "source_id": "ani_search",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-21T13:30:00+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
-      "id": "2d05ac78678a720dcce0",
-      "title": "3 more Scorpene subs likely cleared this week; lithium-ion batteries replace AIP, combat brain is Indian",
-      "url": "https://theprint.in/defence/3-more-scorpene-subs-likely-cleared-this-week-lithium-ion-batteries-replace-aip-combat-brain-is-indian/3131980/",
-      "publisher": "ThePrint",
-      "source_id": "theprint",
-      "verification": "REPORTED",
-      "via": "direct",
-      "published_raw": "2026-12-21T07:30:23+05:30",
-      "fetched_at": "2026-12-29T07:08:00+05:30",
-      "project": ""
-    },
-    {
-      "id": "ce1d3c92a2c03a35f6f7",
-      "title": "Raksha Mantri holds bilateral talks with his Egyptian counterpart to further bolster multifaceted defence partnership",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352669",
-      "publisher": "PIB",
-      "source_id": "pib",
-      "verification": "OFFICIAL",
-      "via": "direct",
-      "published_raw": "2026-12-21T00:00:00+05:30",
-      "fetched_at": "2026-12-30T07:57:07+05:30",
-      "project": ""
     },
     {
       "id": "62ff4110ea3f8b29b97e",
@@ -1618,80 +995,8 @@
       "project": ""
     },
     {
-      "id": "78deddaf096bd68def5f",
-      "title": "3 HAL-built HTT-40 ‘Ankur’ basic trainer aircraft to be inducted on 22 Dec, with IAF chief in cockpit",
-      "url": "https://theprint.in/defence/3-hal-built-htt-40-ankur-basic-trainer-aircraft-to-be-inducted-on-22-dec-with-iaf-chief-in-cockpit/3131716/",
-      "publisher": "ThePrint",
-      "source_id": "theprint",
-      "verification": "REPORTED",
-      "via": "direct",
-      "published_raw": "2026-12-20T13:45:09+05:30",
-      "fetched_at": "2026-12-29T07:08:00+05:30",
-      "project": "htt40"
-    },
-    {
-      "id": "6e8b2436720fdf54c07d",
-      "title": "Egypt's Defence Minister to visit India, hold talks with Rajnath Singh tomorrow",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUkprV3RnY3JIdUljcWNxbHprak40dGxEc0stOUVocFRKNUNPTkFLSVNVbVJfZnhDd0VQNm9TZmh5NTk1OGF6bE05Wjc5NVFING1iYnZRemRjc0RLRHZxaFctZmhhaWVWb3UxNkF1aVBEd2I0MnRwaXB4em1mN3hnU0V3YnZmTFppb2c3UlM0SE82X0d4QUwyMDlOd1I4Y1o4dXlGZV9HUXVlSENsZGk3YzRIbFRLODNnMkZFTDQ1S3NZcWt3ZlRVemNIYw",
-      "publisher": "ANI",
-      "source_id": "ani_search",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-20T13:30:00+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
-      "id": "7a37637e0cd08726007e",
-      "title": "Air Force to induct indigenous HTT-40 \"Ankur\" basic trainer at Tambaram station",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOVJjSG5Ib3BkcTBiSXZPYUF4VC1vbVRXbFM1YUs2U004UWh2ZUtnM0xTeXA4eHBZX3diZlZWQlZPUGpwb1lmaDh3OGlYbDh5cUNWY2xBTmhwRnNBeUdERXpYWXpxWHhIdDF5Q2JYWHZQaVBfRFdONDExY0NSWVFqb1VBNElYRm9NSmhwREtucUUtRXRMOVJfMzNYT2hPZENHMHNlSkhLWkdTUW1ZcUp0M1lISVBrbmVQaG16bkxyMnBGaFRzWGdMMURZMlkxZ3V4MG5NVzV0aUh5QQ",
-      "publisher": "ANI",
-      "source_id": "ani_search",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-20T13:30:00+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": "htt40"
-    },
-    {
-      "id": "62d6126f631b0416b5e1",
-      "title": "Indian Navy team concludes customised training programme for Tanzanian Navy",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdXpTZm1Sc3I0REllZG5sNW90azl3anZ4ZDNNWWRib0FnRUtES2ZaYWRVZFp1NGZfUWFhOHdKTllTSXdCeXI4VDE2ZU1mMkNtYTVHWHhBNHlSX0tmeGlTenJ1MzlsNGNkZzhSQ2R6UFllVjh5elZzM0l2S0tNSnp4SDR6MlI0YzhLbnNGX0wyNi1aN2NYZ2VMUUd0RkJfb2xQdFRmc1pma1RTSEljUy1raFo5V1hhNTluZ2QyU1hPNmczVmZOVWlEejRmNA",
-      "publisher": "ANI",
-      "source_id": "ani_search",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-20T13:30:00+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
-      "id": "ef96ddccd6d670b22aaa",
-      "title": "Rajnath Singh to meet Egyptian counterpart LG Ashram Salem Zaher; discusss bilateral defence cooperation",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVU01SXZyLXRFWWpLLUJ3b0lOdG1qZE9HNElpcXFVUm9PQlRNN1RGVWlIVUxYSkhGeUQ5TVo2ZGl4NTFyTE5ZSTR3R1BoakdlVVdQRUZ5SEtEZG1qa0RORVB0ZDZwalo0MjdNcS0xZ2V1VWd6UmhnUVlaOXh1QTJ5bHZlekpqU1dtQk5zMWU1bmROaHE3MXlOVExhWTJkQUxqNWNhM1J4SUtLV0FQU1FRc1pkVkNtRnRPLXJMVW5jX2pERkdzdmlZa09NWEprNXF5N3R0Qm9kRVdjd1RlSEhrMXRBNUNJVFJySURfRXJ3",
-      "publisher": "ANI",
-      "source_id": "ani_search",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-20T13:30:00+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
-      "id": "cad3b4958825bc139c82",
-      "title": "INDIAN AIR FORCE TO INDUCT INDIGENOUS HTT-40 (ANKUR) BASIC TRAINER AT AIR FORCE STATION TAMBARAM",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352019",
-      "publisher": "PIB",
-      "source_id": "pib",
-      "verification": "OFFICIAL",
-      "via": "direct",
-      "published_raw": "2026-12-20T00:00:00+05:30",
-      "fetched_at": "2026-12-30T07:57:07+05:30",
-      "project": "htt40"
-    },
-    {
       "id": "d13f1f15702a3eb097a8",
-      "title": "INDIAN NAVY COMMISSIONS INS AMINI, ASW SHALLOW WATER CRAFT, AND DSC A22, DIVING SUPPORT CRAFT",
+      "title": "Indian Navy commissions INS Amini, ASW shallow water craft, and DSC A22, diving support craft",
       "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351841",
       "publisher": "PIB",
       "source_id": "pib",
@@ -1699,30 +1004,6 @@
       "via": "direct",
       "published_raw": "2026-12-19T00:00:00+05:30",
       "fetched_at": "2026-12-30T07:57:07+05:30",
-      "project": ""
-    },
-    {
-      "id": "9c9127734d2493b9f6a3",
-      "title": "INDIAN NAVY ASSISTS MAURITIUS NATIONAL COAST GUARD IN ANTI-NARCOTICS OPERATION OFF MAURITIUS",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351793",
-      "publisher": "PIB",
-      "source_id": "pib",
-      "verification": "OFFICIAL",
-      "via": "direct",
-      "published_raw": "2026-12-19T00:00:00+05:30",
-      "fetched_at": "2026-12-30T07:57:07+05:30",
-      "project": ""
-    },
-    {
-      "id": "4859ed91c12d0c32f2c2",
-      "title": "Taiwan’s first indigenously-built submarine nears delivery. Help comes from US, India & other allies",
-      "url": "https://theprint.in/defence/taiwans-first-indigenously-built-submarine-nears-delivery-help-comes-from-us-india-other-allies/3130654/",
-      "publisher": "ThePrint",
-      "source_id": "theprint",
-      "verification": "REPORTED",
-      "via": "direct",
-      "published_raw": "2026-12-18T21:06:33+05:30",
-      "fetched_at": "2026-12-29T07:08:00+05:30",
       "project": ""
     },
     {
@@ -1750,30 +1031,6 @@
       "project": "tejas"
     },
     {
-      "id": "d47a20eeb87ad72ad790",
-      "title": "GRSE-Built ‘Amini’ Joins the Indian Navy, Strengthening India’s Maritime Security",
-      "url": "https://raksha-anirveda.com/grse-built-amini-joins-the-indian-navy-strengthening-indias-maritime-security/",
-      "publisher": "Raksha Anirveda",
-      "source_id": "raksha_anirveda",
-      "verification": "REPORTED",
-      "via": "direct",
-      "published_raw": "2026-12-18T16:43:13+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
-      "id": "438d9ce3c1c8b230ce54",
-      "title": "Lohia Aerospace Systems Signs Joint Manufacturing Agreement with Massivit to Bring Advanced Digital Tooling Technology to India",
-      "url": "https://raksha-anirveda.com/lohia-aerospace-systems-signs-joint-manufacturing-agreement-with-massivit-to-bring-advanced-digital-tooling-technology-to-india/",
-      "publisher": "Raksha Anirveda",
-      "source_id": "raksha_anirveda",
-      "verification": "REPORTED",
-      "via": "direct",
-      "published_raw": "2026-12-18T15:13:57+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
       "id": "c126155cecc566d6fbe3",
       "title": "Indian Army Unveils Military-Focused AI Model ‘PRATHAM’",
       "url": "https://raksha-anirveda.com/indian-army-unveils-military-focused-ai-model-pratham/",
@@ -1786,20 +1043,8 @@
       "project": ""
     },
     {
-      "id": "bf6317a976a7b10788e6",
-      "title": "IAF chief calls Peninsula security an ‘integrated air-maritime problem’, seeks close Navy coordination",
-      "url": "https://theprint.in/defence/iaf-chief-calls-peninsula-security-an-integrated-air-maritime-problem-seeks-close-navy-coordination/3129996/",
-      "publisher": "ThePrint",
-      "source_id": "theprint",
-      "verification": "REPORTED",
-      "via": "direct",
-      "published_raw": "2026-12-18T10:02:28+05:30",
-      "fetched_at": "2026-12-29T07:08:00+05:30",
-      "project": ""
-    },
-    {
       "id": "95fd4a90370be7f189b5",
-      "title": "INDIAN NAVY AND UNITED STATES NAVY SIGN MEMORANDUM OF ARRANGEMENT ON MUTUAL SUBMARINE RESCUE SUPPORT AND COOPERATION",
+      "title": "Indian Navy and United States Navy sign memorandum of arrangement on mutual submarine rescue support and cooperation",
       "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351320",
       "publisher": "PIB",
       "source_id": "pib",
@@ -1807,18 +1052,6 @@
       "via": "direct",
       "published_raw": "2026-12-18T00:00:00+05:30",
       "fetched_at": "2026-12-30T07:57:07+05:30",
-      "project": ""
-    },
-    {
-      "id": "826c5f553c7155fd1a25",
-      "title": "Exclusive: Drones, missiles, AI jump to front of India’s arms-buying queue in 2-yr modernisation push",
-      "url": "https://theprint.in/defence/exclusive-drones-missiles-ai-jump-to-front-of-indias-arms-buying-queue-in-2-yr-modernisation-push/3129171/",
-      "publisher": "ThePrint",
-      "source_id": "theprint",
-      "verification": "REPORTED",
-      "via": "direct",
-      "published_raw": "2026-12-17T19:29:22+05:30",
-      "fetched_at": "2026-12-29T07:08:00+05:30",
       "project": ""
     },
     {
@@ -1831,30 +1064,6 @@
       "via": "direct",
       "published_raw": "2026-12-17T09:12:46+05:30",
       "fetched_at": "2026-12-29T07:08:00+05:30",
-      "project": ""
-    },
-    {
-      "id": "eb820c08e93eb8691b0a",
-      "title": "INDIAN NAVY TO COMMISSION ASW SHALLOW WATER CRAFT AMINI AND DIVING SUPPORT CRAFT DSC A22 AT VISAKHAPATNAM",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351051",
-      "publisher": "PIB",
-      "source_id": "pib",
-      "verification": "OFFICIAL",
-      "via": "direct",
-      "published_raw": "2026-12-17T00:00:00+05:30",
-      "fetched_at": "2026-12-30T07:57:07+05:30",
-      "project": "dsc"
-    },
-    {
-      "id": "f5d02a31ba9b80face9d",
-      "title": "Raksha Mantri releases revised Delegation of Financial Powers of CFAs within Ministry of Defence",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350793",
-      "publisher": "PIB",
-      "source_id": "pib",
-      "verification": "OFFICIAL",
-      "via": "direct",
-      "published_raw": "2026-12-17T00:00:00+05:30",
-      "fetched_at": "2026-12-30T07:57:07+05:30",
       "project": ""
     },
     {
@@ -1882,20 +1091,8 @@
       "project": ""
     },
     {
-      "id": "f036b460ebfb386ace4f",
-      "title": "INDIAN AIR FORCE EXTENDS OPERATIONAL REACH TO THE HIGHEST FRONTIERS",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350543",
-      "publisher": "PIB",
-      "source_id": "pib",
-      "verification": "OFFICIAL",
-      "via": "direct",
-      "published_raw": "2026-12-16T00:00:00+05:30",
-      "fetched_at": "2026-12-30T07:57:07+05:30",
-      "project": ""
-    },
-    {
       "id": "d09396a13817308e95fb",
-      "title": "DELIVERY OF DSC A22 (YARD 327) OF DIVING SUPPORT CRAFT (DSC) PROJECT TO THE INDIAN NAVY",
+      "title": "Delivery of DSC A22 (yard 327) of diving support craft (DSC) project to the Indian Navy",
       "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350306",
       "publisher": "PIB",
       "source_id": "pib",
@@ -1906,20 +1103,8 @@
       "project": "dsc"
     },
     {
-      "id": "5c68025154e44b3e33de",
-      "title": "Raksha Mantri to grace centenary celebrations of Defence Estates Organisation",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349904",
-      "publisher": "PIB",
-      "source_id": "pib",
-      "verification": "OFFICIAL",
-      "via": "direct",
-      "published_raw": "2026-12-15T00:00:00+05:30",
-      "fetched_at": "2026-12-30T07:57:07+05:30",
-      "project": ""
-    },
-    {
       "id": "28b5b5f63b17508cdd6d",
-      "title": "CREST OF INS AMINI UNVEILED - AN EMBLEM OF MARITIME HERITAGE, STRENGTH AND RESOLVE",
+      "title": "Crest of INS Amini unveiled - an emblem of maritime heritage, strength and resolve",
       "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349721",
       "publisher": "PIB",
       "source_id": "pib",
@@ -1928,54 +1113,6 @@
       "published_raw": "2026-12-15T00:00:00+05:30",
       "fetched_at": "2026-12-30T07:57:07+05:30",
       "project": "amini"
-    },
-    {
-      "id": "af24c67bf353db75ec7f",
-      "title": "Raksha Mantri releases album featuring 20 Military Martial Tunes based on Indian Ragas",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349695",
-      "publisher": "PIB",
-      "source_id": "pib",
-      "verification": "OFFICIAL",
-      "via": "direct",
-      "published_raw": "2026-12-15T00:00:00+05:30",
-      "fetched_at": "2026-12-30T07:57:07+05:30",
-      "project": ""
-    },
-    {
-      "id": "320645c844cf50b23390",
-      "title": "VISIT OF ADM SAITO AKIRA, CHIEF OF STAFF, JAPAN MARITIME SELF-DEFENSE FORCE, TO INDIA",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349459",
-      "publisher": "PIB",
-      "source_id": "pib",
-      "verification": "OFFICIAL",
-      "via": "direct",
-      "published_raw": "2026-12-14T00:00:00+05:30",
-      "fetched_at": "2026-12-30T07:57:07+05:30",
-      "project": ""
-    },
-    {
-      "id": "26343921b8217ba51de0",
-      "title": "Vice Admiral CR Praveen Nair takes over as Commandant, National Defence College, New Delhi",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349406",
-      "publisher": "PIB",
-      "source_id": "pib",
-      "verification": "OFFICIAL",
-      "via": "direct",
-      "published_raw": "2026-12-14T00:00:00+05:30",
-      "fetched_at": "2026-12-30T07:57:07+05:30",
-      "project": ""
-    },
-    {
-      "id": "31dbda4f0a27eea3d7bf",
-      "title": "HQ WAC LAUNCHES ‘VAYU VIDWATA 2026’ TO HIGHLIGHT AEROSPACE’S ROLE IN NATION BUILDING",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349378",
-      "publisher": "PIB",
-      "source_id": "pib",
-      "verification": "OFFICIAL",
-      "via": "direct",
-      "published_raw": "2026-12-14T00:00:00+05:30",
-      "fetched_at": "2026-12-30T07:57:07+05:30",
-      "project": ""
     },
     {
       "id": "09a6c983a1904cf49921",
@@ -2002,30 +1139,6 @@
       "project": "drones"
     },
     {
-      "id": "9c32ca8a50225a663097",
-      "title": "Before the Line Was Drawn: Zorawar Singh and India’s Himalayan Frontier",
-      "url": "https://raksha-anirveda.com/before-the-line-was-drawn-zorawar-singh-and-indias-himalayan-frontier/",
-      "publisher": "Raksha Anirveda",
-      "source_id": "raksha_anirveda",
-      "verification": "REPORTED",
-      "via": "direct",
-      "published_raw": "2026-12-12T11:45:34+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
-      "id": "3cf29fb0463fd63157ea",
-      "title": "COMBINED GRADUATION PARADE AT AIR FORCE ACADEMY (AFA)",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348742",
-      "publisher": "PIB",
-      "source_id": "pib",
-      "verification": "OFFICIAL",
-      "via": "direct",
-      "published_raw": "2026-12-12T00:00:00+05:30",
-      "fetched_at": "2026-12-30T07:57:07+05:30",
-      "project": ""
-    },
-    {
       "id": "c967b7e75c41d2d8a283",
       "title": "Roar of Aatmanirbhar Bharat: ‘SHER’, first fully indigenous AK-203 assault rifle, handed over to Raksha Mantri",
       "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348740",
@@ -2034,66 +1147,6 @@
       "verification": "OFFICIAL",
       "via": "direct",
       "published_raw": "2026-12-12T00:00:00+05:30",
-      "fetched_at": "2026-12-30T07:57:07+05:30",
-      "project": ""
-    },
-    {
-      "id": "d744703b3bd077ebe94c",
-      "title": "Defence Secretary Shri Rajesh Kumar Singh Graces Finals of All India DAD Quiz Contest 2026",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348569",
-      "publisher": "PIB",
-      "source_id": "pib",
-      "verification": "OFFICIAL",
-      "via": "direct",
-      "published_raw": "2026-12-11T00:00:00+05:30",
-      "fetched_at": "2026-12-30T07:57:07+05:30",
-      "project": ""
-    },
-    {
-      "id": "51cec56a7fbf114a87f1",
-      "title": "INDIAN ARMY SHOWCASES SOLDIER-DRIVEN INNOVATIONS AT ‘INNO-YODDHA 2026-27’",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348524",
-      "publisher": "PIB",
-      "source_id": "pib",
-      "verification": "OFFICIAL",
-      "via": "direct",
-      "published_raw": "2026-12-11T00:00:00+05:30",
-      "fetched_at": "2026-12-30T07:57:07+05:30",
-      "project": ""
-    },
-    {
-      "id": "e86f722093d31ca6a447",
-      "title": "5th India–Kenya Joint Defence Cooperation Committee Meeting held in New Delhi",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348471",
-      "publisher": "PIB",
-      "source_id": "pib",
-      "verification": "OFFICIAL",
-      "via": "direct",
-      "published_raw": "2026-12-11T00:00:00+05:30",
-      "fetched_at": "2026-12-30T07:57:07+05:30",
-      "project": ""
-    },
-    {
-      "id": "24067269aa1588bde8b2",
-      "title": "DRDO Opens Missile Startup Hub in Hyderabad",
-      "url": "https://raksha-anirveda.com/drdo-opens-missile-startup-hub-in-hyderabad/",
-      "publisher": "Raksha Anirveda",
-      "source_id": "raksha_anirveda",
-      "verification": "REPORTED",
-      "via": "direct",
-      "published_raw": "2026-12-10T13:31:59+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
-      "id": "00930e3e761cfaf45023",
-      "title": "Second Defence Estates Centenary Lecture focuses on intelligent land management and future roadmap",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347880",
-      "publisher": "PIB",
-      "source_id": "pib",
-      "verification": "OFFICIAL",
-      "via": "direct",
-      "published_raw": "2026-12-10T00:00:00+05:30",
       "fetched_at": "2026-12-30T07:57:07+05:30",
       "project": ""
     },
@@ -2110,32 +1163,8 @@
       "project": ""
     },
     {
-      "id": "eb31afd7a12d72eced92",
-      "title": "Indian Coast Guard and Royal Oman Police Coast Guard Hold 7th High-Level Meeting to Strengthen Maritime Cooperation",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347346",
-      "publisher": "PIB",
-      "source_id": "pib",
-      "verification": "OFFICIAL",
-      "via": "direct",
-      "published_raw": "2026-12-09T00:00:00+05:30",
-      "fetched_at": "2026-12-30T07:57:07+05:30",
-      "project": ""
-    },
-    {
-      "id": "df2773ceba3087e82cfe",
-      "title": "Wg Cdr Khushboo Gupta Makes IAF History",
-      "url": "https://raksha-anirveda.com/wg-cdr-khushboo-gupta-makes-iaf-history/",
-      "publisher": "Raksha Anirveda",
-      "source_id": "raksha_anirveda",
-      "verification": "REPORTED",
-      "via": "direct",
-      "published_raw": "2026-12-08T17:45:46+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
       "id": "f9e5624f2a079b9d6bbe",
-      "title": "INDIAN NAVY COMMISSIONS DSC A21, THE SECOND INDIGENOUS DIVING SUPPORT CRAFT",
+      "title": "Indian Navy commissions DSC A21, the second indigenous diving support craft",
       "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347044",
       "publisher": "PIB",
       "source_id": "pib",
@@ -2144,66 +1173,6 @@
       "published_raw": "2026-12-08T00:00:00+05:30",
       "fetched_at": "2026-12-30T07:57:07+05:30",
       "project": "dsc"
-    },
-    {
-      "id": "51768a0bdef5d67653bf",
-      "title": "CURTAIN RAISER, COMBINED GRADUATION PARADE AT AIR FORCE ACADEMY, DUNDIGAL ON 12 DECEMBER 2026",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346971",
-      "publisher": "PIB",
-      "source_id": "pib",
-      "verification": "OFFICIAL",
-      "via": "direct",
-      "published_raw": "2026-12-08T00:00:00+05:30",
-      "fetched_at": "2026-12-30T07:57:07+05:30",
-      "project": ""
-    },
-    {
-      "id": "3cc256e1eaf49e8decdf",
-      "title": "IAF’s First HTT-40 Trainers Set for December Flying Duties",
-      "url": "https://raksha-anirveda.com/iafs-first-htt-40-trainers-set-for-december-flying-duties/",
-      "publisher": "Raksha Anirveda",
-      "source_id": "raksha_anirveda",
-      "verification": "REPORTED",
-      "via": "direct",
-      "published_raw": "2026-12-07T14:21:14+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
-      "id": "28f3c180c7fdc4520965",
-      "title": "Raksha Mantri calls upon citizens to contribute generously to Armed Forces Flag Day Fund to support Veer Naris, veterans and their families",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346791",
-      "publisher": "PIB",
-      "source_id": "pib",
-      "verification": "OFFICIAL",
-      "via": "direct",
-      "published_raw": "2026-12-07T00:00:00+05:30",
-      "fetched_at": "2026-12-30T07:57:07+05:30",
-      "project": ""
-    },
-    {
-      "id": "fc94b860036f4085042b",
-      "title": "WING COMMANDER KHUSHBOO GUPTA CREATES HISTORY AS FIRST WOMAN OFFICER TO COMMAND A FRONTLINE OPERATIONAL HELICOPTER UNIT IN THE IAF",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346720",
-      "publisher": "PIB",
-      "source_id": "pib",
-      "verification": "OFFICIAL",
-      "via": "direct",
-      "published_raw": "2026-12-07T00:00:00+05:30",
-      "fetched_at": "2026-12-30T07:57:07+05:30",
-      "project": ""
-    },
-    {
-      "id": "61ea7ec133f498931a76",
-      "title": "India, a natural investment destination, aims to become a global defence manufacturing hub through co-creation, co-development and resilient partnerships: Raksha Mantri at Invest Telangana Global Summit 2026 & maiden Rak...",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346604",
-      "publisher": "PIB",
-      "source_id": "pib",
-      "verification": "OFFICIAL",
-      "via": "direct",
-      "published_raw": "2026-12-07T00:00:00+05:30",
-      "fetched_at": "2026-12-30T07:57:07+05:30",
-      "project": ""
     },
     {
       "id": "22dac7abc88526db5a6c",
@@ -2215,90 +1184,6 @@
       "via": "direct",
       "published_raw": "2026-12-07T00:00:00+05:30",
       "fetched_at": "2026-12-30T07:57:07+05:30",
-      "project": ""
-    },
-    {
-      "id": "47fa9a32b25df58ea106",
-      "title": "INDIAN NAVY TO COMMISSION SECOND INDIGENOUS DIVING SUPPORT CRAFT",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346403",
-      "publisher": "PIB",
-      "source_id": "pib",
-      "verification": "OFFICIAL",
-      "via": "direct",
-      "published_raw": "2026-12-06T00:00:00+05:30",
-      "fetched_at": "2026-12-30T07:57:07+05:30",
-      "project": "dsc"
-    },
-    {
-      "id": "00bad752a3b5d1de2354",
-      "title": "INDIAN AIR FORCE CONDUCTS EIGHT INDUSTRY OUTREACH EVENT AT LUCKNOW",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345940",
-      "publisher": "PIB",
-      "source_id": "pib",
-      "verification": "OFFICIAL",
-      "via": "direct",
-      "published_raw": "2026-12-05T00:00:00+05:30",
-      "fetched_at": "2026-12-30T07:57:07+05:30",
-      "project": ""
-    },
-    {
-      "id": "95b3c9a4f710e4f0a686",
-      "title": "IAF Chief Urges Faster Technology Adaptation",
-      "url": "https://raksha-anirveda.com/iaf-chief-urges-faster-technology-adaptation/",
-      "publisher": "Raksha Anirveda",
-      "source_id": "raksha_anirveda",
-      "verification": "REPORTED",
-      "via": "direct",
-      "published_raw": "2026-12-04T17:59:57+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
-      "id": "5c88d4a8f3ab237c08ce",
-      "title": "Raksha Mantri invites senior leadership of friendly countries and global industry representatives to participate in Aero India 2027; calls for co-creation, co-production and resilient partnerships for a secure & peaceful...",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345802",
-      "publisher": "PIB",
-      "source_id": "pib",
-      "verification": "OFFICIAL",
-      "via": "direct",
-      "published_raw": "2026-12-04T00:00:00+05:30",
-      "fetched_at": "2026-12-30T07:57:07+05:30",
-      "project": ""
-    },
-    {
-      "id": "2fed3d1457ac9077729e",
-      "title": "MAIDEN CONDUCT OF NAVY DAY CEREMONIAL DIVISIONS AT THE NAUSENA BHAWAN, NEW DELHI",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345844",
-      "publisher": "PIB",
-      "source_id": "pib",
-      "verification": "OFFICIAL",
-      "via": "direct",
-      "published_raw": "2026-12-04T00:00:00+05:30",
-      "fetched_at": "2026-12-30T07:57:07+05:30",
-      "project": ""
-    },
-    {
-      "id": "02dafbaf892c998258eb",
-      "title": "Redefining the Indian Navy in an Era of Abnormality",
-      "url": "https://raksha-anirveda.com/redefining-the-indian-navy-in-an-era-of-abnormality/",
-      "publisher": "Raksha Anirveda",
-      "source_id": "raksha_anirveda",
-      "verification": "REPORTED",
-      "via": "direct",
-      "published_raw": "2026-12-03T22:40:19+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
-      "id": "1274bfb558ced77430f8",
-      "title": "Where Does the Indian Navy Stand on Theatre Command Reforms?",
-      "url": "https://raksha-anirveda.com/where-does-the-indian-navy-stand-on-theatre-command-reforms/",
-      "publisher": "Raksha Anirveda",
-      "source_id": "raksha_anirveda",
-      "verification": "REPORTED",
-      "via": "direct",
-      "published_raw": "2026-12-03T22:35:52+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
       "project": ""
     },
     {
@@ -2314,42 +1199,6 @@
       "project": "p75i"
     },
     {
-      "id": "dd2fa6a024247ae4510a",
-      "title": "Safeguarding India’s Maritime Future with UAVs",
-      "url": "https://raksha-anirveda.com/safeguarding-indias-maritime-future-with-uavs/",
-      "publisher": "Raksha Anirveda",
-      "source_id": "raksha_anirveda",
-      "verification": "REPORTED",
-      "via": "direct",
-      "published_raw": "2026-12-03T22:30:53+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
-      "id": "e864102dd1566b41e4ae",
-      "title": "Sovereign Training Technology for India’s Growing Navy",
-      "url": "https://raksha-anirveda.com/sovereign-training-technology-for-indias-growing-navy/",
-      "publisher": "Raksha Anirveda",
-      "source_id": "raksha_anirveda",
-      "verification": "REPORTED",
-      "via": "direct",
-      "published_raw": "2026-12-03T22:25:05+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
-      "id": "d71b125088d69a5d1736",
-      "title": "5th India-Tanzania Joint Defence Cooperation Committee Meeting Concludes in Jaipur",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345331",
-      "publisher": "PIB",
-      "source_id": "pib",
-      "verification": "OFFICIAL",
-      "via": "direct",
-      "published_raw": "2026-12-03T00:00:00+05:30",
-      "fetched_at": "2026-12-30T07:57:07+05:30",
-      "project": ""
-    },
-    {
       "id": "4c08851be29fe745a404",
       "title": "Aatmanirbhar Bharat: MoD inks Rs 767 crore contract for Self-Propelled Mine Buriers for Indian Army",
       "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345158",
@@ -2362,54 +1211,6 @@
       "project": "spmb"
     },
     {
-      "id": "5dba0f6c1ca9eb9dd868",
-      "title": "Raksha Mantri to grace Ambassadors’ Roundtable Conference ahead of Aero India 2027",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345135",
-      "publisher": "PIB",
-      "source_id": "pib",
-      "verification": "OFFICIAL",
-      "via": "direct",
-      "published_raw": "2026-12-03T00:00:00+05:30",
-      "fetched_at": "2026-12-30T07:57:07+05:30",
-      "project": ""
-    },
-    {
-      "id": "551121b820b267b408e2",
-      "title": "Dr Jagannath Nayak takes over as Chairman, DRDO",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344846",
-      "publisher": "PIB",
-      "source_id": "pib",
-      "verification": "OFFICIAL",
-      "via": "direct",
-      "published_raw": "2026-12-02T00:00:00+05:30",
-      "fetched_at": "2026-12-30T07:57:07+05:30",
-      "project": ""
-    },
-    {
-      "id": "2f3e0565fdb42ca60f1c",
-      "title": "VICE ADMIRAL DEEPAK KUMAR GOSWAMI, AVSM, ASSUMES CHARGE AS CONTROLLER OF WARSHIP PRODUCTION & ACQUISITION",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344962",
-      "publisher": "PIB",
-      "source_id": "pib",
-      "verification": "OFFICIAL",
-      "via": "direct",
-      "published_raw": "2026-12-02T00:00:00+05:30",
-      "fetched_at": "2026-12-30T07:57:07+05:30",
-      "project": ""
-    },
-    {
-      "id": "4d4db99b9df29d0555d8",
-      "title": "UAE Considering $800 Million BRAHMOS Purchase, Advanced Talks in Progress",
-      "url": "https://raksha-anirveda.com/uae-considering-800-million-brahmos-purchase-advanced-talks-in-progress/",
-      "publisher": "Raksha Anirveda",
-      "source_id": "raksha_anirveda",
-      "verification": "REPORTED",
-      "via": "direct",
-      "published_raw": "2026-12-01T20:58:42+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
-      "project": ""
-    },
-    {
       "id": "f075d9e1a24ad0dd35f5",
       "title": "Raksha Rajya Mantri virtually inaugurates Resilience and Innovation Centre in Gurugram to strengthen MRO ecosystem for MRSAM",
       "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344427",
@@ -2419,54 +1220,6 @@
       "via": "direct",
       "published_raw": "2026-12-01T00:00:00+05:30",
       "fetched_at": "2026-12-30T07:57:07+05:30",
-      "project": ""
-    },
-    {
-      "id": "84ea2ce74a645373e00f",
-      "title": "DRDO must accelerate the transformation of its R&D approach to position India as a global leader in critical & emerging technologies",
-      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2343938&reg=3&lang=1+",
-      "publisher": "DRDO press archive",
-      "source_id": "drdo",
-      "verification": "OFFICIAL",
-      "via": "direct",
-      "published_raw": "2026-11-30T00:00:00+05:30",
-      "fetched_at": "2026-12-30T07:57:07+05:30",
-      "project": ""
-    },
-    {
-      "id": "ea81d9e4c8390f00c602",
-      "title": "DRDO must accelerate the transformation of its R&D approach to position India as a global leader in critical & emerging technologies",
-      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2343938&reg=3&lang=1",
-      "publisher": "DRDO press archive",
-      "source_id": "drdo",
-      "verification": "OFFICIAL",
-      "via": "direct",
-      "published_raw": "2026-11-30T00:00:00+05:30",
-      "fetched_at": "2026-12-30T07:59:34+05:30",
-      "project": ""
-    },
-    {
-      "id": "81cf9a8443a5191fed87",
-      "title": "65TH ANNUAL CONFERENCE OF THE INDIAN SOCIETY OF AEROSPACE MEDICINE (ISAM) 26 - 27 NOVEMBER 2026",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2340726&reg=3&lang=1+",
-      "publisher": "DRDO press archive",
-      "source_id": "drdo",
-      "verification": "OFFICIAL",
-      "via": "direct",
-      "published_raw": "2026-11-24T00:00:00+05:30",
-      "fetched_at": "2026-12-30T07:57:07+05:30",
-      "project": ""
-    },
-    {
-      "id": "de69cfe3b2ed6e16698f",
-      "title": "65TH ANNUAL CONFERENCE OF THE INDIAN SOCIETY OF AEROSPACE MEDICINE (ISAM) 26 - 27 NOVEMBER 2026",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2340726&reg=3&lang=1",
-      "publisher": "DRDO press archive",
-      "source_id": "drdo",
-      "verification": "OFFICIAL",
-      "via": "direct",
-      "published_raw": "2026-11-24T00:00:00+05:30",
-      "fetched_at": "2026-12-30T07:59:34+05:30",
       "project": ""
     }
   ]
