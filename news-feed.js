@@ -29,7 +29,12 @@ function renderFeed() {
   button.addEventListener("click", () => loadReports(true));
   const list = document.createElement("div");
   list.id = "recent-source-list";
-  panel.append(title, description, button, status, list);
+  const health = document.createElement("details");
+  health.id = "source-health";
+  const summary = document.createElement("summary");
+  summary.textContent = "Source check status";
+  health.append(summary);
+  panel.append(title, description, button, status, health, list);
   heading.insertAdjacentElement("afterend", panel);
   if (lastSnapshot) populate(panel, lastSnapshot);
 }
@@ -39,9 +44,21 @@ function populate(panel, snapshot) {
   if (!list || !status) return;
   list.replaceChildren();
   status.textContent = "Last source check: " + (snapshot.last_sync_ist || "unknown") + ". Reload fetches the latest published snapshot.";
+  const health = panel.querySelector("#source-health");
+  if (health) {
+    health.querySelectorAll("p").forEach(node => node.remove());
+    const names = {pib:"PIB", drdo:"DRDO", et_defence:"ET Defence", theprint:"ThePrint", raksha_anirveda:"Raksha Anirveda", indian_express:"Indian Express", hindustan_times:"Hindustan Times", india_today:"India Today", toi:"Times of India", tribune:"The Tribune", ani_search:"ANI search"};
+    for (const [id, name] of Object.entries(names)) {
+      const info = snapshot.source_health?.[id];
+      const p = document.createElement("p");
+      const label = !info ? "not checked in this snapshot" : info.status === "ok" ? "checked" : info.status === "fallback_ok" ? "fallback search returned leads" : "unavailable or no matching results";
+      p.textContent = name + ": " + label;
+      health.append(p);
+    }
+  }
   const records = snapshot.records.filter(item =>
     item.title && relevance.test(item.title) && /^https?:\/\//i.test(item.url || "") &&
-    item.source_id !== "pib" && Number.isFinite(Date.parse(item.published_raw || ""))
+    !(item.source_id === "pib" && /^\\d{4}-\\d\\d-\\d\\dT/.test(item.published_raw || "")) && Number.isFinite(Date.parse(item.published_raw || ""))
   ).sort((a,b) => Date.parse(b.published_raw) - Date.parse(a.published_raw)).slice(0,30);
   if (!records.length) {
     list.textContent = "No dated matching reports in the latest snapshot.";
