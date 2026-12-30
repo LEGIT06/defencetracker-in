@@ -1,65 +1,209 @@
 {
-  "last_successful_sync_ist": "30 Dec 2026, 07:37 AM IST",
+  "last_successful_sync_ist": "30 Dec 2026, 07:54 AM IST",
   "source_health": {
     "pib": {
-      "status": "fallback_ok",
-      "new_items": 9
+      "name": "PIB",
+      "status": "index",
+      "read": 24,
+      "routes": {
+        "direct": "failed",
+        "index": "read"
+      },
+      "last_good": 1798597460000,
+      "latest": "2026-12-29",
+      "new_items": 20
     },
     "drdo": {
-      "status": "fallback_ok",
-      "new_items": 10
-    },
-    "et_defence": {
-      "status": "fallback_ok",
-      "new_items": 30
-    },
-    "theprint": {
-      "status": "ok",
+      "name": "DRDO press archive",
+      "status": "no_matches",
+      "read": 0,
+      "routes": {
+        "direct": "failed",
+        "index": "read"
+      },
+      "last_good": 1798597460000,
+      "latest": null,
       "new_items": 0
     },
+    "et_defence": {
+      "name": "ET Defence",
+      "status": "direct",
+      "read": 10,
+      "routes": {
+        "direct": "read"
+      },
+      "last_good": 1798597460000,
+      "latest": "2026-12-29",
+      "new_items": 10
+    },
+    "theprint": {
+      "name": "ThePrint",
+      "status": "index",
+      "read": 10,
+      "routes": {
+        "direct": "empty",
+        "index": "read"
+      },
+      "last_good": 1798597460000,
+      "latest": "2026-12-29",
+      "new_items": 10
+    },
     "raksha_anirveda": {
-      "status": "fallback_ok",
-      "new_items": 30
+      "name": "Raksha Anirveda",
+      "status": "direct",
+      "read": 26,
+      "routes": {
+        "direct": "read"
+      },
+      "last_good": 1798597460000,
+      "latest": "2026-12-29",
+      "new_items": 26
     },
     "indian_express": {
-      "status": "fallback_ok",
-      "new_items": 5
+      "name": "Indian Express",
+      "status": "index",
+      "read": 4,
+      "routes": {
+        "direct": "failed",
+        "index": "read"
+      },
+      "last_good": 1798597460000,
+      "latest": "2026-12-29",
+      "new_items": 2
     },
     "hindustan_times": {
-      "status": "ok",
+      "name": "Hindustan Times",
+      "status": "direct",
+      "read": 2,
+      "routes": {
+        "direct": "read"
+      },
+      "last_good": 1798597460000,
+      "latest": "2026-12-30",
       "new_items": 0
     },
     "india_today": {
-      "status": "ok",
+      "name": "India Today",
+      "status": "direct",
+      "read": 1,
+      "routes": {
+        "direct": "read"
+      },
+      "last_good": 1798597460000,
+      "latest": "2026-12-30",
       "new_items": 0
     },
     "toi": {
-      "status": "ok",
-      "new_items": 1
+      "name": "Times of India",
+      "status": "direct",
+      "read": 1,
+      "routes": {
+        "direct": "read"
+      },
+      "last_good": 1798597460000,
+      "latest": "2026-12-29",
+      "new_items": 0
     },
     "tribune": {
-      "status": "fallback_ok",
-      "new_items": 8
-    },
-    "bharat_rakshak": {
-      "status": "ok",
-      "new_items": 0
-    },
-    "gnews_drdo": {
-      "status": "ok",
-      "new_items": 3
-    },
-    "gnews_mod": {
-      "status": "ok",
-      "new_items": 0
-    },
-    "gnews_navy_iaf": {
-      "status": "ok",
-      "new_items": 0
+      "name": "The Tribune",
+      "status": "index",
+      "read": 14,
+      "routes": {
+        "direct": "failed",
+        "index": "read"
+      },
+      "last_good": 1798597460000,
+      "latest": "2026-12-29",
+      "new_items": 12
     },
     "ani_search": {
-      "status": "ok",
+      "name": "ANI",
+      "status": "index",
+      "read": 22,
+      "routes": {
+        "index": "read"
+      },
+      "last_good": 1798597460000,
+      "latest": "2026-12-29",
+      "new_items": 21
+    },
+    "bharat_rakshak": {
+      "name": "Livefist Defence",
+      "status": "direct",
+      "read": 2,
+      "routes": {
+        "direct": "read",
+        "index": "read"
+      },
+      "last_good": 1798597460000,
+      "latest": "2026-12-23",
       "new_items": 1
+    },
+    "hal": {
+      "name": "HAL",
+      "status": "no_matches",
+      "read": 0,
+      "routes": {
+        "index": "read"
+      },
+      "last_good": 1798597460000,
+      "latest": null,
+      "new_items": 0
+    },
+    "bel": {
+      "name": "BEL",
+      "status": "no_matches",
+      "read": 0,
+      "routes": {
+        "index": "read"
+      },
+      "last_good": 1798597460000,
+      "latest": null,
+      "new_items": 0
+    },
+    "mdl": {
+      "name": "Mazagon Dock",
+      "status": "no_matches",
+      "read": 0,
+      "routes": {
+        "index": "read"
+      },
+      "last_good": 1798597460000,
+      "latest": null,
+      "new_items": 0
+    },
+    "grse": {
+      "name": "GRSE",
+      "status": "no_matches",
+      "read": 0,
+      "routes": {
+        "index": "read"
+      },
+      "last_good": 1798597460000,
+      "latest": null,
+      "new_items": 0
+    },
+    "bdl": {
+      "name": "BDL",
+      "status": "no_matches",
+      "read": 0,
+      "routes": {
+        "index": "read"
+      },
+      "last_good": 1798597460000,
+      "latest": null,
+      "new_items": 0
+    },
+    "mod": {
+      "name": "Ministry of Defence",
+      "status": "no_matches",
+      "read": 0,
+      "routes": {
+        "index": "read"
+      },
+      "last_good": 1798597460000,
+      "latest": null,
+      "new_items": 0
     }
   }
 }
