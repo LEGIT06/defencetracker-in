@@ -1,7 +1,8 @@
 import unittest
+from unittest.mock import patch
 from datetime import datetime, timedelta
 
-from sources import IST, archive, feed
+from sources import IST, SOURCES, archive, collect_one, feed
 from matching import accept, match
 from sync_sources import build
 
@@ -22,11 +23,21 @@ class PipelineTest(unittest.TestCase):
         self.assertEqual(match("HAL to build Tejas Mk1A and Tejas Mk2 jets"), "")
 
     def test_feed_boundaries(self):
+        self.assertIsNone(accept("pib","AMCA contract signed by Indian Air Force","https://news.google.com/rss/articles/test","29 Dec 2026","index",NOW))
         for date, link in [(None,"https://pib.gov.in/test"),("31 Dec 2026","https://pib.gov.in/test"),
                            ("29 Dec 2026","https://pib.gov.in.fake.io/x"),("29 Dec 2026","javascript:alert(1)")]:
             self.assertIsNone(accept("pib","DRDO successfully tests advanced Pinaka",link,date,"direct",NOW))
         xml = b'<rss><channel><item><title>DRDO tests Pinaka missile</title><source url="https://fake.org/">ANI</source><link>https://news.google.com/rss/articles/test</link></item></channel></rss>'
         self.assertEqual(list(feed(xml, "aninews.in")), [])
+
+    def test_official_archive_fallback(self):
+        html = b'<ul class="num"><h3>Ministry of Defence</h3><li><a href="?PRID=23">Indian Navy inducts INS Amini</a><span class="publishdatesmall">Posted on: 28 Dec 2026</span></li></ul>'
+        with patch("sources.download", side_effect=[TimeoutError(),html]) as read, self.assertLogs(level="WARNING"):
+            _, rows, state = collect_one(next(x for x in SOURCES if x[0]=="pib"), NOW, accept)
+        self.assertEqual(read.call_count, 2)
+        self.assertEqual(state["routes"], {"direct":"failed","alternate":"read"})
+        self.assertEqual(rows[0]["verification"], "OFFICIAL")
+        self.assertEqual(rows[0]["published_raw"][:10], "2026-12-28")
 
     def test_repeat_and_outage(self):
         d = {"projects":[{"id":"amca"}],"events":[{"id":"prev","project":"amca","url":"https://www.pib.gov.in/old","title":"AMCA prototype","published":"2026-12-02","status":"Development"}]}

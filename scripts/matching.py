@@ -75,6 +75,9 @@ def date_of(value):
 
 
 def accept(sid, title, link, stamp, via, now):
+    # Index dates can reflect re-crawling an old government release.
+    if sid in OFFICIAL and via != "direct":
+        return
     title = clean(title)
     pub = date_of(stamp)
     if not pub or pub > now + timedelta(minutes=5) or pub < now - timedelta(days=45) or len(title)>330:
@@ -85,8 +88,6 @@ def accept(sid, title, link, stamp, via, now):
     if not trusted(link, *domains):
         return
     official = sid in OFFICIAL and via == "direct"
-    if sid == "drdo" and via == "index" and not re.search(r"\b(?:trial|test|induct|launch|sign|deliver|unveil|develops|demonstrat|handed over|transfer|achiev)", normal(title)):
-        return
     if via == "index" and len(title.split()) < 6 and not ACTION.search(normal(title)):
         return
     project = match(title, official)

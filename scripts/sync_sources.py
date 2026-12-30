@@ -37,7 +37,7 @@ def topic(item):
     # Cluster syndications across midnight. Do not conflate different kinds of announcements.
     for event, pattern in (
         ("pinaka-trial", r"\bpinaka\b.*\b(test\w*|psqr|target|trial|chandipur)\b|\b(test\w*|trial)\b.*\bpinaka\b"),
-        ("heauv-trial", r"\b(deep dive|sea trials)\b.*\b(autonomous underwater|heauv)\b|heauv.*trials"),
+        ("heauv-trial", r"\b(deep dive|deep sea|sea trials)\b.*\b(autonomous underwater|heauv)\b|heauv.*trials"),
         ("amca-engine-company", r"reliance.*rolls royce.*amca"),
         ("shakti-order", r"shakti.*(440|contract)|(?:440|contract).*shakti"),
         ("ankur-induction", r"(?:induct|induction).*htt ?40|htt ?40.*induct"),
@@ -106,10 +106,10 @@ def build(data, old, checks, now):
         if project and project not in projects:
             raise ValueError("Unknown project " + project)
         if any(canonical(x["url"]) in links for x in batch) or any(
-            e["project"] == project and e["published"] == pub and e["source"] == r["publisher"]
+            e["project"] == project and e["published"] == pub
             and len(set(normal(r["title"]).split()) & set(normal(e["title"]).split())) >= 3 for e in base
         ) or any(
-            e["project"] == project and topic(e) == topic(r) and abs((date_of(e["published"]) - date_of(pub)).days) < 2 for e in base
+            e["project"] == project and topic(e) == topic(r) and abs((date_of(e["published"]) - date_of(pub)).days) <= 3 for e in base
         ):
             followups = [x for x in batch if canonical(x["url"]) not in links]
             if followups:
@@ -136,7 +136,13 @@ def build(data, old, checks, now):
     recent.extend(coverage)
     recent.sort(key=lambda r: (r["published"], r["confidence"]=="Official", r["published_at"]), reverse=True)
     # Preserve previously published report links beyond the working feed window.
-    retained = [e for e in old_events.values() if e["published"] < (now - timedelta(days=45)).date().isoformat()
+    oldest = now - timedelta(days=45)
+    if len(ordered) == 600:
+        oldest = max(oldest, date_of(ordered[-1]["published_raw"]))
+    active_ids = {x["id"] for x in ordered}
+    retained = [e for e in old_events.values() if e["id"].removeprefix("news-") not in active_ids
+                and date_of(e["published_at"]) <= oldest
+                and not (e.get("via") == "index" and e["source"] in (NAMES["pib"], NAMES["drdo"]))
                 and canonical(e["url"]) not in links]
     reports = (matched + sorted(retained, key=lambda r: r["published_at"], reverse=True))[:400]
     data["events"] = base + reports

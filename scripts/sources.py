@@ -17,7 +17,7 @@ IST = timezone(timedelta(hours=5, minutes=30))
 # Source ID, display name, publisher domain, direct feed or archive
 SOURCES = [
     ("pib", "PIB", "pib.gov.in", "https://www.pib.gov.in/AllRelease.aspx?lang=1&reg=3"),
-    ("drdo", "DRDO press archive", "drdo.gov.in", "https://drdo.gov.in/drdo/en/documents/press-release/archive"),
+    ("drdo", "DRDO press archive", "drdo.gov.in", "https://www.drdo.gov.in/drdo/en/documents/press-release/archive"),
     ("et_defence", "ET Defence", "economictimes.indiatimes.com", "https://defence.economictimes.indiatimes.com/rss/recentstories"),
     ("theprint", "ThePrint", "theprint.in", "https://theprint.in/category/defence/feed/"),
     ("raksha_anirveda", "Raksha Anirveda", "raksha-anirveda.com", "https://raksha-anirveda.com/"),
@@ -38,6 +38,10 @@ SOURCES = [
 NAMES = {sid: name for sid, name, *_ in SOURCES}
 DOMAINS = {sid: domain for sid, _, domain, _ in SOURCES}
 OFFICIAL = {"pib", "drdo"}
+ALTERNATE_ARCHIVES = {
+    "pib": "https://pib.gov.in/AllRelease.aspx?lang=1&reg=3",
+    "drdo": "https://drdo.gov.in/drdo/en/documents/press-release/archive",
+}
 
 
 def trusted(url, *domains):
@@ -128,15 +132,20 @@ def indexed(domain):
 def collect_one(source, now, accept):
     sid, name, domain, url = source
     rows, routes = {}, {}
-    for via in ("direct", "index"):
-        if via == "direct" and not url:
+    routes_to_try = ("direct", "alternate") if sid in OFFICIAL else ("direct", "index")
+    for route in routes_to_try:
+        via = "index" if route == "index" else "direct"
+        if route == "direct" and not url:
             continue
+        if route == "alternate" and routes.get("direct") == "read":
+            break
         if via == "index" and any((now - datetime.fromisoformat(r["published_raw"])).days < 2 for r in rows.values()):
             break
         try:
             if via == "direct":
-                raw = download(url, domain)
-                entries = archive(sid, raw, url) if sid in ("pib", "drdo", "raksha_anirveda") else feed(raw)
+                endpoint = ALTERNATE_ARCHIVES[sid] if route == "alternate" else url
+                raw = download(endpoint, domain)
+                entries = archive(sid, raw, endpoint) if sid in ("pib", "drdo", "raksha_anirveda") else feed(raw)
             else:
                 entries = indexed(domain)
             read = 0
@@ -145,10 +154,10 @@ def collect_one(source, now, accept):
                 record = accept(sid, title, link, stamp, via, now)
                 if record:
                     rows[record["id"]] = record
-            routes[via] = "read" if read else "empty"
+            routes[route] = "read" if read else "empty"
         except Exception as exc:
-            routes[via] = "failed"
-            logging.warning("%s %s: %s", name, via, str(exc)[:150])
+            routes[route] = "failed"
+            logging.warning("%s %s: %s", name, route, str(exc)[:150])
     status = ("direct" if any(r["via"] == "direct" for r in rows.values()) else "index") if rows else (
         "no_matches" if "read" in routes.values() else "empty" if "empty" in routes.values() else "unavailable")
     logging.info("%s: %s, %s eligible, %s", name, status, len(rows), routes)
