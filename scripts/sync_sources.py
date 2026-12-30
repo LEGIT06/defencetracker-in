@@ -65,7 +65,7 @@ GNEWS_QUERIES = [
     ("gnews_drdo", "DRDO OR HAL OR Tejas OR AMCA OR BrahMos India", "REPORTED"),
     ("gnews_mod", "Ministry of Defence India DAC AoN procurement contract", "REPORTED"),
     ("gnews_navy_iaf", "Indian Navy OR IAF OR Indian Army missile submarine radar", "REPORTED"),
-    ("ani_search", "site:aninews.in India defence DRDO army navy air force when:7d", "REPORTED"),
+    ("ani_search", "site:aninews.in (defence OR DRDO OR army OR navy OR airforce) when:7d", "REPORTED"),
 ]
 
 DEFENCE_KEYWORDS = [
@@ -207,7 +207,7 @@ def main():
         fallback_used = False
         if not fetched and src["id"] in FALLBACK_DOMAINS:
             publisher, domain = FALLBACK_DOMAINS[src["id"]]
-            query = f"site:{domain} India defence DRDO army navy air force when:7d"
+            query = f"site:{domain} (defence OR DRDO OR military OR navy OR airforce) when:7d"
             url = f"https://news.google.com/rss/search?q={quote_plus(query)}&hl=en-IN&gl=IN&ceid=IN:en"
             fetched = fetch_rss_source({"id": src["id"], "name": publisher + " via Google News", "tier": "REPORTED", "url": url})
             fallback_used = bool(fetched)
