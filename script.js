@@ -9,7 +9,7 @@ const originalFetch = window.fetch.bind(window);
 window.fetch = async (input, options = {}) => {
   const path = typeof input === "string" ? input : input.url;
   if (path === "/api/tracker" && (!options.method || options.method === "GET")) {
-    const response = await originalFetch("./data.json", {cache: "no-store"});
+    const response = await originalFetch("./data.json?t=" + Date.now(), {cache: "no-store"});
     if (!response.ok) return response;
     const data = await response.json();
     try {
