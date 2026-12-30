@@ -714,6 +714,22 @@
   ],
   "events": [
     {
+      "id": "pinaka-2026-12-29",
+      "project": "pinaka",
+      "published": "2026-12-29",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T15:05:00.000Z",
+      "status": "Testing",
+      "title": "DRDO tests advanced Pinaka long-range guided rocket",
+      "detail": "DRDO reported a successful maximum-range flight test at Chandipur, meeting the Indian Army’s provisional requirements.",
+      "source": "PIB",
+      "confidence": "Official",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356769",
+      "checked": "2026-12-30",
+      "discovered": "2026-12-30",
+      "date_origin": "PIB press release"
+    },
+    {
       "project": "heauv",
       "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355199",
       "published": "2026-12-25",
