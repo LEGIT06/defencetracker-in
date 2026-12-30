@@ -44,12 +44,28 @@ SOURCES = [
     {"id": "bharat_rakshak", "name": "Livefist Defence", "tier": "REPORTED", "type": "rss", "url": "https://www.livefistdefence.com/feed/"},
 ]
 
+# Search-index fallback for feeds that are unavailable or return no matching records.
+# Indexed results remain reported leads and retain their actual source label.
+FALLBACK_DOMAINS = {
+    "pib": ("PIB", "pib.gov.in"),
+    "drdo": ("DRDO", "drdo.gov.in"),
+    "et_defence": ("ET Defence", "economictimes.indiatimes.com"),
+    "theprint": ("ThePrint", "theprint.in"),
+    "raksha_anirveda": ("Raksha Anirveda", "raksha-anirveda.com"),
+    "indian_express": ("Indian Express", "indianexpress.com"),
+    "hindustan_times": ("Hindustan Times", "hindustantimes.com"),
+    "india_today": ("India Today", "indiatoday.in"),
+    "toi": ("Times of India", "timesofindia.indiatimes.com"),
+    "tribune": ("The Tribune", "tribuneindia.com"),
+}
+
 # 2. Google News RSS Catch-All (catches breaking news from sites without direct RSS:
 #    The Hindu, Janes, ANI, PTI, HAL, MDL, MoD, etc.)
 GNEWS_QUERIES = [
     ("gnews_drdo", "DRDO OR HAL OR Tejas OR AMCA OR BrahMos India", "REPORTED"),
     ("gnews_mod", "Ministry of Defence India DAC AoN procurement contract", "REPORTED"),
     ("gnews_navy_iaf", "Indian Navy OR IAF OR Indian Army missile submarine radar", "REPORTED"),
+    ("ani_search", "site:aninews.in India defence DRDO army navy air force when:7d", "REPORTED"),
 ]
 
 DEFENCE_KEYWORDS = [
@@ -94,7 +110,7 @@ def fetch_rss_source(source: Dict) -> List[Dict]:
             title = entry.get("title", "").strip()
             link = entry.get("link", "").strip()
             summary = entry.get("summary", "").strip()
-            published = entry.get("published", datetime.now(IST).isoformat())
+            published = entry.get("published") or entry.get("updated")
 
             if not title or not link:
                 continue
@@ -143,7 +159,7 @@ def fetch_drdo_html(source: Dict) -> List[Dict]:
                 "publisher": source["name"],
                 "source_id": source["id"],
                 "verification": source["tier"],
-                "published_raw": datetime.now(IST).isoformat(),
+                "published_raw": None,
                 "fetched_at_ist": datetime.now(IST).strftime("%d %b %Y, %I:%M %p IST"),
                 "status": "review_queue",
             })
@@ -188,18 +204,26 @@ def main():
         else:
             fetched = []
 
+        fallback_used = False
+        if not fetched and src["id"] in FALLBACK_DOMAINS:
+            publisher, domain = FALLBACK_DOMAINS[src["id"]]
+            query = f"site:{domain} India defence DRDO army navy air force when:7d"
+            url = f"https://news.google.com/rss/search?q={quote_plus(query)}&hl=en-IN&gl=IN&ceid=IN:en"
+            fetched = fetch_rss_source({"id": src["id"], "name": publisher + " via Google News", "tier": "REPORTED", "url": url})
+            fallback_used = bool(fetched)
+
         added = 0
         for item in fetched:
             if item["id"] not in seen_ids:
                 seen_ids.add(item["id"])
                 new_records.append(item)
                 added += 1
-        source_stats[src["id"]] = {"status": "ok" if fetched else "empty_or_blocked", "new_items": added}
+        source_stats[src["id"]] = {"status": ("fallback_ok" if fallback_used else "ok") if fetched else "empty_or_blocked", "new_items": added}
 
     # Scan Google News RSS catch-all queries (covers The Hindu, ANI, PTI, Janes, HAL, etc.)
     for qid, query, tier in GNEWS_QUERIES:
         url = f"https://news.google.com/rss/search?q={quote_plus(query)}&hl=en-IN&gl=IN&ceid=IN:en"
-        fetched = fetch_rss_source({"id": qid, "name": "Google News (India)", "tier": tier, "url": url})
+        fetched = fetch_rss_source({"id": qid, "name": "ANI via Google News" if qid == "ani_search" else "Google News (India)", "tier": tier, "url": url})
         added = 0
         for item in fetched:
             if item["id"] not in seen_ids:
@@ -207,6 +231,9 @@ def main():
                 new_records.append(item)
                 added += 1
         source_stats[qid] = {"status": "ok" if fetched else "empty_or_blocked", "new_items": added}
+
+    if not any(info["status"] in ("ok", "fallback_ok") for info in source_stats.values()):
+        raise RuntimeError("All source checks failed or returned no relevant records; retaining the previous snapshot")
 
     merged_records = (new_records + existing_data.get("records", []))[:500]
 
