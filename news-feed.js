@@ -1,109 +1,84 @@
-// Shows collected reports separately from verified project milestones.
-const root = document.getElementById("root");
-const relevance = /\b(pinaka|drdo|tejas|amca|brahmos|indian navy|indian air force|indian army|iaf|india.{0,30}defen[cs]e|defen[cs]e.{0,30}india|hal|bdl|project 75|akash|agni|rudram|prachand|indian submarine)\b|रक्षा|नौसेना|वायुसेना|डीआरडीओ|भारतीय सेना/i;
-let lastSnapshot = null;
-let loading = false;
+import {i as reactFactory} from "./assets/framework-D_rUT4EX.js";
+const {createElement: h, useState} = reactFactory();
+const prettyDate = value => new Date(value).toLocaleDateString("en-GB", {
+  timeZone: "Asia/Kolkata", day: "numeric", month: "short", year: "numeric"
+});
+const lastCheck = stamp => new Date(stamp).toLocaleString("en-IN", {
+  timeZone:"Asia/Kolkata", day:"numeric", month:"short", hour:"2-digit", minute:"2-digit"
+}) + " IST";
+export const due = stamp => !stamp || Date.now() - stamp > 7 * 3600000;
 
-function currentContainer() {
-  if (location.hash.split("/")[0].toLowerCase() !== "#updates") return null;
-  const h = [...root.querySelectorAll("h1")].find(x => x.textContent.trim().toLowerCase() === "what changed");
-  return h?.parentElement || null;
-}
-function renderFeed() {
-  const heading = currentContainer();
-  if (!heading || document.getElementById("recent-source-reports")) return;
-  const panel = document.createElement("section");
-  panel.id = "recent-source-reports";
-  panel.className = "panel";
-  panel.style.cssText = "padding:22px;margin:20px 0;border:1px solid #383838";
-  const title = document.createElement("h2");
-  title.textContent = "Latest source reports";
-  const description = document.createElement("p");
-  description.textContent = "Automatically collected reports for review. Project milestones below are verified separately.";
-  const status = document.createElement("p");
-  status.setAttribute("role", "status");
-  status.textContent = lastSnapshot ? "Last source check: " + (lastSnapshot.last_sync_ist || "unknown") : "Loading source reports…";
-  const button = document.createElement("button");
-  button.className = "btn";
-  button.textContent = "Reload latest reports";
-  button.addEventListener("click", () => loadReports(true));
-  const list = document.createElement("div");
-  list.id = "recent-source-list";
-  const health = document.createElement("details");
-  health.id = "source-health";
-  const summary = document.createElement("summary");
-  summary.textContent = "Source check status";
-  health.append(summary);
-  panel.append(title, description, button, status, health, list);
-  heading.insertAdjacentElement("afterend", panel);
-  if (lastSnapshot) populate(panel, lastSnapshot);
-}
-function populate(panel, snapshot) {
-  const list = panel.querySelector("#recent-source-list");
-  const status = panel.querySelector('[role="status"]');
-  if (!list || !status) return;
-  list.replaceChildren();
-  status.textContent = "Last source check: " + (snapshot.last_sync_ist || "unknown") + ". Reload fetches the latest published snapshot.";
-  const health = panel.querySelector("#source-health");
-  if (health) {
-    health.querySelectorAll("p").forEach(node => node.remove());
-    const names = {pib:"PIB", drdo:"DRDO", et_defence:"ET Defence", theprint:"ThePrint", raksha_anirveda:"Raksha Anirveda", indian_express:"Indian Express", hindustan_times:"Hindustan Times", india_today:"India Today", toi:"Times of India", tribune:"The Tribune", ani_search:"ANI search"};
-    for (const [id, name] of Object.entries(names)) {
-      const info = snapshot.source_health?.[id];
-      const p = document.createElement("p");
-      const label = !info ? "not checked in this snapshot" : info.status === "ok" ? "checked" : info.status === "fallback_ok" ? "fallback search returned leads" : "unavailable or no matching results";
-      p.textContent = name + ": " + label;
-      health.append(p);
+let pending;
+let latestStamp = 0;
+export function loadTracker(manual) {
+  if (pending) return pending;
+  pending = (async () => {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 18000);
+    try {
+      const url = new URL("./data.json", document.baseURI);
+      // Scheduled reads share a short cache window. Manual reads always revalidate.
+      url.searchParams.set("v", manual ? Date.now() : Math.floor(Date.now() / 300000));
+      const response = await fetch(url, {cache:"no-store", signal:controller.signal});
+      if (!response.ok) throw Error("Tracker unavailable");
+      const data = await response.json();
+      if (!data.projects?.length || !data.events?.length || !Array.isArray(data.scans)) throw Error("Invalid snapshot");
+      const ids = new Set(data.projects.map(p => p.id));
+      if (data.events.some(e => !ids.has(e.project) || !e.title || !e.published)) throw Error("Incomplete snapshot");
+      const stamp = data.scans[0]?.stamp || 0;
+      if (stamp < latestStamp) throw Error("Older snapshot");
+      latestStamp = stamp;
+      return data;
+    } finally {
+      clearTimeout(timer);
     }
-  }
-  const records = snapshot.records.filter(item =>
-    item.title && relevance.test(item.title) && /^https?:\/\//i.test(item.url || "") &&
-    !(item.source_id === "pib" && /^\\d{4}-\\d\\d-\\d\\dT/.test(item.published_raw || "")) && Number.isFinite(Date.parse(item.published_raw || ""))
-  ).sort((a,b) => Date.parse(b.published_raw) - Date.parse(a.published_raw)).slice(0,30);
-  if (!records.length) {
-    list.textContent = "No dated matching reports in the latest snapshot.";
-    return;
-  }
-  for (const item of records) {
-    const row = document.createElement("article");
-    row.style.cssText = "border-top:1px solid #383838;padding:16px 0";
-    const meta = document.createElement("small");
-    const date = new Date(item.published_raw).toLocaleDateString("en-IN", {timeZone:"Asia/Kolkata",day:"numeric",month:"short",year:"numeric"});
-    meta.textContent = date + " · " + (item.publisher || "Source") + " · " + (item.verification === "OFFICIAL" ? "Official source" : "Reported");
-    const link = document.createElement("a");
-    link.href = item.url;
-    link.target = "_blank";
-    link.rel = "noopener noreferrer";
-    link.textContent = item.title;
-    link.style.cssText = "display:block;margin-top:7px;font-weight:600;font-size:1.05rem;color:inherit";
-    row.append(meta, link);
-    list.append(row);
-  }
+  })().finally(() => { pending = null; });
+  return pending;
 }
-async function loadReports(manual = false) {
-  if (loading) return;
-  loading = true;
-  let panel = document.getElementById("recent-source-reports");
-  let status = panel?.querySelector('[role="status"]');
-  if (status && manual) status.textContent = "Loading latest published reports…";
-  try {
-    const response = await fetch("./updates.json?t=" + Date.now(), {cache:"no-store"});
-    if (!response.ok) throw new Error("HTTP " + response.status);
-    const data = await response.json();
-    if (!Array.isArray(data.records)) throw new Error("Invalid snapshot");
-    lastSnapshot = data;
-    panel = document.getElementById("recent-source-reports");
-    if (panel) populate(panel, data);
-  } catch (error) {
-    panel = document.getElementById("recent-source-reports");
-    status = panel?.querySelector('[role="status"]');
-    if (status) status.textContent = "Could not reload reports. Please try again.";
-    console.warn("Source reports unavailable", error);
-  } finally { loading = false; }
+
+export function reloadMessage(data) {
+  const timestamp = data.scans[0]?.stamp;
+  return timestamp ? (due(timestamp) ? "Source check overdue · " : "Loaded · Last check ") + lastCheck(timestamp) : "Loaded saved records";
 }
-const observer = new MutationObserver(renderFeed);
-observer.observe(root, {childList:true, subtree:true});
-window.addEventListener("hashchange", renderFeed);
-renderFeed();
-loadReports();
-setInterval(() => loadReports(), 6 * 60 * 60 * 1000);
+
+function article(row) {
+  return h("div", {key:row.id || row.url, className:"log"},
+    h("small", null, [prettyDate(row.published), row.source, row.via === "index" ? "Via Google News" : row.confidence,
+      row.related && "Related coverage"].filter(Boolean).join(" · ")),
+    h("a", {href:row.url, target:"_blank", rel:"noreferrer"}, row.title, " ↗"));
+}
+
+export function Briefing({data, busy, reload, keyword, publisher, confidence, filtered, offline, days}) {
+  const [limit, setLimit] = useState(3);
+  const term = keyword.toLowerCase().trim();
+  const cutoff = days ? new Date(Date.now()+19800000 - (Number(days.split(" ")[1])-1)*86400000).toISOString().slice(0,10) : "";
+  const stories = (data.briefing || []).filter(row => row.published >= cutoff && (!publisher || publisher === row.source)
+    && (!confidence || row.confidence === confidence) && (row.title + " " + row.source).toLowerCase().includes(term));
+  const stamp = data.scans?.[0]?.stamp;
+  return h("section", {className:"panel digest"},
+    h("div", {className:"line"},
+      h("h2", null, "Latest source reports"),
+      h("button", {className:"btn", disabled:busy, onClick:reload}, busy ? "Loading…" : "Reload")),
+    h("p", {className:"meta" + (offline || due(stamp) ? " warning" : "")},
+      offline ? "Reload failed. Showing saved records." : !stamp ? "Loading source history…" :
+      (due(stamp) ? "Check overdue · " : "") + "Last check " + lastCheck(stamp) + " · Every 6 hours"),
+    !filtered && stories.slice(0,limit).map(article),
+    !filtered && stories.length > limit && h("button", {className:"link", onClick:()=>setLimit(limit+10)}, "More reports ↓"),
+    !filtered && limit > 3 && h("button", {className:"link", onClick:()=>setLimit(3)}, "Show less ↑"));
+}
+
+export function Checks({data}) {
+  return h("section", {className:"panel checks"},
+    h("h2", null, "Source checks"),
+    h("p", null, "Open a publisher for recent coverage. Indexed reports come via Google News."),
+    (data.feeds || []).map(source => {
+      const history = data.sourceItems?.[source.key] || [];
+      const status = ({direct:"Direct",index:"Indexed",no_matches:"No matches",empty:"Empty feed",unavailable:"Unavailable"})[source.status] || "Unknown";
+      return h("details", {key:source.name},
+        h("summary", null, h("strong", null, source.name), h("span",{className:"meta"},status)),
+        h("p", null, source.lastGood ? "Last read " + lastCheck(source.lastGood) : "No successful read yet",
+          source.latest ? " · Latest publication " + prettyDate(source.latest) : "",
+          source.routes?.direct === "failed" ? " · Direct feed unavailable" : ""),
+        history.map(article));
+    }));
+}

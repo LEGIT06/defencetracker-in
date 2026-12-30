@@ -2,15 +2,17 @@ name: Sync Defence Sources
 
 on:
   schedule:
-    - cron: "0 */6 * * *" # Every 6 hours UTC (05:30, 11:30, 17:30, 23:30 IST)
-  workflow_dispatch: # Manual trigger from Actions tab
+    - cron: "17 */6 * * *"
+    # A second opportunity if GitHub drops or delays the main trigger.
+    - cron: "37 1,7,13,19 * * *"
+  workflow_dispatch:
   push:
     branches: [main]
     paths:
-      - "scripts/sync_sources.py"
+      - "scripts/**"
+      - "requirements.txt"
       - ".github/workflows/sync-defence.yml"
 
-# Prevents overlapping runs from corrupting git push
 concurrency:
   group: sync-defence-sources
   cancel-in-progress: false
@@ -20,73 +22,62 @@ permissions:
 
 jobs:
   sync:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 10 # Kills hung scrapers automatically
-
+    timeout-minutes: 12
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
-          fetch-depth: 1 # Faster shallow clone
+          ref: main
 
-      - name: Set up Python 3.12 (with pip cache)
-        uses: actions/setup-python@v5
+      - name: Check whether a recovery scan is needed
+        id: gate
+        env:
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, time, os
+          last = json.load(open('data.json')).get('saved', 0)
+          recovery = os.environ['SCHEDULE'].startswith('37 ')
+          if not recovery or time.time() - last / 1000 >= 6 * 3600:
+              print("due=yes")
+          PY
+
+      - uses: actions/setup-python@v5
+        if: steps.gate.outputs.due == 'yes'
         with:
           python-version: "3.12"
-          cache: "pip"
+          cache: pip
 
-      - name: Install dependencies
+      - name: Check ingestion rules
+        if: steps.gate.outputs.due == 'yes'
         run: |
-          python -m pip install --upgrade pip
-          pip install -r requirements.txt
+          python -m pip install -r requirements.txt
+          python -m unittest discover -s scripts -v
+          node --input-type=module --check < assets/page.js
+          node --input-type=module --check < news-feed.js
 
-      - name: Run sync script (with retry on transient network errors)
-        id: sync
+      - name: Collect and validate source reports
+        if: steps.gate.outputs.due == 'yes'
         run: |
-          for i in 1 2; do
-            if python scripts/sync_sources.py; then
-              exit 0
-            fi
-            echo "Attempt $i failed, retrying in 15s..."
-            sleep 15
-          done
-          exit 1
+          python scripts/sync_sources.py || { sleep 15; python scripts/sync_sources.py; }
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          data = json.load(open("data.json"))
+          print(data["scans"][0]["summary"])
+          print("\n| Source | Mode | Eligible | Latest publication |")
+          print("| --- | --- | --- | --- |")
+          for f in data["feeds"]:
+              print(f"| {f['name']} | {f['status']} | {f['count']} | {f['latest'] or '—'} |")
+          PY
 
-      - name: Validate JSON output
-        run: |
-          python -c "import json; d=json.load(open('updates.json')); assert 'records' in d and isinstance(d['records'], list); print(f'Valid JSON: {len(d[\"records\"])} total records, {d.get(\"new_this_run\", 0)} new.')"
-
-      - name: Write run summary
-        if: always()
-        run: |
-          python - <<'EOF' >> "$GITHUB_STEP_SUMMARY"
-          import json, os
-          print("### Defence Tracker Sync Summary")
-          if not os.path.exists("updates.json"):
-              print("`updates.json` not found.")
-          else:
-              d = json.load(open("updates.json", encoding="utf-8"))
-              print(f"- **Last sync:** {d.get('last_sync_ist', 'N/A')}")
-              print(f"- **New items this run:** {d.get('new_this_run', 0)}")
-              print(f"- **Total queued records:** {d.get('total_records', 0)}")
-              print("\n| Source | Status | New Items |")
-              print("| :--- | :--- | ---: |")
-              for src, info in d.get("source_health", {}).items():
-                  print(f"| `{src}` | `{info.get('status')}` | {info.get('new_items', 0)} |")
-          EOF
-
-      - name: Commit & push updated snapshot
+      - name: Publish all validated files together
+        if: steps.gate.outputs.due == 'yes'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-
-          git add updates.json sync_state.json
-          if git diff --staged --quiet; then
-            echo "No new defence updates found."
-            exit 0
-          fi
-
-          # Pull latest changes if you pushed to main while the script was running
-          git pull --rebase --autostash origin main
-          git commit -m "chore: auto-sync defence sources"
-          git push
+          git add data.json updates.json sync_state.json
+          if git diff --staged --quiet; then exit 0; fi
+          git commit -m "Refresh defence reports and project histories"
+          git pull --rebase origin main
+          git push origin HEAD:main

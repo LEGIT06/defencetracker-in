@@ -457,4 +457,16 @@ details[open]>summary:after{content:"−";color:var(--accent)}
 @media(max-width:450px){.slidecontrol span{display:none}.slidecontrol{gap:6px}.utilities .live{font-size:0;gap:0;width:20px;height:34px}}
 @media(max-width:365px){.top .brand{font-size:16px}.brand img{width:25px}.utilities .live{display:none}.dock button{gap:3px;padding:0 4px;font-size:11px}.dock svg{width:13px;height:13px}.slidecontrol button{width:31px;height:31px}.slidecontrol{bottom:24px}.ctas .primary{padding:0 12px;gap:4px}.list .art{display:none}.list .project{padding:7px 12px}}
 
-.live,.workflow,.sources .panel a[href^="/signin"],.sources button:disabled{display:none!important}
+.digest{margin:0 0 18px}
+.digest .line,.checks summary{gap:12px;flex-wrap:wrap}
+.digest .link{font-size:13px;margin:12px 18px 0 0}
+.digest a,.checks a,.logbook a{overflow-wrap:anywhere;min-width:0}
+.checks summary strong{flex:1}
+.checks summary .meta{font-size:12px}
+.checks details{margin:0}
+.checks,.digest{min-width:0}
+.digest .meta{font:12px/1.6 var(--mono)}
+.digest .log{padding:9px 0}
+.digest .log a{padding:5px 0 0}
+.digest .log a:hover,.checks a:hover{text-decoration:underline}
+@media(max-width:540px){.digest .line{align-items:center}.digest h2{font-size:1rem}.digest .btn{padding:7px 10px}}

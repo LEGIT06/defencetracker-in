@@ -1,253 +1,201 @@
-import hashlib
+"""Build one validated, self-contained dashboard snapshot for GitHub Pages."""
 import json
 import logging
+import os
 import re
-from datetime import datetime, timedelta, timezone
+from collections import defaultdict
+from datetime import datetime, timedelta
 from pathlib import Path
-from typing import Dict, List
-from urllib.parse import quote_plus, urljoin, urlparse
 
-import feedparser
-import requests
-from bs4 import BeautifulSoup
+from matching import accept, date_of, normal
+from sources import IST, NAMES, collect, trusted
 
-logging.basicConfig(
-    level=logging.INFO,
-    format="%(asctime)s [%(levelname)s] %(message)s",
-    datefmt="%Y-%m-%d %H:%M:%S",
-)
-logger = logging.getLogger("DefenceTrackerSync")
-
-IST = timezone(timedelta(hours=5, minutes=30))
-OUTPUT_FILE = Path("updates.json")
-STATE_FILE = Path("sync_state.json")
-
-HEADERS = {
-    "User-Agent": (
-        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-        "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-    )
-}
-
-# 1. Direct RSS & Official/Dedicated Defence Feeds
-SOURCES = [
-    {"id": "pib", "name": "PIB", "tier": "OFFICIAL", "type": "rss", "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3"},
-    {"id": "drdo", "name": "DRDO press archive", "tier": "OFFICIAL", "type": "html_drdo", "url": "https://www.drdo.gov.in/drdo/press-release"},
-    {"id": "et_defence", "name": "ET Defence", "tier": "REPORTED", "type": "rss", "url": "https://economictimes.indiatimes.com/news/defence/rssfeeds/49982493.cms"},
-    {"id": "theprint", "name": "ThePrint", "tier": "REPORTED", "type": "rss", "url": "https://theprint.in/category/defence/feed/"},
-    {"id": "raksha_anirveda", "name": "Raksha Anirveda", "tier": "REPORTED", "type": "rss", "url": "https://raksha-anirveda.com/feed/"},
-    {"id": "indian_express", "name": "Indian Express", "tier": "REPORTED", "type": "rss", "url": "https://indianexpress.com/section/india/feed/"},
-    {"id": "hindustan_times", "name": "Hindustan Times", "tier": "REPORTED", "type": "rss", "url": "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml"},
-    {"id": "india_today", "name": "India Today", "tier": "REPORTED", "type": "rss", "url": "https://www.indiatoday.in/rss/1206578"},
-    {"id": "toi", "name": "Times of India", "tier": "REPORTED", "type": "rss", "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128936835.cms"},
-    {"id": "tribune", "name": "The Tribune", "tier": "REPORTED", "type": "rss", "url": "https://www.tribuneindia.com/rss/feed?catId=12"},
-    {"id": "bharat_rakshak", "name": "Livefist Defence", "tier": "REPORTED", "type": "rss", "url": "https://www.livefistdefence.com/feed/"},
-]
-
-# Search-index fallback for feeds that are unavailable or return no matching records.
-# Indexed results remain reported leads and retain their actual source label.
-FALLBACK_DOMAINS = {
-    "pib": ("PIB", "pib.gov.in"),
-    "drdo": ("DRDO", "drdo.gov.in"),
-    "et_defence": ("ET Defence", "economictimes.indiatimes.com"),
-    "theprint": ("ThePrint", "theprint.in"),
-    "raksha_anirveda": ("Raksha Anirveda", "raksha-anirveda.com"),
-    "indian_express": ("Indian Express", "indianexpress.com"),
-    "hindustan_times": ("Hindustan Times", "hindustantimes.com"),
-    "india_today": ("India Today", "indiatoday.in"),
-    "toi": ("Times of India", "timesofindia.indiatimes.com"),
-    "tribune": ("The Tribune", "tribuneindia.com"),
-}
-
-# 2. Google News RSS Catch-All (catches breaking news from sites without direct RSS:
-#    The Hindu, Janes, ANI, PTI, HAL, MDL, MoD, etc.)
-GNEWS_QUERIES = [
-    ("gnews_drdo", "DRDO OR HAL OR Tejas OR AMCA OR BrahMos India", "REPORTED"),
-    ("gnews_mod", "Ministry of Defence India DAC AoN procurement contract", "REPORTED"),
-    ("gnews_navy_iaf", "Indian Navy OR IAF OR Indian Army missile submarine radar", "REPORTED"),
-    ("ani_search", "site:aninews.in (defence OR DRDO OR army OR navy OR airforce) when:7d", "REPORTED"),
-]
-
-DEFENCE_KEYWORDS = [
-    r"\bDRDO\b", r"\bHAL\b", r"\bTejas\b", r"\bAMCA\b", r"\bRafale\b",
-    r"\bBrahMos\b", r"\bAkash\b", r"\bQRSAM\b", r"\bAgni\b", r"\bPrithvi\b",
-    r"\bK-4\b", r"\bK-5\b", r"\bK-6\b", r"\bArihant\b", r"\bScorpene\b",
-    r"\bProject 75\b", r"\bINS\s+[A-Z][a-z]+", r"\bIAF\b", r"\bIndian Navy\b",
-    r"\bIndian Army\b", r"\bMoD\b", r"\bDAC\b", r"\bAoN\b", r"\bMDL\b",
-    r"\bGRSE\b", r"\bBEL\b", r"\bBDL\b", r"\bL&T\b", r"\bGhatak\b",
-    r"\bUttam\b", r"\bAESA\b", r"\bsubmarines?\b", r"\bmissiles?\b",
-    r"\bprocurement\b", r"\bdefenc?e\b", r"\bartillery\b", r"\bdrone\b",
-    r"रक्षा", r"सेना", r"मिसाइल", r"नौसेना", r"वायुसेना", r"पनडुब्बी", r"डीआरडीओ",
-]
-KEYWORD_REGEX = re.compile("|".join(DEFENCE_KEYWORDS), re.IGNORECASE)
-
-DIRECT_PASS_IDS = {
-    "drdo", "et_defence", "theprint", "raksha_anirveda",
-    "bharat_rakshak", "gnews_drdo", "gnews_mod", "gnews_navy_iaf",
-}
+DATA, UPDATES, STATE = map(Path, ("data.json", "updates.json", "sync_state.json"))
+TIME_FMT = "%d %b %Y, %I:%M %p IST"
 
 
-def compute_fingerprint(title: str, url: str) -> str:
-    normalized_title = re.sub(r"\W+", "", title.lower())
-    domain = urlparse(url).netloc.replace("www.", "")
-    return hashlib.sha256(f"{normalized_title}|{domain}".encode("utf-8")).hexdigest()[:16]
+def migrate(item, now):
+    """Revalidate legacy queue entries. Never promote a collection timestamp to a release date."""
+    sid, stamp = item.get("source_id"), item.get("published_raw")
+    if sid not in NAMES or not stamp:
+        return
+    via = item.get("via") or ("index" if trusted(item["url"], "news.google.com") else "direct")
+    title = item["title"]
+    if "via" not in item:
+        if sid in ("drdo", "pib") and via == "direct":
+            return  # Previous collector invented dates for untimed releases.
+        if via == "index":
+            title = title.rsplit(" - ", 1)[0]
+    r = accept(sid, title, item["url"], stamp, via, now)
+    if r:
+        r["fetched_at"] = item.get("fetched_at") or datetime.strptime(item["fetched_at_ist"], TIME_FMT).replace(tzinfo=IST).isoformat()
+        return r
 
 
-def is_defence_relevant(text: str, source_id: str) -> bool:
-    if source_id in DIRECT_PASS_IDS:
-        return True
-    return bool(KEYWORD_REGEX.search(text))
+def topic(item):
+    text = normal(item["title"])
+    # Cluster syndications across midnight. Do not conflate different kinds of announcements.
+    for event, pattern in (
+        ("pinaka-trial", r"\bpinaka\b.*\b(test\w*|psqr|target|trial|chandipur)\b|\b(test\w*|trial)\b.*\bpinaka\b"),
+        ("heauv-trial", r"\b(deep dive|sea trials)\b.*\b(autonomous underwater|heauv)\b|heauv.*trials"),
+        ("amca-engine-company", r"reliance.*rolls royce.*amca"),
+        ("shakti-order", r"shakti.*(440|contract)|(?:440|contract).*shakti"),
+        ("ankur-induction", r"(?:induct|induction).*htt ?40|htt ?40.*induct"),
+        ("hughes-ammo", r"hughes precision.*sniper ammunition"),
+        ("amca-selection", r"\b(bharat forge|l1 bidder)\b.*\b(amca|advanced medium combat aircraft)\b|\bamca\b.*\b(bharat forge|l1 bidder)\b"),
+        ("sagar-drone", r"sagar defence.*(drone|unmanned)"),
+        ("eyerov", r"eyerov.*navy.*order"),
+        ("airlift", r"iaf.*(?:relief|airlift|task force|evacuate).*ladakh|(?:iaf|air force).*(?:avalanche|ladakh).*(?:rescue|relief)|(?:iaf|air force).*(?:rescue|relief|hadr).*avalanche"),
+    ):
+        if re.search(pattern, text):
+            return event
+    return text.removeprefix("exclusive ")
 
 
-def fetch_rss_source(source: Dict) -> List[Dict]:
-    items = []
-    try:
-        resp = requests.get(source["url"], headers=HEADERS, timeout=20)
-        resp.raise_for_status()
-        feed = feedparser.parse(resp.content)
-
-        for entry in feed.entries[:30]:
-            title = entry.get("title", "").strip()
-            link = entry.get("link", "").strip()
-            summary = entry.get("summary", "").strip()
-            published = entry.get("published") or entry.get("updated")
-
-            if not title or not link:
-                continue
-            if not is_defence_relevant(f"{title} {summary}", source["id"]):
-                continue
-
-            items.append({
-                "id": compute_fingerprint(title, link),
-                "title": title,
-                "url": link,
-                "publisher": source["name"],
-                "source_id": source["id"],
-                "verification": source["tier"],
-                "published_raw": published,
-                "fetched_at_ist": datetime.now(IST).strftime("%d %b %Y, %I:%M %p IST"),
-                "status": "review_queue",
-            })
-        logger.info(f"[{source['name']}] Fetched {len(items)} items.")
-    except Exception as exc:
-        logger.warning(f"[{source['name']}] Failed: {exc}")
-    return items
+def grouped(records):
+    groups = defaultdict(list)
+    for item in sorted(records, key=lambda r: r["published_raw"]):
+        batches = groups[topic(item)]
+        if not batches or date_of(item["published_raw"]) - date_of(batches[-1][0]["published_raw"]) > timedelta(hours=90 if topic(item) in ("heauv-trial","amca-selection","ankur-induction") else 48):
+            batches.append([])
+        batches[-1].append(item)
+    def priority(r):
+        return (r["verification"] == "OFFICIAL", r["via"] == "direct", bool(r.get("project")), r["published_raw"])
+    for batches in groups.values():
+        for batch in batches:
+            # Keep every publisher in the source archive, one representative per story in the timeline.
+            yield sorted(batch, key=priority, reverse=True)
 
 
-def fetch_drdo_html(source: Dict) -> List[Dict]:
-    """Scrapes latest press release links directly from DRDO's HTML archive."""
-    items = []
-    try:
-        resp = requests.get(source["url"], headers=HEADERS, timeout=25)
-        resp.raise_for_status()
-        soup = BeautifulSoup(resp.text, "html.parser")
-        seen = set()
+def build(data, old, checks, now):
+    stamp = int(now.timestamp()*1000)
+    known = {}
+    for item in old.get("records", []):
+        rec = migrate(item, now)
+        if rec:
+            known[rec["id"]] = rec
+    rows = dict(known)
+    health = {}
+    for sid, fresh, info in checks:
+        prior = old.get("source_health", {}).get(sid, {})
+        info["last_good"] = stamp if info["status"] in ("direct", "index", "no_matches") else prior.get("last_good")
+        info["latest"] = max((r["published_raw"][:10] for r in fresh), default=None)
+        info["new_items"] = 0
+        for r in fresh:
+            if r["id"] in rows:
+                prev = rows[r["id"]]
+                if prev["title"] == r["title"]:
+                    r["fetched_at"] = prev["fetched_at"]
+            else:
+                info["new_items"] += 1
+            rows[r["id"]] = r
+        health[sid] = info
+    if not any(i["status"] in ("direct","index") for i in health.values()):
+        raise RuntimeError("No usable sources. Preserving the previous publication.")
+    ordered = sorted(rows.values(), key=lambda x: x["published_raw"], reverse=True)[:600]
+    base = [e for e in data["events"] if not e.get("auto")]
+    projects = {p["id"] for p in data["projects"]}
+    def canonical(url):
+        return url.split("?")[0].rstrip("/") if "PRID=" not in url else url.split("PRID=")[-1].split("&")[0]
+    links = {canonical(e["url"]) for e in base}
+    old_events = {e["id"]: e for e in data["events"] if e.get("auto")}
+    recent, matched, coverage = [], [], []
+    for batch in grouped(ordered):
+        r = batch[0]
+        pub, project = r["published_raw"][:10], r["project"]
+        if project and project not in projects:
+            raise ValueError("Unknown project " + project)
+        if any(canonical(x["url"]) in links for x in batch) or any(
+            e["project"] == project and e["published"] == pub and e["source"] == r["publisher"]
+            and len(set(normal(r["title"]).split()) & set(normal(e["title"]).split())) >= 3 for e in base
+        ) or any(
+            e["project"] == project and topic(e) == topic(r) and abs((date_of(e["published"]) - date_of(pub)).days) < 2 for e in base
+        ):
+            followups = [x for x in batch if canonical(x["url"]) not in links]
+            if followups:
+                last = max(followups, key=lambda x:x["published_raw"])
+                coverage.append(dict(id="news-" + last["id"], title=last["title"], source=last["publisher"],
+                                     published=last["published_raw"][:10], published_at=last["published_raw"],
+                                     url=last["url"], via=last["via"], confidence=last["verification"].title(),
+                                     fetched_at=last["fetched_at"], related=True))
+            continue
+        published = dict(id="news-" + r["id"], title=r["title"], source=r["publisher"], url=r["url"],
+                         published=pub, published_at=r["published_raw"], fetched_at=r["fetched_at"],
+                         confidence=r["verification"].title(), via=r["via"])
+        if project:
+            detail = ("Official release" if r["verification"] == "OFFICIAL" else "Media report") + " from " + r["publisher"]
+            if r["via"] == "index":
+                detail = "Report from " + r["publisher"] + " via Google News"
+            extra = {x["publisher"]: x["url"] for x in batch[1:] if x["publisher"] != r["publisher"]}
+            published.update(auto=True, project=project, status="Source report", detail=detail + ". Follow the source for the full report.",
+                             extra=list(extra.values())[:4], date_origin="Source publication date")
+            matched.append(published)
+        else:
+            recent.append(published)
+    matched.sort(key=lambda r: r["published_at"], reverse=True)
+    recent.extend(coverage)
+    recent.sort(key=lambda r: (r["published"], r["confidence"]=="Official", r["published_at"]), reverse=True)
+    # Preserve previously published report links beyond the working feed window.
+    retained = [e for e in old_events.values() if e["published"] < (now - timedelta(days=45)).date().isoformat()
+                and canonical(e["url"]) not in links]
+    reports = (matched + sorted(retained, key=lambda r: r["published_at"], reverse=True))[:400]
+    data["events"] = base + reports
+    prior_ids = {e["id"]:e for e in [*old_events.values(), *data.get("briefing", [])]}
+    data["briefing"] = recent[:60]
+    additions = []
+    for e in sorted(reports + data["briefing"], key=lambda e:e["published_at"], reverse=True):
+        prev = prior_ids.get(e["id"])
+        if not prev or prev["title"] != e["title"]:
+            additions.append(dict(kind="Revised" if prev else "Added", stamp=stamp, **{k:e[k] for k in ("id","title","url","source")}))
+    changed = {e["id"] for e in additions}
+    active = {e["id"] for e in reports + data["briefing"]}
+    data["changes"] = (additions + [e for e in data.get("changes", []) if e.get("id") in active-changed])[:40]
+    data["sourceItems"] = {sid: [dict(title=r["title"], url=r["url"], published=r["published_raw"][:10], via=r["via"])
+                                       for r in ordered if r["source_id"] == sid][:12] for sid in health}
+    data["pending"] = 0
+    data["feeds"] = [dict(key=sid, name=i["name"], ok=i["status"] in ("direct","index","no_matches"),
+                          count=i["read"], latest=i["latest"], lastGood=i["last_good"], status=i["status"], routes=i["routes"])
+                     for sid,i in health.items()]
+    unavailable = [f["name"] for f in data["feeds"] if not f["ok"]]
+    readable = [f["name"] for f in data["feeds"] if f["ok"]]
+    scan = dict(stamp=stamp, added=len(additions), sources=readable, failed=unavailable,
+                summary=f"{len(readable)} of {len(health)} sources read. {len(matched)} project reports in the current feed.")
+    data["scans"] = [scan, *data.get("scans", [])[:9]]
+    data["saved"] = stamp
+    updates = dict(last_sync_ist=now.strftime(TIME_FMT), total_records=len(ordered),
+                   new_this_run=sum(i["new_items"] for i in health.values()), source_health=health, records=ordered)
+    return data, updates, dict(last_successful_sync_ist=updates["last_sync_ist"], source_health=health)
 
-        for a in soup.select("a[href]"):
-            text = a.get_text(" ", strip=True)
-            href = a["href"].strip()
-            if len(text) < 25 or href in seen:
-                continue
-            if not ("press" in href.lower() or "pdf" in href.lower() or KEYWORD_REGEX.search(text)):
-                continue
-            full_url = urljoin(source["url"], href)
-            seen.add(href)
-            items.append({
-                "id": compute_fingerprint(text, full_url),
-                "title": text,
-                "url": full_url,
-                "publisher": source["name"],
-                "source_id": source["id"],
-                "verification": source["tier"],
-                "published_raw": None,
-                "fetched_at_ist": datetime.now(IST).strftime("%d %b %Y, %I:%M %p IST"),
-                "status": "review_queue",
-            })
-            if len(items) >= 15:
-                break
-        logger.info(f"[{source['name']}] Scraped {len(items)} press releases.")
-    except Exception as exc:
-        logger.warning(f"[{source['name']}] HTML scrape failed: {exc}")
-    return items
+
+def validate(data, updates):
+    projects = {p["id"] for p in data["projects"]}
+    assert len(projects) == len(data["projects"]) and projects
+    events = data["events"]
+    assert len({e["id"] for e in events}) == len(events)
+    assert {e["project"] for e in events} == projects
+    assert all(e["title"] and e.get("status") and date_of(e["published"]) for e in events)
+    assert all(e.get("url", "").startswith(("https://","http://")) for e in events if e.get("auto"))
+    assert len(updates["records"]) == updates["total_records"]
+    assert data["scans"][0]["stamp"] == data["saved"]
+    assert set(updates["source_health"]) == set(NAMES)
 
 
-def load_json(path: Path, default):
-    if path.exists():
-        try:
-            return json.loads(path.read_text(encoding="utf-8"))
-        except Exception as exc:
-            logger.warning(f"Could not read {path}: {exc}")
-    return default
-
-
-def save_json(path: Path, data) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8")
+def save(path, data):
+    temp = path.with_suffix(".tmp")
+    temp.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf8")
+    os.replace(temp, path)
 
 
 def main():
-    logger.info("Starting Defence Tracker India full multi-source sync...")
-    now_ist = datetime.now(IST).strftime("%d %b %Y, %I:%M %p IST")
-
-    existing_data = load_json(OUTPUT_FILE, {"last_sync_ist": None, "records": []})
-    seen_ids = {rec["id"] for rec in existing_data.get("records", [])}
-
-    new_records = []
-    source_stats = {}
-
-    # Scan direct sources + DRDO HTML
-    for src in SOURCES:
-        if src["type"] == "rss":
-            fetched = fetch_rss_source(src)
-        elif src["type"] == "html_drdo":
-            fetched = fetch_drdo_html(src)
-        else:
-            fetched = []
-
-        fallback_used = False
-        if not fetched and src["id"] in FALLBACK_DOMAINS:
-            publisher, domain = FALLBACK_DOMAINS[src["id"]]
-            query = f"site:{domain} (defence OR DRDO OR military OR navy OR airforce) when:7d"
-            url = f"https://news.google.com/rss/search?q={quote_plus(query)}&hl=en-IN&gl=IN&ceid=IN:en"
-            fetched = fetch_rss_source({"id": src["id"], "name": publisher + " via Google News", "tier": "REPORTED", "url": url})
-            fallback_used = bool(fetched)
-
-        added = 0
-        for item in fetched:
-            if item["id"] not in seen_ids:
-                seen_ids.add(item["id"])
-                new_records.append(item)
-                added += 1
-        source_stats[src["id"]] = {"status": ("fallback_ok" if fallback_used else "ok") if fetched else "empty_or_blocked", "new_items": added}
-
-    # Scan Google News RSS catch-all queries (covers The Hindu, ANI, PTI, Janes, HAL, etc.)
-    for qid, query, tier in GNEWS_QUERIES:
-        url = f"https://news.google.com/rss/search?q={quote_plus(query)}&hl=en-IN&gl=IN&ceid=IN:en"
-        fetched = fetch_rss_source({"id": qid, "name": "ANI via Google News" if qid == "ani_search" else "Google News (India)", "tier": tier, "url": url})
-        added = 0
-        for item in fetched:
-            if item["id"] not in seen_ids:
-                seen_ids.add(item["id"])
-                new_records.append(item)
-                added += 1
-        source_stats[qid] = {"status": "ok" if fetched else "empty_or_blocked", "new_items": added}
-
-    if not any(info["status"] in ("ok", "fallback_ok") for info in source_stats.values()):
-        raise RuntimeError("All source checks failed or returned no relevant records; retaining the previous snapshot")
-
-    merged_records = (new_records + existing_data.get("records", []))[:500]
-
-    output_payload = {
-        "last_sync_ist": now_ist,
-        "total_records": len(merged_records),
-        "new_this_run": len(new_records),
-        "source_health": source_stats,
-        "records": merged_records,
-    }
-
-    save_json(OUTPUT_FILE, output_payload)
-    save_json(STATE_FILE, {"last_successful_sync_ist": now_ist, "source_health": source_stats})
-    logger.info(f"Sync complete! Added {len(new_records)} new items ({len(merged_records)} total).")
+    logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
+    now = datetime.now(IST).replace(microsecond=0)
+    current = json.loads(DATA.read_text(encoding="utf8"))
+    old = json.loads(UPDATES.read_text(encoding="utf8"))
+    result, updates, state = build(current, old, collect(now, accept), now)
+    validate(result, updates)
+    for path, obj in [(DATA, result), (UPDATES, updates), (STATE, state)]:
+        save(path, obj)
+    logging.info("Published %s", result["scans"][0]["summary"])
 
 
 if __name__ == "__main__":
