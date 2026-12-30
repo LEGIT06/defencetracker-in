@@ -28,9 +28,6 @@ window.fetch = async (input, options = {}) => {
           url: item.url
         }))
       ];
-      data.feeds = Object.entries(snapshot.source_health || {}).map(([name, info]) => ({
-        name, ok: info.status === "ok", count: info.new_items || 0, lastGood: null
-      }));
       data.changes.unshift({
         kind: "Review",
         source: "Scheduled source check",
@@ -40,6 +37,7 @@ window.fetch = async (input, options = {}) => {
       });
     } catch (error) {
       console.warn("Could not load the source-check snapshot:", error);
+      return new Response("Source snapshot unavailable", {status: 503});
     }
     return new Response(JSON.stringify(data), {status: 200, headers: {"Content-Type": "application/json"}});
   }
