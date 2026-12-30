@@ -1,47 +1,47 @@
 {
-  "last_sync_ist": "30 Dec 2026, 04:47 AM IST",
-  "total_records": 222,
-  "new_this_run": 35,
+  "last_sync_ist": "30 Dec 2026, 07:37 AM IST",
+  "total_records": 319,
+  "new_this_run": 97,
   "source_health": {
     "pib": {
-      "status": "ok",
-      "new_items": 10
+      "status": "fallback_ok",
+      "new_items": 9
     },
     "drdo": {
-      "status": "empty_or_blocked",
-      "new_items": 0
+      "status": "fallback_ok",
+      "new_items": 10
     },
     "et_defence": {
-      "status": "empty_or_blocked",
-      "new_items": 0
+      "status": "fallback_ok",
+      "new_items": 30
     },
     "theprint": {
       "status": "ok",
-      "new_items": 4
+      "new_items": 0
     },
     "raksha_anirveda": {
-      "status": "empty_or_blocked",
-      "new_items": 0
+      "status": "fallback_ok",
+      "new_items": 30
     },
     "indian_express": {
-      "status": "empty_or_blocked",
-      "new_items": 0
+      "status": "fallback_ok",
+      "new_items": 5
     },
     "hindustan_times": {
       "status": "ok",
-      "new_items": 2
+      "new_items": 0
     },
     "india_today": {
       "status": "ok",
-      "new_items": 1
+      "new_items": 0
     },
     "toi": {
       "status": "ok",
-      "new_items": 2
+      "new_items": 1
     },
     "tribune": {
-      "status": "empty_or_blocked",
-      "new_items": 0
+      "status": "fallback_ok",
+      "new_items": 8
     },
     "bharat_rakshak": {
       "status": "ok",
@@ -49,18 +49,1089 @@
     },
     "gnews_drdo": {
       "status": "ok",
-      "new_items": 14
+      "new_items": 3
     },
     "gnews_mod": {
       "status": "ok",
-      "new_items": 1
+      "new_items": 0
     },
     "gnews_navy_iaf": {
+      "status": "ok",
+      "new_items": 0
+    },
+    "ani_search": {
       "status": "ok",
       "new_items": 1
     }
   },
   "records": [
+    {
+      "id": "5835bfb02504727a",
+      "title": "DRDO successfully flight-tests advanced version of Pinaka Long Range Guided Rocket - Press Information Bureau",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1VUVBqZU5yRzRNRWkycTU5ZklNR1VIRkhkeDhiWTZVeGZYLXVfQ3ZxNDRRR1FLV3lWdmhmT1JtMXRwWGNtSEhmaTVPN19QTjMtLXNWQmJ0cnJMNXZkTC1xUFpTV1FSLTRsSWJrbWctMDRkRGdSdHlDbXc0VWM?oc=5",
+      "publisher": "PIB via Google News",
+      "source_id": "pib",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 15:05:00 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "00a33e8aae1478dc",
+      "title": "IAF LAUNCHES HADR OPERATIONS ACROSS AVALANCHE-AFFECTED AREAS OF KASHMIR AND LADAKH - Press Information Bureau",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5HYVdkNk1fWWkyX25OYzE5T2NjcHM5c09JOHRMU1J5ODBrcG1JRW02Zk5pc3hqeURSZFBSSEI1YkIwWkFUMzQ3d29FQ1RhaThpVGYtUVp3UnlJYThCMTJ4V3pWQ19zakhQaFlZMTdlN3Ffc1Q2UUxqaGFxYkc?oc=5",
+      "publisher": "PIB via Google News",
+      "source_id": "pib",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 14:49:00 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "26c9d4f0d38a04bc",
+      "title": "Strengthening Coastal Defence- GRSE set to build 22 Interceptor Boats for Indian Coast Guard - Press Information Bureau",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yRmtsRDk2dmlnc2J2RnlXQl9XVHBlZFlSN00yaEkzUTE5SWxoZkRiXzB6OHB5Q2RYazFJOTRPc3hkemk1TXpfVl9wNjhtbnVSMVc5UHNiRk5nTjAxYlV2VlQ4RUI5SXlY?oc=5",
+      "publisher": "PIB via Google News",
+      "source_id": "pib",
+      "verification": "REPORTED",
+      "published_raw": "Wed, 23 Dec 2026 12:13:00 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "38c120100f5855db",
+      "title": "Japan’s Defence Minister calls on PM Modi - Press Information Bureau",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5VWllCeHRyVWFMM3NRbk1QaUFOVGJmMms3ZVRndlMtSnF1RnNEVVhnanVYQ1BYakEtRjAyWTNDSURSN2E0UG1iR1ZtbGJXRDhhSVFtUkY3T3Via0FWeEE5RHQtOVA4Yk9ZNUJKTmx1NG9Na2Z6ZU44a0xB?oc=5",
+      "publisher": "PIB via Google News",
+      "source_id": "pib",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 02:53:39 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "133acd5afd072f04",
+      "title": "GRSE marks Twin Keel laying for 2 Coastal Research Vessels of GSI - Press Information Bureau",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vdHpZbXZFdGdZSFFBSHZKNDkyYlNTR2QwbmlUVjdCVEM2ejJnc2ZLWUpVWlJHSVhlMlpFSzlNRUYwdkJUdGdyam9YQlRQSXV6bVhocktzUG1ZUEtrU0g3QWViWDFnbi1SMDRtTFNCNlY?oc=5",
+      "publisher": "PIB via Google News",
+      "source_id": "pib",
+      "verification": "REPORTED",
+      "published_raw": "Mon, 28 Dec 2026 13:34:11 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "88b006e740cfc7cb",
+      "title": "Second Defence Estates Centenary Lecture focuses on intelligent land management and future roadmap - Press Information Bureau",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUWdfWGY1bVVMMHlCRmRGLUFnZGRqYVJyMDR2QW4zUnNPd3VINmI1T1Z4VVJUWlNsdmNpSEtxSnhaZHJHRnlqeExSZW4wMkNrMHB6THVQSmdBeTNOUnJCTElVQW9qa0JPUkdDeGtWVWxSY3NZV3lOa093MDBwcWpXN2VMTkY?oc=5",
+      "publisher": "PIB via Google News",
+      "source_id": "pib",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 09:25:00 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "207fb3645e968e25",
+      "title": "National Institute of Social Defence Invites Applications for ‘Geriatric Care Provider’ Course to Strengthen Skilled Workforce for Senior Citizen Care - Press Information Bureau",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1uZ2JMRHczTG5ENnFYU1ZBUUJWVVZPdy1lYmU5Qml5NGpqbFZxSkNvelg5eXhSQWVlWURfcFlBZFBkUDhzTHVtRlZhS1ZaUVpsNHZFWThsUlRucTRKZkwzekYtSTRmTTlRWjMxcWZMMGg?oc=5",
+      "publisher": "PIB via Google News",
+      "source_id": "pib",
+      "verification": "REPORTED",
+      "published_raw": "Sun, 27 Dec 2026 08:00:00 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "ce8b35b3b6788b7d",
+      "title": "CIVIL DEFENCE MASTER TRAINERS - Press Information Bureau",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9aWXZZSi13YmlvR0xLZG5ZZ3VjOTQxTTBwWVNzNzRNUEdtZFFKS3NSSml2QXZVcWpXWU1uREhhS3U4azRmRDNBa2pQY0FyVndfdTBZZHo4T2VzaDNPR2tBMlNqQkNnd2lTNE40MXp6QWl6Vy13M2ZfdnFpT1VMdw?oc=5",
+      "publisher": "PIB via Google News",
+      "source_id": "pib",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 10:03:00 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "e1f77005263b92d4",
+      "title": "The Defence Decade - Press Information Bureau",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSE9rR2RRTk5iclpoNjZ0UG1Lc0FTanl2ZzZHLTBxeGhrQk1nMVJqUGphV3hUbGFQMDJTalkxU2RXT0JNSHJzREdxalRJY3pwR0JMeVVMaUZhZGZBRjNKZkxSNU9ZYlpoQTFzc01rZ29aOGpMYzdSZE1WeEY4UzRiSjl5QQ?oc=5",
+      "publisher": "PIB via Google News",
+      "source_id": "pib",
+      "verification": "REPORTED",
+      "published_raw": "Thu, 24 Dec 2026 03:59:28 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "e83685227ffe1ff2",
+      "title": "Apply on drdo.gov.in - drdo.gov.in",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWFhPazdMd1FFcnR2MjBicTJMeHk2NzZWd1RiMUdyVGZrelFVV1Q4STJkMjVpOHdQd2RlTHhjQ19UaVJKdDBfNDM0RkhXc0YyRzRyMXFrdHVSTW1KN0x3cEFFR2phYmx6WVRpTTNiUTZzZWp1NTJfTDdpczJBVllWMVFIV2RRTW9UNzN2RlZLenE3bFptTHB4Uk91Z1RicmRtWTVQUlVIZmY2ZExGaG5oMk5WOEowVmF0YUVpem13?oc=5",
+      "publisher": "DRDO via Google News",
+      "source_id": "drdo",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 23:28:55 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "780aacb214cb9b21",
+      "title": "Consultant - DRDO - drdo.gov.in",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQkpMR2ZHdXdwN2dwVkp6RC1MWHhJckdnTnRJR1hEQ1BQaHRoSG1wLVZ6bmRyVHJ2ZzNscUt1WW1uTjE2OHllbE9TcUxRYjZRbnoyN2kxVTF5ZXFMMktZTXVOWVc1NEU3OXR5VmVCV0U3M2MwZ01IVnFEWEsyXzl3dVRjUzVoOTFqRlplVUI0dGg?oc=5",
+      "publisher": "DRDO via Google News",
+      "source_id": "drdo",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 18:15:59 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "e4bed79eb2681c14",
+      "title": "chess - DRDO - drdo.gov.in",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQ1hmSnFKSmotQks2TG1OTUg4amJmYng1V2F6VTkwaVA0TjJqVDJXRXVfWmlSYUt6NGRIeVRrZENpMFhDQkNBTlB2UHJQaEhxLU9ScXJ2LTZ1cnl5MDRuUF94dWpTbGpSWURtbGJ4M0cybVNtZ2xjQVBXT2pZaU1SQmxLNnlXWVUyMmM2cFZlSXBhZW5OTFA2Ym1KMVhlVTliaElfNmQ1UHNuTWdwXzhDYUlDMGhGY0UxbTl2NkRkcUhBOVc5cTBicQ?oc=5",
+      "publisher": "DRDO via Google News",
+      "source_id": "drdo",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 21:21:05 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "579a700fb922f868",
+      "title": "- drdo.gov.in",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR2l1Ync1NE9nVjI5QWZyZmlEM1BZaktSdmg2T2xBOTY5eXVPVnUxYTd6bUxSRHBGNDN2dlp4TjBWNVN6YzRsSVVCYTZzNUhmVmpSVHp3V3hKQ0ppaVFhajNaU0VQZ3NBdnA0c1oxNld4WWx3dC1BanNVNFZmU2ZjNnVEaFNQNmZkd3FKQlQ4M0VKTFJCeUg4Ty1iRVlIT1E3QVVDemtoWkhGLTR0Wmhqa1BuVXY?oc=5",
+      "publisher": "DRDO via Google News",
+      "source_id": "drdo",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 17:01:02 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "be968b3233f115f4",
+      "title": "NSTL - DRDO - drdo.gov.in",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03d0FnWTJfZXpiempNZmw3QU9HVzlnUzhwX0FMQk93VWlzY0wtbkJBODMtZ0xHWk1EUDlNOVZWODFla3JDYTdyWXRJYzdrNS1PUlhnWmlCUWZzX1JhM1lMNVpQYWJLTmlMbGVDVW9Zc1JGODFQYnpF?oc=5",
+      "publisher": "DRDO via Google News",
+      "source_id": "drdo",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 12:14:16 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "942890b79bcf1211",
+      "title": "Vehicle Research and development - DRDO - drdo.gov.in",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeDM4cnRqVmtEanVCYmdDbENMUGpJeTJ1ajlHWmYyX2xobE9IWnJPRkp2emVSQ2RpU2dXcnUwTVY5NHRwNUtHbEhyVmlUalJXRktMWXVHbmVFSkVBZjBmWWsxc0dFZ0x0dEZlZTVSY1ExTV9YR25rcHhDakRmYUJDT0wxWHRicE81RThFZFM0b0ZWeFg2OElQTFN3?oc=5",
+      "publisher": "DRDO via Google News",
+      "source_id": "drdo",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 21:37:45 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "a4fbc1743d35f610",
+      "title": "Technology Focus - DRDO - drdo.gov.in",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rTXB1RjFRUmdCeFZZX1phUk9sSmFiR1RHUTVRT3VxOTlvV2FVWE5MM3ByQk5ZREZtQlRWbGpsTUFuMERidi1IT0lQWlVuQVlq?oc=5",
+      "publisher": "DRDO via Google News",
+      "source_id": "drdo",
+      "verification": "REPORTED",
+      "published_raw": "Wed, 30 Dec 2026 00:07:54 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "ee0ea4ac15523cbe",
+      "title": "Naval Materials Research Laboratory (NMRL), Ambernath - DRDO - drdo.gov.in",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XY2V6Zm1UbEEwTi1ES2YwMlNIZDQzTkNsVGhyaG12Vjd4TXk4LWhKQVQxS19rdUhtZW9pc21rQmFSWl93OXZDX202UE5ycnhzR3J0SWFSUlZQTk9MazBTZnZuNlA2c19qYklEUlB1SEltY2h5S3d2Y0lVM3Y?oc=5",
+      "publisher": "DRDO via Google News",
+      "source_id": "drdo",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 05:01:21 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "bcb180cafac48ca3",
+      "title": "debel - DRDO - drdo.gov.in",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMklFTVFkdkItU0dGNGM1SEFBOEo2bTNTS3NIX2twS1l6eVpqNjQycEp1Tm9tU2FOMnlnT0dCTTlmS3R0aUp6T21yWnA4Z2FYVkMxTGRBZGRHUV9pYWcxbEgwNy1vUkxzYmxNcU9QdHVZSDFxUThqYTRfQ1RvNm84aTJKYUJZMjNZU2tpa3Nwb1FlZ3RITTE2d0k3Z0tPV3Nn?oc=5",
+      "publisher": "DRDO via Google News",
+      "source_id": "drdo",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 11:58:22 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "e09fcb2cf4c2d957",
+      "title": "LRDE, Bengaluru - DRDO - drdo.gov.in",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWnU2SXh4UmRKc21lWnpWUjJFWEJJTEM1VkNhaTJFem5NSjdtc1Nmd1JaXzVHX2pIbThJYmozQmxrWUpyZWlIV3JwcHkweTRUOHVRd2ZTZWgtUnBsd19qSWk4VEtIWGRWbHpGTDE0M1lsS3pVU0ZMSTVpd281V3UtTEZ6QXp5MjdfZHduMGY0cHI0Q0poZFRjZGV1UDJsVWM5UC1KYmRZc3JWZ0FicXE2NEtNeHBKd1NMdW1uRWFBbnJWNkIyRmpMT0p3?oc=5",
+      "publisher": "DRDO via Google News",
+      "source_id": "drdo",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 06:13:25 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "6068de93ba3530de",
+      "title": "Sagar+defence - defence.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mTXcxTkxsOTd0NnM4aGhjQUhnT3lRaEJUZmcxblBZSko1QzBxRkt3aWx3eVhfa0diaDZsYnc0LVpqZnc5UzByRHBxdzF1LVo1TXMzaGZOSU9CRVlOcGpMXzJDVTlQQUFXWHItR1Fvaw?oc=5",
+      "publisher": "ET Defence via Google News",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 16:53:48 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "40cf8640519e623d",
+      "title": "Japan widens defence ties with India after security overhaul - defence.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNckZUS3hmYm5JbENOZEZ4WjBBWFZseFlqQmNaUWUwU0hGTjI4NVlwUzZkcElPcWdzajhYSlF2UlRvaDc5UnpROTMyU2xTUGJPNXoyNXR1QlpscTItZnhqTnpMU3pqZ3M2NUlaa2Z3M29tYlc5a0VnWEs1bklQckxvSldWeVpjX2ltT3B6SURTQU1SOFQ1cE9UOFpSSXF0LVZTdHRiVVJJa1BKQ2xwd2RmQTAtR1NmNTRMemxzeDNMelVwQzAxc3NKa0RmV21TcWxHdG9XY2xZVdIB3AFBVV95cUxQMk5fS0RzRDFaTlBycHJNUWU0Mi1qWWp6UkZwVVk3a1ctLTlUQ2xOalpmYkR5Z2xRbi1DT1AyQTRSTjFnOVI0elZCNjdHMjJwQUEtemQ1czNYcUR6eFQ3b3Jac0VocFZReno4U1RCbGx3M2pvRUxnLXhScld3TEhKemd2MExpdVBhY1VfMFN2TjVUZDBacnpCQXRmRXV4ODlycGhzNnJPNTZnamZ6MmZFQnNhV2hseHRPbTN1bkg4WXVUV1dUdXMwRDdJcnVXN29tamh1X0hPeGhodXlu?oc=5",
+      "publisher": "ET Defence via Google News",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 12:10:27 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "15b7da0ac3a13a72",
+      "title": "Sagar Defence wins drone role across 21 Coast Guard vessels - defence.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQ1lDaFFZeUgyamxTajdYanhnTHRaTzJvMTJGZ2RMYmo5Y00zWUkzalZvRlBmSXdrQVNyNVhaakRhMmEwc3pFQWs3Q0VSdy1KdDY2UVhiak5rbExfdmJqUWt2ZlFIWEpnM0NGZ25zb3czWmptNVl3a1ExLS1rMEIyMUZuSGxtSnhOTjBsQXQ5LVMxaEdaNGxwZWFzOGpjTF9BaW9rWEU0dXM2eWNsTXA4bER1SDhEQlBESXBKQ1k3YVc1NzItcmsyMXAyV1FGOWg3bUxnWUZ30gHbAUFVX3lxTE8zVC1PM0dHcWsxUVNLTFNaa3hnaU1XS2Q3alRFaFlzR0U4QnBtU3diSHZZLV9rTTlTZE5mV2ZZek1TNlNsT0hKN1duYkNaQUxlZWdxY1Q3LUYwdGNBeUthdlJLa3kwZnJuLXhvNGUyVHJVNDBuek5nT3UwRzBZdjh1YlZ0WWQxQ1d3WkVodl94WC1XWFpQRnNhRUJ0R2JXdVU4aUlrcmxTeEREc09rNFJUTFVzUmRUM2pHTmM0SjA0OEZBdzZaWjNoNmFLV3Y3WUFDemM0bXVuaUFBdw?oc=5",
+      "publisher": "ET Defence via Google News",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 07:11:29 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "c2eccab0414a247f",
+      "title": "India’s defence year of big bets and bigger gaps - defence.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSTBsaGVnWVpibHd4OU5zd1dkbUhVa3ljTTZ3ZEZYM003ajdUUXhXVWZaN2NaaUJfbHFjVllMRW1lSG5LMnprdlRHejBiaGtXeWJjMHJPbkoyN25idnJlWUQ4UWxZc3RrOGZxRE4tNXRSNkkwT216dnFIS3M3eGxObFNGc21LUk5xZU8yLXFkMHNIMlFYX0hNQy1SVUdjMVFCQnVUWUtGU0V5TUljTVZrWDBWUHp5WjZZUmwyVFVZVmEwUdIBxwFBVV95cUxOQjI0ZHF5cWpQMjNQZzVON2lvTmpQczFCUnNycVdyVHB4ZUpveGJCbjF6M2wtWTRPNlJiN1hjTElMWktpVnNfQzZNZ1dkejdYZnMySDhOZnN4VEllckppSGtzWTZBMUdWY0NkeENwbV82ODJwUjI1RWVhUURfdGlWSmxSaGI0S09lU1hua0xudzFwemVWeVZBWHpwQWhaRzdOUkQza3ZYallpSHBkUVR4SHhGMlJNZVFEYzY5Vm1kVjJzUUtFdmtV?oc=5",
+      "publisher": "ET Defence via Google News",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 12:10:27 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "46126e015bbfcf55",
+      "title": "Mv+ruen - defence.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xbEs1b0tURHZPVTBST0JlNllCVjJHQnlvOF9Jdk80X25semJfWUxiclVpQ2F1eTRkc2NmdGpHRzdsdzFnd2h2M1FValJRaE5WTFhrT0pScURIYllpY3E3cXdNS0U0Vnc?oc=5",
+      "publisher": "ET Defence via Google News",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 16:53:48 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "45c48d3740773e92",
+      "title": "Ai+in+military | Tag | cio - ET CIO",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XeTl4NVlHSlRiNzk4cmx3MmNIVklKbG5xVEF6VFpJRVlBNzJhaHNNdVkzbXYxXzJ5ZTFsMjlXSjQ4ZTFCRVlnaUxmLVhXbjV0UW52UzdBbjFERXZweGlHdUNoeUZGb3MyTE9J?oc=5",
+      "publisher": "ET Defence via Google News",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 10:23:37 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "3eefe3d029b2f0af",
+      "title": "Centre rolls out Rs 115.67-crore scheme to boost Civil Defence preparedness - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wdU5McGUyaDRnalhNbjZLRFRIYnllMHdSY1llenJpeW1tck51QlFOODFQMlZzTjAwVXZFdzFPM1pRWWxkc0dudTBwUHJXOE5BY0FBeHZOZU9mdUFyMDBrOWFR?oc=5",
+      "publisher": "ET Defence via Google News",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 18:36:02 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "6960efe7464afda2",
+      "title": "Swan Defence wins follow-on order for four more Svitzer tugs - supplychain.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORzlmMGNndVhnLXhqWHJ6RUlBelltdjBKUmRwMUwwa0hQSWpoTnd3amtpOVk0Q2RtZG5yNVkyMGk1eHVWT1ItTWtLR0x2UnRPWmlhODBQNUw5VjFBTjA3Y1FJV3gwWnV2YmY4MmFVeDhQQ0dOeFY1LU1BamJXVmVTeFhHOWtnS2NjNzE1N3NoWnBLeVRqOHY5MGdtRjVGNHlRRXM5MFc0UXBHM255YmdCQVlENGNBbDg2Q2g0aXVrWEd4d3otRS1pUlJiMU1zOTdyZGNyVHU1LUJfaWJsMkdpZ3JB0gHnAUFVX3lxTE5pWjBkQmVkZ01XcTZ5cVdoVklkX2tocnRiNUhHTmFPNGstREdGUUpQcHRVSTRxWTI2akp4T0NhbkZidzF4SlpVX1VqUXRtb1I4ZndFUzZ2czExZkwyTWxwTlBjQlBqbG5SaDFEVk8teEtfcUxxOFE4MGRUZDNWNktiX1k1SHV5MmFWdlI0TVQxQkJJRkE1ZFR1MDdkNkU2Z0dtV2ZkNU1jdHVyNHVWQ3J4dVpyWDYzS1JGempJQ2RTZ2xXZlF4eXRWSXVoZHd0OG5pblFiOU5ycS02a2FDNzc2aHRZR2hNaw?oc=5",
+      "publisher": "ET Defence via Google News",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 07:08:40 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "259a1564ee8abceb",
+      "title": "DRDO's Pinaka rocket passes crucial test at maximum range, can fire different variants from same launcher; watch video - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE40ejczNHYtVTNJZ2t1S0FPNHFFczJOT29qMkFVNG1SdF9YSUlCamZ0emNFemxZa3g2bWQwaTZzSExNclExWmZ1c2dfd3F2cGFHMVBhMFRMM2hqc0I1QVNsUTF3?oc=5",
+      "publisher": "ET Defence via Google News",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 18:55:20 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "c0af400fb893a702",
+      "title": "Bundelkhand to become defence manufacturing hub with focus on guns, missiles production, says UP CM Yogi - ET Manufacturing",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPa3p0c2t2NjNlSHR5SU9tQVFtd1FjNmdlZDhIa3RXNkY4TUNCcGVoNlM0Mjk5QUpHTlRFMEhjSWVITTlNV0lENXhnOU5LVHZ0SFhrZjdPMU1ONmVHMVR4WjZveHNFUHUwN0xBVndMa0VaYTNsbDZZWElRSFk1VXE2YThGbjB4aUpTMXBLbVdNTTZhaDRidXZvNE9NTVctOEtMb2tYdElOZ1MtX3pFYkVSZWJXR0t0VzNYMXh0SFlxeG5FX2xJdVBlSFhPdjRLWlU3V2pvb3QybkRoWG9wZHM5MmlwLW1USFpfS043eG1CQUNvSHk0Nmx1LWtubzRvOXplWDkyMm9QdGd0N2NBM1JIZzk3V3bSAZoCQVVfeXFMTk5KOTBwM1dUQWpZTnhvbC1mQkN6TTNwZG9zTzJEdTcyOTVJSkl2TExZbC1ad3o0TE94LUxlbzlhRmVaaWpDRDZsR2xaTUFYQzl0aGpqTk53bTdlTFRYSUMyXzhlZ0Y0ZWdtb0JuV2JxSWNKZV91VGctT1lSSzFzYXRqbG82VDV1S0UxT0dZQ3Q1UEdJNUdxc1J5eHJONUJEelhxQy1hSDFQUzRCb1o5ZzgtOXFCR1MyUVdjRFplS09VVXNuU0ZMVzlXWjQ5ZjJtdmFEY3RXbWFpSTl1Y01QNlFLZHRTZmktbHRGY21fdHBHbEljVDF3MkMybGRWdWZHZWRyaVpzRjY1ZXR1Y0thQXM4NmdsekFzYTVn?oc=5",
+      "publisher": "ET Defence via Google News",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "published_raw": "Mon, 28 Dec 2026 22:18:24 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "916b9e67f2b47996",
+      "title": "Yogi+adityanath+defence+manufacturing - ET Manufacturing",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYnZ2OUxGTUR6YnFRYVNNbTRMNjdnTGJ4U21GRFhaOU43OVYwSGp5Z3ZMQWQ2NHFnWHRaWDB2MEVaSVpPM0JnR3R3b2JnaXpqemFOUy1TZjBvTW9LbWlDUE9rejh5TlRSQ2NGdE50Wm1EMGxWZnR3ZTlmMWNoMExRSGVBdGQyNU1sTm9sUExIM1ptZTNqWFZB?oc=5",
+      "publisher": "ET Defence via Google News",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "published_raw": "Mon, 28 Dec 2026 13:17:57 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "7fc3d08605cc4dd7",
+      "title": "Bundelkhand+defence+manufacturing+hub - ET Manufacturing",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT0M5MHZhUlRMSF9kN1I0dm1EZnBUdkpPZ1hEd0M1b09zNWhxTkREbzdob0ljOTlkZkIzeXRsZTVwUTFaZHlRVTJXWDZPR0p5S3U5UU9lM3d0bHhyRlhQVVZYMTJfWEtiYzAwUDlmcnB6SGtSNkpFTnZJVmhacl82M0FScHI1REFBU3ZrbE04M3dDd0xVb1JR?oc=5",
+      "publisher": "ET Defence via Google News",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "published_raw": "Mon, 28 Dec 2026 12:54:12 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "37572408c9456f1b",
+      "title": "Trump+cuba+military+strikes - ET Infra",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OMW8zcVNOaDRzRm9ZNEJjQy1vR2dkSWc5b1djN3lMX05HelhrNGhNbEFySmFnY3hiQ2tzOHpJV253NDdWOFM5Y1Z5dnA4Y2VPdkx6N2E1bnpvanltemktTjVjT0ZFbnlYRHRydzJZOGRmSmJFc1Bnak05OEZZTHc?oc=5",
+      "publisher": "ET Defence via Google News",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "published_raw": "Mon, 28 Dec 2026 16:05:12 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "5e0f1631bc607b66",
+      "title": "India+spacetech+and+defence+tech - ET Entrepreneur",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTjlYT0t0eExNc1MyUWN0UUwzQVdYOWZTYTVwUGZiTTBmbVVVVTBxTWhmNWRrRy14N2wyUk05TmJxQzdEck1fUUtMNDVReGZYZU1KWnlVSERfS0hVU1Zxc3RRbmVKWFJ3bHFaT2Noc20yaVpkQjZMaExMM0dPU2dxaHY1cU5FeVBGZ25tbWNrRQ?oc=5",
+      "publisher": "ET Defence via Google News",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "published_raw": "Mon, 28 Dec 2026 15:54:36 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "783a264a66c189f5",
+      "title": "US vs Cuba military power: How do their forces compare, and could Havana and its allies fight back? - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwa2lFaDBZVy00dWJUWTViQ0RiZG93akZSbHpscUZyaWdoLXFQYlE1b18tMEhNMUlqUk5HbFRPZm5ZeUQwdjhRdXRWTjYzQW9ITkhpcmZRbHhSOFZKeTBkRGZn?oc=5",
+      "publisher": "ET Defence via Google News",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 02:39:03 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "d2991e7a840a004c",
+      "title": "'Response will be more severe': Trump escalates military action against Cuba | LIVE view from Havana - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQRk84NE9tU0FOTXBzQlpfR0ZlUkgxZjlpZW05aUhoMWtIRFR6VHItbHRiNkdKRWFVVXR1ZTdNVjVvWHpPa3pKY29DUndvS3oyM0ZLWlI1elVDbzFEUEVOZnRoekdXQzdLdEx4bG1VbE1RVmdCdWg0QzFYLXBqTC11S1d0NEdlLUZPV0EtaVJ3UERRMWgxdjk1dmV1ZHlLUm1oamtmUC1LMUt0SjhIeno0NEF3Zk41N1Nnd2toRVJNbkozQU13Q005OFZfQW9LWVlfUVZ3OFNLOGg2d01rZGRzai1ILWFJU1JTUndCR2k3akZSRTBVWVJRMkpTRWg?oc=5",
+      "publisher": "ET Defence via Google News",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "published_raw": "Mon, 28 Dec 2026 14:22:00 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "e064fe2ca8b30aa2",
+      "title": "Indian+navy - rajasthan.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhSHg2RVVneUIzd2dDNVF4aV9VYzZXclYtU2FoWjVDTHdCSHdsdlNTQnQ0N0hEVnZ5MHlWYWhmNFpPZnNtN2p6M0QzTlFacUI5UGZSN2pJZVp3Tm11a20yR0JRa0trb1VOeUwyZ0EyRQ?oc=5",
+      "publisher": "ET Defence via Google News",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "published_raw": "Mon, 28 Dec 2026 11:48:08 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "8ac97a31a68dddde",
+      "title": "Attack not justified: Cuban President warns military ready to respond - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UalNQdW5wd3FFRVA5NzBvNDhPN3Y1RUhBY2RWcklpcC1YbUhONk1RblpQYkdDaHBpWGZXQXROMHFwdFM1cGdtNC0tLTdjanQ3cnJrSVBCWWdWNVFRRWtLaVpR?oc=5",
+      "publisher": "ET Defence via Google News",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "published_raw": "Mon, 28 Dec 2026 19:46:42 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "a9cc0816e38adfac",
+      "title": "Titagarh to make DRDO metal canisters in Rajasthan - rajasthan.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZmVhbkZBVWpIeEwwV3k0MUw4Ul8tMVlYX2xrX21NdU9zanVOaW40M3ZMQnFsdVR1SjVoeDJUVFpmLTcxN1dyaFZLVzIyX3hlbE40SE5sZE80a1dDX2NTakZNWk5vSWdUeTRuYTJTZFJpVDNXaktkSmJ3RldwYzgyNS02TEttZmRmeEd3YVpFNmlxUVlJNlE3ZXVEVjZFclRwc083T01IT2NtNDVzOTBBWnZCbVdxRHpYajhfbGJNaUpsRXhMck5xOdIBzgFBVV95cUxPTkxLa3NraE9ZT0x0UzJaOWJEdnZ5RzliME90eGRXQ0JuSFRYZFJ0YjFRd3pKd1RoVm5HU1ZOcW13a1E3eTltbTluQktUZEVyV2J0cDIyZGJuc0k2SjBsYms0MjdGSm5NeEJpeTRkR3diM3dqdm1hblMtSHZOVHpvUUozZmZjZjBtMUpGcHJWVjJxdnRILU9QMUdkWGV1QURpcGlXZEhyS2gxN0lKWU5QcFZHMXlpd3g0dXZXcFFjYjkwQmFrUGlUNnFNeTU1Zw?oc=5",
+      "publisher": "ET Defence via Google News",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "published_raw": "Mon, 28 Dec 2026 21:14:38 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "0a40ddcacbab9adf",
+      "title": "China condemns US strikes on Cuba, calls for halt to military action - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xNE1CT3BNSHhQcFUyMm5nSklkZnkzQVl5Sk9hSGt3RzdfUzV1TldWMmcyZVdab1VXb1ZOeHNnQk5RdDd3RnpTRWlhSVo4eTNfN0ZRYXZvZzhpdUFEc3hLUVl3?oc=5",
+      "publisher": "ET Defence via Google News",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 02:33:23 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "cf31780775fc648e",
+      "title": "19fortyfive - defence.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zbkhKVFoxMHlnaUpSMDJ5d2I0TjVuY1JmUmdGNEdHOFZDWWlsV0pSUWstS0IwdW9tUVEydDVrRVo2R09fd3FCdEtsTllFUHZJN0ZNX3FPYlAyZk9XaWRBem1fMjZCcTh4T2otcg?oc=5",
+      "publisher": "ET Defence via Google News",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 06:08:25 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "8eb00d4798e2e4bb",
+      "title": "Pentagon+defence+department | Tag | hr - ETHRWorld",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqb3FVeVNQZ2UzdDZvRTE1ZmRXM1hpSFpoOGpDMVVJQXBiLVR0Z1lsdzlFM0tpNHRzbzBLSFJEZ2Jja2RXQ0RXc216ZmZsOG0xbEYwcGRjNm5KbjlvSzkxVUVyaXBlNXNqOWkxM2NJZ0l4WHVwVHJmenJFTQ?oc=5",
+      "publisher": "ET Defence via Google News",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "published_raw": "Mon, 28 Dec 2026 08:26:02 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "68426362bc4f17db",
+      "title": "Balloon - defence.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnVDN1Qk5nMmw4ZDBmVmVCLVAzSnI2ZnFtNFJiVm4xUlFZVHdSXzN1RGF1TUF3b2tPZnJudnMxY095X0VIV3FieHJWV2Q0cnVKSnhRdDFkSVFZekZXeFRSVUFuNEZiZE0?oc=5",
+      "publisher": "ET Defence via Google News",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "published_raw": "Mon, 28 Dec 2026 22:14:16 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "1aafdcbcb11687fb",
+      "title": "Defence+public+sector | Tag | health - ET HealthWorld",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FeXRhalZWUVpLdkgyWkY1RUtESWJuV2tNOHBoSDZWRVQ4MGNTVmNRbEt6akxLU1RjOFdWTGJRTC1ld3VhR1NfQngtRk9jTWtWcm5EeFg0VnJZNzQ0TGNqSXFTZDRsSm56TmpiV2JmYU9MSm5ranhKTg?oc=5",
+      "publisher": "ET Defence via Google News",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "published_raw": "Mon, 28 Dec 2026 08:17:32 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "7b2759f353259374",
+      "title": "Mitsubishi+f 2 - defence.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pZkM2STd6TmhydEVBbHFTdHI0RFdHOGNKSUpQVXR4dk95aG16QUdfdE45N1lmc1RtcURURmRjcHh4aVpSNkVBaHRaWTlnWHFwWGVmdmFNNS1kcTZlb1ZWQVZBNUliS3QxZWh4T2VmOG8?oc=5",
+      "publisher": "ET Defence via Google News",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 00:31:01 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "af91c203ad201aa8",
+      "title": "Why did the US bomb military sites in Cuba's Havana? - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1OXzVwaThEWjlUZVlFS1BJVjA1cmtyQ2VyemlSUU5yUC1ZRjVCSlRLWGh0M25fajZxYTJCbERNNHJ2NjhPOEJmUGJBVVNFOUZLcHN5ZnQ3bEhDREN5TktMUnVn?oc=5",
+      "publisher": "ET Defence via Google News",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "published_raw": "Mon, 28 Dec 2026 13:29:02 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "ad71a844089f026b",
+      "title": "Trump says US has launched strikes on Cuba in a major escalation - ET Infra",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVmVORldyUDBLMlktcWdxekdROFBHZDdSbXgzUmdUV1NzUFY5ZW1ILTd0bF9HVjB2WHdycUg2aGhPbDZNbnM3djVCOUNvQVZ6emZZM05nMzNPS2IzczloSXdkNDRhd1g1czRlNUY3N29vbmt1VkRCdHRuSnh3MDdLMGpYTVpTOTdRMWZUbEVBY251cjBtWVdMZHF5Zk5IemNvSmRrYUdValZrOFpJVy0yYUhRVGxQUDhjRWRYeTNvQTd0OTJNRnVWUjBQcHh2enFCbEpV0gHYAUFVX3lxTFBmT01KVnNXQzhOX29XaGtwalBrZG9wMGZmU2xqUmxJWkFiU1NWblEzd2YxYVdOa2FVbFJWM19UVmhHemFiZDFXeS1feVhKaTRDRUdsMzU4Wk5fbVJCa3NpalhobGsxZlg1ZUNkTi1qOGQ4U1paX0I5YUdUN3gySDA4SDVSTlBnRUYyQkl3OEF5TDl1bF9VeXM3X3VNQmFlTmtkTC1ObEVpT1l1Sk40eGIyam01YV9iNDRKTjRkcmozdHVTRnpWaHk4eU0wcVFfSUhmZXhncGFTdg?oc=5",
+      "publisher": "ET Defence via Google News",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "published_raw": "Mon, 28 Dec 2026 20:27:40 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "f9757e45ce5032eb",
+      "title": "Trump says US launched ‘precision strike’ on Cuba, destroying Havana military facility & naval shipyard - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9xZmFOT1IyanJBNTRZSzFWcnd4YkI0WGJxaThGOU5uMnV6VUEtRXBCaUlDNTI5MG1hVXVRSnc3RWZEeHZMT0FOaFlMRE5PekU3NDU2cFZyYTdCcHpNaUY3SmNB?oc=5",
+      "publisher": "ET Defence via Google News",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "published_raw": "Mon, 28 Dec 2026 13:20:56 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "10ce375524f2d61b",
+      "title": "Business News Live, Share Market News - Read Latest Finance News, IPO, Mutual Funds News - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKcEZaaXJockZ5LTFBWG9PbDA4YThKOWFDb1RrU0N0cGM5LVMtNG45X1lTZnM3eUJQd1pTajB6MFR5WVpVd0FkN3NPY3Bib3VkM0ZSeEI5UjlkUy1IQmkzQTkzZXdTUHMtdzFQbndhRGU?oc=5",
+      "publisher": "ET Defence via Google News",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "published_raw": "Mon, 28 Dec 2026 13:55:04 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "33d740c5ec030350",
+      "title": "Cuba's President Miguel Diaz-Canel rejects US justification for strike, says military ready to respond - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NaTZ2c0pOMWJLWi04WUZsM01keFIweUJuQ3IxZ2RuMXA2YmY1WUwyeTlCaHhPekw1QVVYYk5aMkJGZmhHZnNxNDh2RDEyejY0R0NpM0UxS2NwUmsxTnFyT1Zn?oc=5",
+      "publisher": "ET Defence via Google News",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "published_raw": "Mon, 28 Dec 2026 13:18:59 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "0f5fd9bb6c6730ad",
+      "title": "From Heritage to the Stars: Ravi Kota’s Blueprint for HAL - Raksha Anirveda",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUFRENmV4ZEFJS1VieHZQd0w0N0xYcFBoa3piV1ZoT0VyN1NJQTZYc2p4WUZNU2FiQ1N2cF9uUmZGU0ZHZURJN05oZC1QUkVQV1FES1ZMNk0tSURraUxwdjV4TWlCQk1xRGNXWkhVT3hJd0ZiQndzaW1TT3ZpR3djQlJPSVZOUnVmMzRURA?oc=5",
+      "publisher": "Raksha Anirveda via Google News",
+      "source_id": "raksha_anirveda",
+      "verification": "REPORTED",
+      "published_raw": "Wed, 23 Dec 2026 10:45:07 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "cda340e5ee954021",
+      "title": "India, Morocco Deepen Defence Ties - Raksha Anirveda",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84UG9sZi1CQ3BCM1VuSk9wcHZZMlE0WG0teWpkQWtWbU12SU8xUmZhSjNKdTlMWm83M01WLXFhSkExeU9rWDVDUV8wamZUOVNFQ19rYlFueG02WU5NYlpYalpBWnNvdjJQN3RzSEFRbw?oc=5",
+      "publisher": "Raksha Anirveda via Google News",
+      "source_id": "raksha_anirveda",
+      "verification": "REPORTED",
+      "published_raw": "Wed, 23 Dec 2026 06:50:39 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "31327b0485f368a6",
+      "title": "2026: India’s Defence Pivot: Scale, Sovereignty, and the Test of Delivery - Raksha Anirveda",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYmZFSnViOG5kOTUxeU80QXRoeF9jdDYxeTRzVTdiN2FOUHJqZXlWMTc5dTVBZ2NyZmNraHlNdklRbHJOcHlGTGdhNDgyVXFXajRKOHRhcjd0Ml9oTkFQaDEzQkRBeGxxVFlBelVMZzB2SnZRYXliWkc3aVVlSERyUThhSjF5bFZjZ0hmdGh5VWJlWlN0aG9SRlF3RG1Edw?oc=5",
+      "publisher": "Raksha Anirveda via Google News",
+      "source_id": "raksha_anirveda",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 06:11:32 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "3724e7527a88cbfb",
+      "title": "Army Chief Gen Dhiraj Seth Visits Moroccan Military Training Centre - Raksha Anirveda",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZlM3a29qbEtfYVYtckNGRjZXMFJLNGw3MThPTUhWUU5TeXQzOVlDa0VUQ3laY0p0RkdJNnllWGdOQlBaUDNWZVkzaFlGWGFjRkZ1S0FQbklmbnF4djBmVW5RR0NUa2RLNG1TZkVod2hrd2ZjSGJMX3R2RmQ2cHhheVdSbGFSZW1XSk14VWhLdUxPVWhNa1A4NTdRSTU?oc=5",
+      "publisher": "Raksha Anirveda via Google News",
+      "source_id": "raksha_anirveda",
+      "verification": "REPORTED",
+      "published_raw": "Sat, 26 Dec 2026 08:01:10 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "43220bde4cbf9372",
+      "title": "DRDO Conducts Successful Deep Dive Trials of High Endurance Autonomous Underwater Vehicle - Raksha Anirveda",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVUg1a3FmaXB4UVdlc2hzTTFYaFZ0WWhCNHJnaURkZlgzaVI0UWU4UlkzanNGQ054ZHMxTGNfS2JzWE5yWUhSOWtzcmg3NGFJVjdBWkdsdTg3cUUzVWFrSlJhM0NXR0o3cTBxXzEwYzNKeWNSM3RlWk5yWFg1ME9YeUNyS0l6bmZ6VktMdzZRYkdENURSeng2VHV2YVJOUG1wdVc2eUYtbFVaUUhqbUtPV2ptTlRJWVNCQnc?oc=5",
+      "publisher": "Raksha Anirveda via Google News",
+      "source_id": "raksha_anirveda",
+      "verification": "REPORTED",
+      "published_raw": "Fri, 25 Dec 2026 15:33:04 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "ac0a8835558b94c1",
+      "title": "EyeROV First to Complete Indian Navy Order for Indigenous Military-Grade Underwater Robots Worth Rs 47 Crore - Raksha Anirveda",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOY1JnbTJGUGg2aDVOTks5YUhRLXBPWGpBU3dDYjQ4NjVSV3E3bWkzc1F2Zl8ydTBzRFNydWZoTWlrZHRUTHVERzhVSzZJVUhyVFI2WmxkMHRwTFVFSGcxdGFMTFlZN1doaG92NjZibDVmam83SmpFWVNvUnlfb290ZTQ5VncwZmdKRzlJdU5kSkVWV3g0UVdxSWt2QjBQaXYtNkFMSVZjdjNrM21ScWFNbzBCZjhiX2tDeXJXeTVrSjEyVXJhU2VreUdxdzQxRWRoT1hR?oc=5",
+      "publisher": "Raksha Anirveda via Google News",
+      "source_id": "raksha_anirveda",
+      "verification": "REPORTED",
+      "published_raw": "Sun, 27 Dec 2026 12:20:28 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "b33df4250439bfd6",
+      "title": "Hughes Precision Advances India's Defence Capabilities with Indigenous Sniper Ammunition Range - Raksha Anirveda",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQmFzRWN6ckwtOVdCNlFxQWFNemRRRTY5QTBUSUVUNW9SbGJoQlhTOFhnRS11OWJFOEdaaGhNa1Q0WlpnY1RGMjlVNXcwc2JuVHJMTXRLT1ZhZmdUYlQwbWJ5Z1pkbms3Qk9WWEF4ZG9yRUNqS0ZWVC1XbEZrdXJiVGR3MjNCemoxTnJqZ2FoTzlWanFnd01JMW4tVC1kRDhDWmpFUjUzYWdWN2I5cG04aHpKWGp4c3dpZEZkTXN5MA?oc=5",
+      "publisher": "Raksha Anirveda via Google News",
+      "source_id": "raksha_anirveda",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 14:09:22 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "b10244887b0b3438",
+      "title": "Strengthening Coastal Defence: GRSE Set to Build 22 Interceptor Boats for Indian Coast Guard - Raksha Anirveda",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUGRPNXVKUHo2ODd4NnJZMHcySzhJMFdkOVo0V3FDdEJqeE5oWjNCMWhUSFZMblJJLVNVUnBRR0pGeVVrMlZBeDBUQnJTM1djSGc2eUhuNDRoZjFXLUR6bDRFbWJqaWwzRFJGMVNWbzllcGhEdDdickNYQnhWU0hBeE50SXlTVEF2dHFXV2tNY19rcFowN1R0STh3YUdBYUNGMnNmaFlyeGpRQndWaElXN25TOW5KeUY0ajhadQ?oc=5",
+      "publisher": "Raksha Anirveda via Google News",
+      "source_id": "raksha_anirveda",
+      "verification": "REPORTED",
+      "published_raw": "Wed, 23 Dec 2026 12:13:07 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "82de7d1fb205df22",
+      "title": "Vice Admiral Rahul Vilas Gokhale Assumes Charge as Controller Personnel Services - Raksha Anirveda",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMmZ0eTNqb2RtYXZuOXp3QjJHXzRDU0hjdk1qOWRxU2lNWWhPTHJSU1c0RzRGVXlodkJnTGlqWWV1ZXZhSDdOb3Bua2VpNkt6eXBSM2t2ZHd5RnlVX29HanZoY3luRG5BMGE5OWx3eWRudXhLUFZpbU9EYVNIb1RoMFZxbXUtalA2LWZNa1VxZ2J4eWx4N1J5V2pXcVd1OC1DSVFkYy1hYkZuTTVTaVE?oc=5",
+      "publisher": "Raksha Anirveda via Google News",
+      "source_id": "raksha_anirveda",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 06:15:33 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "303b922a55aa7da7",
+      "title": "BonV Aero’s APM Completes Landmark 30 kg Logistics Mission at Tololing Peak in Kargil - Raksha Anirveda",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQamdpVXByRXpTOXhTSndHSjQ5QXhLOGZZb3BSRUdldmY3UFRMeHNkV2hrMVVjYnM3bTlzZ0lVMmROSm0zQXV3Wk9fVlB0VFRIazhlT3BzSXlsWEdGVXFGSTRIdkVGZmd6MUJ5WkMtd2lGTFJzenIxaDQ2QVBvWDU3aGdKTzJodXdBZWtFNmpfcTllQ0Q2R2p4VXZHTVR3eWJhQm5HT2dtVmM0djhnTVlnekItNA?oc=5",
+      "publisher": "Raksha Anirveda via Google News",
+      "source_id": "raksha_anirveda",
+      "verification": "REPORTED",
+      "published_raw": "Wed, 23 Dec 2026 10:40:29 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "18cbeaa9e2bc67c8",
+      "title": "Vice Admiral Anil Jaggi Assumes Charge as Chief of Staff, Western Naval Command - Raksha Anirveda",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdkh2VzJWNl9WRmdTRDI3eFpuNXppREdaaFhjQmVDdzJPZWdaTmFJdkNsN051MHBZdm9lVXZ0d21uZXRUb2RrSlpmZ2xLWlIta2pKdnZoaTRNUlJMZlBBWkd4Y29kMVlpTkRudWtDU1QxMVp2OVZuSEprZlFBQ25jUUtVVVBXc0tZUk52NGx2cnY3R2VTXzNCbGQxVS16NXlsZTFaYzk3ZnRpTW8?oc=5",
+      "publisher": "Raksha Anirveda via Google News",
+      "source_id": "raksha_anirveda",
+      "verification": "REPORTED",
+      "published_raw": "Wed, 23 Dec 2026 13:23:00 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "3bcae737826a1cc4",
+      "title": "Japan’s Pacific Strategy: Preparing for An Increasingly Assertive China - Raksha Anirveda",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUTh0dVY0SW1tNy14bFhzQ013bklSaTI5VjEtLUJuNDNrbFZ0RVMzZ2MyUFVGM1E4YWtfRWE5cVRwX1lvRjdFLXRiOUh4akVsVk5XSHBFdXNOQVEtanR1dGdqNkVKajVkVUxwaVQ5cDRTaGpvRGFzYlN2ME9PbFdWWTduMzR3M1pTQVRqWUZaSWtrdTFaemJiTFVGMW9qMG8?oc=5",
+      "publisher": "Raksha Anirveda via Google News",
+      "source_id": "raksha_anirveda",
+      "verification": "REPORTED",
+      "published_raw": "Sat, 26 Dec 2026 08:06:37 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "2bf1e7607c738b4f",
+      "title": "IAF Inducts Ankur, Sets 80% Indigenous Target - Raksha Anirveda",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1rQVFhZ044dmFFREdiNzNFM0ZWcU9kWXhtSE5uNDcwZFBNWHVTdUhKb1BWX0swTE1xcmRobTdsbWtuelBtRUdYSjRnTmptV3d0a3VBd2dhNDRLRklhdlI4OE9RWDRlR2pyeWNKeW1hQ0htb0U5bWhsWEozd0c?oc=5",
+      "publisher": "Raksha Anirveda via Google News",
+      "source_id": "raksha_anirveda",
+      "verification": "REPORTED",
+      "published_raw": "Wed, 23 Dec 2026 06:44:29 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "6d9f74f586a37f49",
+      "title": "Aatmanirbharta Stride: India Opens First Rare-Earth Magnet Plant - Raksha Anirveda",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbW12T2thQWRtUDdjQmVXdGRpZHZQZGY1N1ZUd2xsLVJkOEM2TEdPdkx3VnRYa2JveU1VOVFlSlQtZHFQWmt4MnBZemFxVnNWNlNDZFNONmdTcFh1X2lrLVRQLW9LTExYMGI5UzhWSUJtWlVKM2YyNHhJTmxWOUlONEd6OGhBMDFoLTVkaGxHeUQwMENwMldJ?oc=5",
+      "publisher": "Raksha Anirveda via Google News",
+      "source_id": "raksha_anirveda",
+      "verification": "REPORTED",
+      "published_raw": "Wed, 23 Dec 2026 06:47:42 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "2308e649ef6e570c",
+      "title": "Speeding Up: Pentagon Puts $300,000 on Counter-drone Challenge - Raksha Anirveda",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNkVSbkJzbHpmSUh3ZWw5WDQ1RE9qNjg2RThMUnNMbWZHRFoxbWxZRElLc3RoOEY3U0ZlX3B0WUhzNU5DN2VHRnBZX3prZk9jUHEtelZ1SU5wS1F4YlBfQnQ4ajBnTWp0YWF1eGktUVczVFdiOXREX3FTd09KZ3BnTHpxcmp3UjY2ZzhfaHlrM2Qydw?oc=5",
+      "publisher": "Raksha Anirveda via Google News",
+      "source_id": "raksha_anirveda",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 09:14:22 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "09bc0bc8d68e706d",
+      "title": "India Eyes S5 Submarine Fleet Beyond Approved Boats - Raksha Anirveda",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMGhZNXF4RC00em1lLU5DdTZ6LWVBMHhEQzN5b1lGdGtaSEZpM3NOZzJlTVQzdWhzSU5mQm9RRloyRjUwVU1qdHdNTXRGSTlqNkRjWEkyZ2ZfWFg5ZVdzT3lEV0NqUTlkZ3BWZFFVWWpTUzgwa04yS3hOT2dNUmRINjRDbWFiczA?oc=5",
+      "publisher": "Raksha Anirveda via Google News",
+      "source_id": "raksha_anirveda",
+      "verification": "REPORTED",
+      "published_raw": "Thu, 24 Dec 2026 15:19:44 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "8c62f8e5a3f30ee8",
+      "title": "IMOD Director General Maj Gen (Res) Amir Baram Concludes His Tenure in Office - Raksha Anirveda",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZUs3dW9oV2xtUlVmUEV6OWRhNlhkbTJsTDhzb09KQ29zMjNDSEtnSHg3aHlDVlZidUJEUUFUX08tVWdCWkRKREk4Mk44cVVIVEJJTnZFM3BSTnNTVzJzVHdmb21lWk81TDAwMWNBZnY2b0ZEeC1DUzd2RTFmY2tWQ3BnT2tzRXlKWU84elQ2U1dHSzMxZkdPbmdKMUsxaVY4SnFxbVJpVQ?oc=5",
+      "publisher": "Raksha Anirveda via Google News",
+      "source_id": "raksha_anirveda",
+      "verification": "REPORTED",
+      "published_raw": "Wed, 23 Dec 2026 15:28:08 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "a2f519336649af7f",
+      "title": "The Threats Matrix 2027: Threats, Priorities and Desired Capabilities for India's Armed Forces - Raksha Anirveda",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUURYUmU3cFlFSWVsVXIyRW9vaGJtYjRxTi1XSTZSQllZYnl3R0VxWk9VeldJX0hOWlVqeDloQnA0YXRNMHZLYTZxYXZDZmxSYnIxTi1GRHdNcUs3WTFNQlQwTVlVeW9ya0hOX2hGNkQ2dWRFTGNmalVIMzZlRXcza0ZINUhtYWMyUlF6MWJMMkhpN1ZqQlJzeDM1Z1lRM3R2UC1SVzVwbjBqRG95ajU0RHA4Ymp2SzB0WHVNUA?oc=5",
+      "publisher": "Raksha Anirveda via Google News",
+      "source_id": "raksha_anirveda",
+      "verification": "REPORTED",
+      "published_raw": "Fri, 25 Dec 2026 07:14:52 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "8cc697273eca7b98",
+      "title": "Bharat Forge-Led Consortium Selected for AMCA, India's First Indigenous Fifth-Generation Fighter Aircraft - Raksha Anirveda",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaEJ3SWpkTmR5YTdYUXkwS0pjajZVOWctb3k0WVZRdHdqNFhxQ1o1LVhiNjBLeHd2YzBZOGhweXdqeDhWMFBoZHg4U3ZiUFQzNDY5VERreHR1aXptUkpHX3FrN1ZXT2x6OXRxRUZxUnJTbVZ5cURTVUpLeUV2MDhmMHhTUDdyYklRaTdwdGtHdEdiWHRzQnZHeXU3eFhOQ1A1T0d5cV9zNWtCaUl5dWdXdTFObkNJTHBXSFRKVEF3dngtQy16c1FkUDJZaEo?oc=5",
+      "publisher": "Raksha Anirveda via Google News",
+      "source_id": "raksha_anirveda",
+      "verification": "REPORTED",
+      "published_raw": "Fri, 25 Dec 2026 15:29:10 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "894d963bf20c56ed",
+      "title": "India-Israel Ties Beyond Netanyahu - Raksha Anirveda",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsYm9vVThEb2tMU1ZEd0FpVWliU1Zib1cwSm9LQTM5Z1FOYklKM0l0X2pkS1RWS2M2UkFvbHRPQXE5OFJvbHp5a2tTSDVQdEI1Q25XY3NydF9SbjE1dlZXZkRoQkw3RVprbkVZX3EtQ3E?oc=5",
+      "publisher": "Raksha Anirveda via Google News",
+      "source_id": "raksha_anirveda",
+      "verification": "REPORTED",
+      "published_raw": "Sun, 27 Dec 2026 06:27:14 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "3985650855d918a3",
+      "title": "2026: A World on the Edge of Realignment - Raksha Anirveda",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9sUkFoZmxhaHBKT0ctMlFVRjlGei1UY3FIQVlGSjRUTmU5cC1UYmlBcXpicmgxMHFNa0FYUUw5S0dqbGtmVmg1d0xZNzhkakFZRGRaSmhtc0xSWjVWRkFMQ01CSjg5Yllrc3BOYWZsUGlrQU9GYlAw?oc=5",
+      "publisher": "Raksha Anirveda via Google News",
+      "source_id": "raksha_anirveda",
+      "verification": "REPORTED",
+      "published_raw": "Mon, 28 Dec 2026 10:25:35 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "2450aefefb4fd172",
+      "title": "BIRD Aerosystems Awarded $60 Million Contract for Delivering ASIO Special Mission Aircraft Equipped with AMPS by a leading NATO Member State - Raksha Anirveda",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQdXJ6Q2JuUEs0eFRXWWpub2FEM0NPZkVGdmt5cGlfRVFtOUU2U2lERkN4YzlJekQyTW5ETHVmdDYwRnMzaDJTc29HbGsxa1ZpQUFzRWk0UEFlMW1xN25rRWlFVjNZMmVKYTRhWVlOVXNZRF9pcGJoLXh1TzBZV24tTWdJZjN5S3kxTXdCTUU4ZDJaLXhuSElGTnpua1BOU25EaTRVbGFQN0VZWW84VjNlQ3hVUFo1eTJ5SDM1OHNvdXNPUEI5eVJpcV9jS0xIb0lYaHRiNEE0M0JTT1NQdVVxM1BTSFYzSEtKN1F2S01jYUdFSXhaODJJVVRjMU8?oc=5",
+      "publisher": "Raksha Anirveda via Google News",
+      "source_id": "raksha_anirveda",
+      "verification": "REPORTED",
+      "published_raw": "Thu, 24 Dec 2026 07:07:08 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "ef9e6a4f6880cf2e",
+      "title": "Trump-Eisenkot Meeting: A Truce in Tactics, Not in Tensions - Raksha Anirveda",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSlVMVEh0eG9DbDRYRnhZbDBybWxLTExZeWFvUW1KektVNjN0bG1kU0xnWmNuOGVkRFZ4UFkzX0RTc25TZ09MNjByZ2JuaE11YWZvbXYwQlZ4WUxIaGo0aHJVT2x5MVNPN0ZpaHlTUklGczVDQ0V2WHdwNHdrTkJZc1ZYYjgzd0g0TF82QkxKMA?oc=5",
+      "publisher": "Raksha Anirveda via Google News",
+      "source_id": "raksha_anirveda",
+      "verification": "REPORTED",
+      "published_raw": "Fri, 25 Dec 2026 07:18:55 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "2035370c52a86b02",
+      "title": "Rafael Eyes Role in US Drone-Wingman Programme - Raksha Anirveda",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNd0VqVnNiSWFqY056UmotdlhXWWk4UXBXN2cwWlRZamxVM1dneVVCbG5GRk1RNnV4RDZvd2NVaWlfRmlLR1FlMXF2LVRSREVDcE5EZmhrN3V5ckZYTzg4X3ZfZ0YtVTN2eWRMNGNNRTZRSFFjc2VuVHJJQnZzLWJpTQ?oc=5",
+      "publisher": "Raksha Anirveda via Google News",
+      "source_id": "raksha_anirveda",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 09:19:20 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "622d9ae7a1033c0c",
+      "title": "Havana’s Night of Fire, Washington’s Unanswered Questions - Raksha Anirveda",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZktPX0dzR1BPckt3WEl0VHRfYXRJUHUxTVgwU29JMjVrcEhENU9uajhON1EwU05uRXU4Vy1LRVhhOWdSaGx1TXlmc1JZM1A4RDVycmR1M0NiR3hJSTlJMWJTb3ZSQzlBWnlqSm8wZTlDc3VmWDUxYktHdkl0ekstekxCRzh2dXlUcUsw?oc=5",
+      "publisher": "Raksha Anirveda via Google News",
+      "source_id": "raksha_anirveda",
+      "verification": "REPORTED",
+      "published_raw": "Mon, 28 Dec 2026 10:15:32 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "1bb81a89aaccce4a",
+      "title": "Israel Plans to Develop Future Versions of Merkava MBT - Raksha Anirveda",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRkM0eU8ycUxwMDJLdVVVTEgxNko1SERVZHozWnRWd2d6eDBpR3BYTm5RMzBjUW96LWsyTl9tdF94NjFGUFd3YU9ucmVMTzljNmZGR19DVExfcVhid1djbjhMQ2pzZnhFMkpHQWUxaUN2TjVMbmR6UlBFU1dWUktHc0EtNW5DUTNsOWUw?oc=5",
+      "publisher": "Raksha Anirveda via Google News",
+      "source_id": "raksha_anirveda",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 13:22:52 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "91e97dd50bf0c8d1",
+      "title": "The Threats Matrix 2027: Dragon’s Fangs and the Elephant’s Shield - Raksha Anirveda",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRlFoSzZILUVzNld3anRqRkZNRDhKNmF6cGFUd0Z3Z2lfUko5MmdLNFRKZmJTOGpONnRsVWVaUUJVTWNmODFvaWJOR2NCOWsxQVRVdTJ4WnhkUGpreXNWWXgwS2N4MXFEWUN1RWJELU8ycXhMZHBrSUpoYU1HZ0JiMHJHT1kzc0E3R19oY000X2VCNlFTd1E?oc=5",
+      "publisher": "Raksha Anirveda via Google News",
+      "source_id": "raksha_anirveda",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 06:02:26 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "2d3c6533db60540a",
+      "title": "Small Punch Test to EN 10371: UTMdev Offers Test Machines for Creep Tests up to 1200 °C - Raksha Anirveda",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT1FJR2tfLXlhVVA4SEJVcnVJdWp4c2toWmxCQi1YU3FiOE44VGMxV3pqcmVaSU94VGtCb293dnFRNmNXaC1jcElKSzBjY2ZJSmdieTFtTXFEZVlnazVhZ3ZzelhMN0hONFdKYjRaUXYwZ1ZtVjRGREdRZHNRNWJYQ0NoMGpyRW9PbnBocWNzN1lWUWNKWFlLNE5sek9RaXR3Y2lqUGhnQzlKR0ZWTUFqVVp6dXg?oc=5",
+      "publisher": "Raksha Anirveda via Google News",
+      "source_id": "raksha_anirveda",
+      "verification": "REPORTED",
+      "published_raw": "Wed, 23 Dec 2026 15:32:33 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "06d2c8e74f75ea84",
+      "title": "Indian Army Weighs Longer-range Artillery Push - Raksha Anirveda",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOazhUSG5HSUtiRmRYU1NrdFEwRU0zOFJXdXdybXpQdEtzOUVxQ3hjX2FxbzNwdXprdzBUblVDSVVBdmF6UXo5elVyUFRlY0tVNWdxc2FQaThaN3dya1BkSmg3RWNJRkFEUWczS0hDZW1LRG8wbmZ1aUwzQmFIWEYtVQ?oc=5",
+      "publisher": "Raksha Anirveda via Google News",
+      "source_id": "raksha_anirveda",
+      "verification": "REPORTED",
+      "published_raw": "Mon, 28 Dec 2026 10:26:03 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "ee95eaa022c17702",
+      "title": "Honouring Bengal’s Heritage, Advancing Maritime Capabilities: GRSE Unveils Revamped Slipway-2 at its Rishi Bankim Shipyard - Raksha Anirveda",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQT3ktZGxGNlVFaE5IdDN0dzd1S01CaVJLVTg1bDJjekl3NjBXRXJ5WVI0cHFQcnlFWWJ0Q1M0NmJXQmE5UkNOYVBKN0dKeWIyY3NyWnFmVFlTeHdsUDVacVpLZE1FNHpCSlNpaTkyX19mNG1KRm5Ha0NDWUpwZmNLNXFiRTJZR3pxQUkzMGxHd1FBQVZ4MkpiczFCSElBT21rNlhMSHZabVl6VEVPTnUtQml2QXNXTEd1TERtb1hoLS1oWjBiQ3I2azdsVjQtNlNaYlg4U185VEJRcUxTUW82amRR?oc=5",
+      "publisher": "Raksha Anirveda via Google News",
+      "source_id": "raksha_anirveda",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 13:23:52 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "bc28969d9635397d",
+      "title": "How the Czech Republic could boost India’s defence manufacturing push - The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeG91UjFPbmNockh3azI2R2dWcHg4RW9fc2RaaldzZ1ZweHI2QnZCZGdJQ2JwYXNfZW94b3FtektwTWFSNThVQ0dpRFE4dFgzN2xidXg4Q0lrUXRLckp0Zmo0a1hnYzF1MmUtWkNDcjlnLVNzRmtoX0xwWDVYejZpenhfLUtzbFI3ZGt3ejhkMmsxbDIxdlhiWF9LTW9nWE1Fb3YtX1RaVXlHLWdSMUhyUGZuUEpoTDIwRHfSAcABQVVfeXFMT1NGZmxUSU9ldzNNMS14S1lEdVQzaWg5YTU4Q0R1bGlLblNueXJoV1ZMM2JsRjBYVmJ0OW9IMmx4b2dZU0F4cDZheHVfNElTU2NqYkdEa0lfVTlZRGFKZEpmcEF1aURzWHl4MEtEMGVFM0FQY0Q3d2tueHVqRjIxdHRzclhpN3VLS1RPX29CcTlHejQ0SmZLZ1pwbllEd3dXdW9zbnczbHdGc1dyZXlmQ0hleEpnWkxRdTNubGd6VURN?oc=5",
+      "publisher": "Indian Express via Google News",
+      "source_id": "indian_express",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 11:06:25 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "210c6122ea64906c",
+      "title": "High Court raps Delhi Police for dragging feet over lapses in defence deal scam probe - The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSXgxdHZGR1BCS2ktTnlSeGVmLUVFVzFRQ0lKQ0l4RFpIaTkyOHkybzE3MjQ4VDY3bllpeVZMRGVFaGZBOVVJVl93dURjZFlvZkRKSHBOY3czYlp4TW9sem5WOVAyVHZydVk5WEFNOGVjSS1KRURJMklhT0V5WENJY0pFTzVWaUp5TnpaeERpbFdkeEhON0xDZWZSSl9nbGxBSTZLVDVPYmk5MzZVUk01ZC1qX0NpdmpmUHBSY3dpaGdMSEhiejJ0UmhHYXlodXpUU3JXbDNLTdIB3gFBVV95cUxOa1UzUEZXaTNVai0wbnlDcVRDUHYtR2VVSmlLWHpTQ1pCckJORXFzNi1JTDNDTnQ0MURFbGF3MTh5c0thN3NMd3hqUjM3V3hOcl9vcXotejJxR0Z2bUlXZXkzM0FDeHhHanB5VGlrWXlnZm5RaGZDeExWdVZOaVhhVmdQcmFrVEdEcU93d2FHTUxKeUNvVUt5b0JLbVFFdUpIRmh1OG1CWjZkblc0VVg5c0dIUlYtemY4ZmNKZzJhSFJuckNtWkFvRWNBWTZVRjljcGZJdXdYT2lwRDFGQUE?oc=5",
+      "publisher": "Indian Express via Google News",
+      "source_id": "indian_express",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 13:53:54 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "65437ecaa7f142c1",
+      "title": "2026 Re-imagined: What if Gukesh had broken through Sindarov’s defence in Game 13 - The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT09EaldzTGNSTzYwLWZMbHp5bHpBdzdJS29EcE5JLW5VMTJsdkJzQXlPN3BxNUJxOHRqMEhxSnVMNkRneHJjeVpVMVR5Uzl1eXc2SVZIVzYtQ0ZoUWwxYWx4LWF1ODNMcmVHUjZ5dDAtNUJWU1FKZWJlWDRDQ1VYQnQ1UWlsMVhvbGtQamhzR0NVa1BhMmNWX184RFVQSlZKVFJrZFFKdFRheE1MVUZzUFpuTDNUTGlnNkRfTGdmNmxLOERW0gHLAUFVX3lxTE9ma3lLcENrU0UyV0l4T2pUUURNMHdqLWxvYnd5aFZ4YUtzWG5fVGg3UDlEZW5ZN3ZQTWdJR0pxQVVpYmxqVy02c2RIamFjRTlQX3ZuX0FUd0hCdUpuZ0pBTGtUN2dWTmE1Y1F1djlrTlZ4VU5QVllIbW41SEYtSkV5WEtBNEtudWlScjVkRmhPdUNhMW9WbmJBdm9jTkRUZ2FpOVZfelVmUGZKSERYcUxVMkVoR3BRWENCTUZjZFBHbTdhVG5JZGdIVnpR?oc=5",
+      "publisher": "Indian Express via Google News",
+      "source_id": "indian_express",
+      "verification": "REPORTED",
+      "published_raw": "Mon, 28 Dec 2026 03:16:04 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "5edbbf2d8f2898c2",
+      "title": "‘Unparalleled courage’: Rajnath Singh lauds Sikh community’s contribution to nation’s defence - The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVnZ3UmJIWEVOcF85aGJ0STc5ZTIzZUJuRnQ4T0lnZjZxNWFFcnVJWHY5WEJ5MVJYX25uRDFVMURadEpHWWVWN1dhVXhFekozMi00di1VSWtxVlYxbTlBSzZDQ3kydlFidWtDUXg0TDNjV2VQcENzQ01zR2Z5TlZad2V5dkE5aW9zbHRzOURhV2RTMnc3UVo2eVJsVFh5bFc3Y0RFU1N0RFNIem9S0gGzAUFVX3lxTE84ei1GQ2xJZVVPNUdCYTB3enV6d0JLRWFBSWZwSEhhWkp4Z3dIRDlLOVF2TmhNQnh0cDBTbXdlZVpXd081YjRYUW9kb2dKeU55RjhZekF4Z0wzUG9TckJrVENvdVJrWHM1ZHZ2bjFFQ0dzQ19YM1lIQ3lxYVdaTVBCMFZfa09vZVVhaTZlWTk4T19uVmJGNDY1R3F2YVJGYVkxbjMxT1ZhejBSU0VIeDZKdkpn?oc=5",
+      "publisher": "Indian Express via Google News",
+      "source_id": "indian_express",
+      "verification": "REPORTED",
+      "published_raw": "Sat, 26 Dec 2026 22:39:35 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "f1f7c62b93a0b1f9",
+      "title": "Balaji firing accused shot in leg defence questions police account of attack inside vehicle - The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTGdLak9mZ0tQTU1qZWtpbmg0YWxCbWluUVRmOG8xbk1nRU9tMTN4d2YtZ1dLZXc0cG1DQXpCVnRWeXlqQ0JtUFlLcjhVWGlMWWRDSl9BUTQzMUlQNlhvTlVLbGZMT080R211VU9pRXpNdFVoN2N6QjFDMldybGd1emNEMFRFYi1VVnB3VUlreWFNWXFaMWowYUdPd2RoUzJ2MG9DdkU1Z2lnYWJPUkxKYUpiN1ByVWxZbGkxU2paR1I1UlZnUi1JeVV1QmR0eGstNEHSAdgBQVVfeXFMTlNYRnVoZ2R5dWlFRkZUSWQ4dm1ydXBxVFBTVVMxRk8xWTFPNkdXMmFnSlByVmNNWlp0OGdBN2xfQXF1aW11VDBRby1rMXE1Mk1BQlA2cERfaEEwUDhORlNpQjh4ejhwbWktVzF3bmdUbFVpWVpTX3d4ZjgxNDhTUmJQUkVnUjh1bE1Jc2VNYWNTdGUyMWphbFlNdHBnQ2phc1dObXduMFlUVFBaMTF3a01oLWQtVDJyckxTUmhrOVhpVU1SRmZNN3UtVFBDQlJQMlN0Rzl3cDdJ?oc=5",
+      "publisher": "Indian Express via Google News",
+      "source_id": "indian_express",
+      "verification": "REPORTED",
+      "published_raw": "Thu, 24 Dec 2026 21:39:00 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "b8db5220d22e359e",
+      "title": "Indian seafarer killed in drone attack on vessel in Strait of Hormuz",
+      "url": "https://timesofindia.indiatimes.com/india/indian-seafarer-killed-in-drone-attack-on-vessel-in-strait-of-hormuz/articleshow/137154683.cms",
+      "publisher": "Times of India",
+      "source_id": "toi",
+      "verification": "REPORTED",
+      "published_raw": "2026-12-30T05:20:52+05:30",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "715da2c671aa3194",
+      "title": "Himachal agriculture varsity launches dairy, poultry farming course for defence personnel - The Tribune",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbFBoMUF3LTdRNlZ1NmxpdC02NnB5TFBaZjF6OW5XcTE1bURIS24zSG4tZk9ROWEyak5WaFJwOUFja3U1aDE3R1Z3ZW5OQi1IVHpPenQxTTBxYkJZUktlYUJudkNrT3B4TTFCYWRhQk9pM1lONml6cVlHNnlMUTNyOGRhNVVMckpCS0VWNDdmTGtQS0p2QVNuR0JlNXJxNW5tN3ZRWUFDdUpiRkJiVmtldzA5Nm1aampZcGFEQ2MtNWVrZU9IUVYtbGxYUGLSAdABQVVfeXFMUFkxZk9XVXVTTmRoUnhYcFk2OWkycWUtS0UyOFRkMkRMWlN5RVktbUxvYUVaZWt4SkwyeDExY1l6UEEwNjJQdGllVkRrSENtNm1NSDgybEpuNmhkQ2JNdXhfa1Z6eUVQWGh0Mnp2UTN1eWI1RjBLdEVmbTl1YXRYTGN0Ym80N0lPTjBxNVFuUUxQd0ZZcEZqcTRXakY0TXZNd01OckJFblZKNjViTzBZdGRhak52ajdjbkJsckhIdXBtM0tYZGRfdm5NSmlWdzFETw?oc=5",
+      "publisher": "The Tribune via Google News",
+      "source_id": "tribune",
+      "verification": "REPORTED",
+      "published_raw": "Mon, 28 Dec 2026 20:18:17 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "0517a9735e601569",
+      "title": "Haryana court rejects marriage as defence in POCSO case, sentences man to 20 years for raping minor - The Tribune",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSXRuZXByaGg4Rk1naGpVQ3hBcTRxTVZsaWxqMS1yanR1eU4yOXVyTGczQ29KTzl2RG5ZUkJNd0NSMm9CckxpbjFaSGc5LU1KVGF2QVVoNmdlZXIzRVJRbnZMblc2S25DTGRsYXZLa0NwMnpwaUdsMmZsOVdFSnA0V3dlM09IUFRfdnJabkttZUx6MG5XN0ZhRkhwbS1NRlFQMkRhVUtyZDRWZENkQThKaVRaSTN6QWI4ZkJhVlNNc1l3OVZraklFRkpUdG5vRVBkSDlMOUpqZVDSAdwBQVVfeXFMT0Q2M2pHZ3JLSlJFVkwwRy1Wb2NYQWlRbzZaajhSb0R5LWdlM0F6RldSNWlkdV9WaHVwVXpldlNxeVNZZHdhOVRSM3lNaWlGR2hwNUlab2JTeVF4YV9jWHZDbHphZ1AtYUVUa1RXRHY3d3czczU5bmhmbm96aDF3aTY5VzREOFlYNDFSQmdZTkk4LWZST1pNeHp2LUx6cExxakpUNG9FTmZNRlkxMHFxcGJ5eDhfTXY2WXpSbkVKT3E1ZTJyNGtHd0NYSEVJQURuUlBNbXlXeDlSRnJxcQ?oc=5",
+      "publisher": "The Tribune via Google News",
+      "source_id": "tribune",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 03:11:10 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "f8903397804d56cb",
+      "title": "Hughes Precision Advances Indias Defence Capabilities with Indigenous Sniper Ammunition Range - The Tribune",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSDlRYThGSmNPMmRyN0VQa3g5NEdQNFM2NnZWZWtIbktnZHZQcURDV1BLbnZnV0p2ZGRmeXJJbUdmM3UyR0N4SnUySmM4MEJoa1VuX2JDU3N2bzhOaGYwQXowdktYM1YycmVybVhiWUJhdkI5WVh3bUhGTS1yUkgtRGxXZ1otYVdFdHo0elNJeEpiekZ5WDh3SzJZTlZUWFZ0UWFzUTFNcnRhOEF0eTBRcDZfWmtwdjUwdEpiOVZZalhkZDdJWVhNY094d05rS3JTTk930gHXAUFVX3lxTFB5S3AyaFZ6TGF4dVpUODdnUjRZTFZvbFNjN2NjMWJsRmxqOXhUbkhKT0Z4SGFRSVhFSXEtNU9NOV9hMF9hTjFGU0FFNWpzU1hVSGtfM3dzelVRUGQybjliTXR2Wm1DdmNZdDNfeS1BS3gydk53ajJIN21WRzF3Q2JCMkZFYkE5M3hoQWltbDlFenczVzZsb3lHWGJvUjIxdDJwb1l6OGZMZDQyYWh0azlZVkVtSTVfa2pWQWdkRlpEUk9lNVY3ZFdSNTRXRzNZMV9yWi1YOWE4?oc=5",
+      "publisher": "The Tribune via Google News",
+      "source_id": "tribune",
+      "verification": "REPORTED",
+      "published_raw": "Mon, 28 Dec 2026 11:59:59 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "8127ca16f189df3f",
+      "title": "Cowardice of highest order, Defence Expert criticises Bangladesh govt over Sheikh Hasinas return - The Tribune",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUEJvUUlVNmRCVjAxUFFENk5STkFHSjJNX1BSRzRBZUlYR29wV2NPZXZaQXB1c1VKajM3Z1M3QVFWekdYanh1ZklnUG1MWVNBMjBRUVNfMXpGbjhOVnBBRFpweGNfMXhEaS16dDBpM1ZyS2JTdHlhY3ZycDZjX01VbTF5b3JuMlV4NUExTFdNdUNIQWZ3Y1Q2V29ZelVaRFZzcGlSaU5EOEc5NlpIaVRra0Iyak5TTGoxajc2UmFZS3RfWGpQSWtWZGNBYmxWWWFkanfSAdYBQVVfeXFMUGZtbzFWeEZNdWhUUml0N2JPSTRSd1pzTlAzdUhmQmVOdFdBSHBVY3g3bldnTUFLZ2hGSGJBd2J0aGlOU3F5LVlrOWZpLVYzSXVrak4wR1FBNlM3czNpS2htYjhfX3Z4WFNVSkgwS3pIcVJxZnVWdlh6STAyNVpuN25mcklpOUwyTnE0MXNmNWJhRlVncHhSemNDTFluclZRbWNVYjBJaHAyRE15VnRZaUZDMm5GaXBxN0JrT090ODlHNkoxNjF3NE5rVjREUERoRWVRN0dxdw?oc=5",
+      "publisher": "The Tribune via Google News",
+      "source_id": "tribune",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 03:27:15 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "eeb29c88160342bd",
+      "title": "Zelenskyy warns of fresh Russian missile attack ahead of next ceasefire phase, flags delays in air defence supplies - The Tribune",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObjlKcnMtOTdQejZob0YwVlM4UW9fUFYzVjBhMTFOeUg2V3lpMnVmOUNYYzd4T3lzaWdLNWxvbl9HbmdPOURkUnJiYmxxMHoxdkRuNk1YZVRITHZaVURqT19WeWJiMUpzN3NRREw3MlU0VG9VVlZjRUM2aTJSYkRXdFNvZHJod25OVm00RWprNGNldTFUc0E1TXAwOG9DeWt4d01udzZuSFktZDV5czUxQlVZTjNjQTZLSThqNjlqbTd3RkQ1SDNlWlp5NWJTRUdZNmt4ZmFGTC14ajBLY0VQRUUwWnRQODVjMTRJ0gHvAUFVX3lxTE1HeXdsSjl5aGxvZHBMcnZkaldWOUpqcXhhdGNub044LU5HRGVzYWtBN3lfd2g2Z1o1SEFCNGljWS1rZXVsc2JqMEc0NDh5NGpnTlFBZTNTQU5WbDNuUUtVb2hKM3ZwX2Z2R1RPMGY5S1hocF9TNEFHOXI5RW05SEtWa0paSGVrZ1c2NjJQLThzeG5BN1BCaUI0dU9VRE9QVzJ2VWN2ZkVCN3h2TjltRjdpM2dLblRXNG9qZEtoTDM3N2F2dWVfYzNOd3lDMG1wQlBvRzhvaEx4YWFPaXRUbi1wcVl5RVJYQjNyTEtzTUxJ?oc=5",
+      "publisher": "The Tribune via Google News",
+      "source_id": "tribune",
+      "verification": "REPORTED",
+      "published_raw": "Mon, 28 Dec 2026 23:22:14 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "a4e76ee2a66b1578",
+      "title": "Path in AI Technologies Wins Best Technology Proposal Award at DRDO’s IRDE for Intelligent EO/IR Imaging Sensors - The Tribune",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdGNMdW4ybjlSVnl0MF96Q3VxYkx5Ykg4aDFZVzVTOWRvNzFzM3FtSDBnRG5KcUZwbVlJQkNwY2dVd2RwVllYTDFSNGxNWXNiWFhSdjVzX3FyRWc0OFlYYmlnVE5zYU5BTklQazdXMU95M3RmbnBDQ3YtTEdDNzdLbTdLaFNZTGE3X0hUVUtsRUJndUlvNVJJbFNXYkVaVGNObmV2M2k3aUdfVmdTVmpDaHlqWlNfZEpWajctODNLdmFwTEtsM0xGcjY4ZFNBVlY4WjVlTUxaYjYxaUxGWlFBY3Zla3JSZ0ZmSG9V0gHvAUFVX3lxTE9DcW5mWGR6QWYtd1RUQlFNYnQ2Z0ZhMG9KY0w1eHZGQnVWRmotWUVoMEc4VG5oV0RFRjZ6TlhwV1QwbDJpcklZdkxRMG1rUG9XTGtlcEgzSExldTktZVJyRTJpUllsbHZCUkplNkR4VVMxMHExSGRQUWxyY19OdldZYjU0RUdYbTY2cG40R1hCZ1JmRGtqWnlteGdNbmdiMks5S0RMQnN6UnZ6VHdqMktnbFpDSDFLYWJ3Tm9VM0NIZjZ6OVJIY1FrMDFsNUJualRIbjlndGpxeDdIVkNxVDViNjdfQ1VpX0FHVG03M253?oc=5",
+      "publisher": "The Tribune via Google News",
+      "source_id": "tribune",
+      "verification": "REPORTED",
+      "published_raw": "Mon, 28 Dec 2026 12:48:18 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "71f140215e0fa126",
+      "title": "izmo Microsystems Delivers Custom Semiconductor Packaging for Infrared Imaging in Defence and Space - The Tribune",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNHRVdFdRNXRVRGxOQmJWV3kzNHhyNjhZZFFjVWMwcHY3WThvLWtMd2pHYXg4NW5GeUItNDZBN3plU0NCVXNLdGZ0N3J1Z1kycjFteWQtX2h3RUhjVFRHOEVIQnV3ZWVHcWNuTU9XXzM5YmhyQjQ0cTI0a0FZLXNjUEx2SnlTN255WEpwOTNjQ3hfM2pMVjBmTWdzY1RSbUVVcmxSVTZDZ1otaVkzc1BMd0hWRjh5cDNlaEJmZjhuaUctVWotVlQ2NXJLc1FPdUZGSy1hVGY5WjQ5Z2_SAd8BQVVfeXFMTmc5Y1JZNTlVQk1ZNEJlanpTc2kzZFZJRlVHZHAyc09UQmxCUWdDVzBlU2hjM3Y1WTFMNmhjbjVOaTBLUXFBeTdrY0M5dElGSndsZnFqYjF0dUdRYldFUHZHOEpTOEQ4UkF4NEFmUVZzMmpzX05VQTJtNmdwSTlTMGxpMHcyUUhmREFyalZpamNuVEY2MnVVZ0VNT3o0NDZPSy00bVAyZFNMZUQ2azdCalJKT09CYzE3LW1zZGNCNEN2VEFCWC1uNkRETzVHeGk1MUJ6QkVwc1ZBd3FRS0EyWQ?oc=5",
+      "publisher": "The Tribune via Google News",
+      "source_id": "tribune",
+      "verification": "REPORTED",
+      "published_raw": "Mon, 28 Dec 2026 06:48:22 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "ad35e803b383c284",
+      "title": "AAP put up weak defence of women’s scheme in court: Shiromani Akali Dal - The Tribune",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ3VYalg3emxvWGJHb01VelVHNmhYRDBRNEVydzNmcURYdF9VR3hOdVYxU0ZxRjF0WHExa01KaDY1SHdMbHB0VndMWGZjRVdQQTZVbEFGTm96M2JxTmdDRDQ3U2FwZGhYcmttTElWenFTZU9nZlFYWkNxV2laQTZUNFkwT2VVR3JfR0pmZXpwN1VtbXE0OWNCY3BrY1JQVnlzN2JrdWVadU9hYXFjc3dfMNIBtAFBVV95cUxQZUtEdU40N25fbm9FYXlrOFpiRTFHT1gxMF8tRlJVYUtLVm1YOUt1eHNXMU40RWdRT192M0NrZmxWdWxfai1KcS01Tkd5VjUwNE9FN2VyXzJqdTRCa3NNNGJwR0cwVWppY1VwUEl6bDhiUFBzTUR4Q0d6VnU0c1duMHhOb1VCLTBvZDhjQk15eVYtTkd5V0R1X2NwMmR4NFQtWUtYbWZNQXdkRnEzQVdueklRV1g?oc=5",
+      "publisher": "The Tribune via Google News",
+      "source_id": "tribune",
+      "verification": "REPORTED",
+      "published_raw": "Sun, 27 Dec 2026 03:42:14 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "fbb8a768e02feba8",
+      "title": "India successfully tests advanced Pinaka long-range guided rocket; Raksha Mantri congratulates DRDO - News On AIR",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSDNKR3JJM3dTWVBQSzhnUV9kcjFxUzVpdHhJeWlGMmI3cENyWlJsZ0lrdm5PaTdZUzgtMlFFeFlwcU1sNzRNXzN1TVAxeW1ZQ01NMTl1RnEtVFlZQ2NDSGZ3U201N0pCYkRJUG9RNFhLUk80dUtqcWxURkx1S3pFcU44VkpDWHhzUVdaaFZyWXZqX09Na2xNSTJrc0g1Z3MtZWowcTJWQVJOZWFYTWRrWnoyQVlJX29tZEJNZE0xNm5odw?oc=5",
+      "publisher": "Google News (India)",
+      "source_id": "gnews_drdo",
+      "verification": "REPORTED",
+      "published_raw": "Wed, 30 Dec 2026 01:06:00 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "ecef56041a1ffb63",
+      "title": "Egypt eyes BrahMos missiles, explores joint production and defence technology cooperation with India - Organiser",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcmZieUgzYTBSbXhQSkRiMHl4NENHanVpRVNQa3BfZzQ2QTY5cEhKeUlCNnZjX1ZHc25TeVpZUXFpYjJkbVdqcHpaTENLNGRkOHViUW9fbkZ2MmtlVmowZ0RFTFJaSm5FbFlPYzd6WUhlYWMzWGNRRjRWTGp6OU80eVEzUVdfX2czRGdJV2RUNEJscXRidlhlaWFReW15WjdtWlNOVGFucmpVb19qaGpoczNONms3Y1NENmh3blRuenpVRG4zRkozNFUtaHBQY2tUTWpmSTdlX2EwSy1MUmNnWHhR0gHnAUFVX3lxTE1YMDZ2QktWS3R2bDBuSzdPTGhfb0RJOTlERmIxSVVnaTRqYzdQRkZ4bnlyT1Vkak83eGR2V0N3UndfMUhoZTU2YlAyVzd4VlhOVEZxZVcwTURhT3RfMnhQeTNjZ1RJS2thaFRtSGFkZVVMTGs2R1ZxSUYtVDFIT1d4SEFIc241VW5DZElFYlBjdHBLZkdfTjVMZXE5X2ZhQUc5aHF0dmQxUmprOVNnOXVvU25KbDMwOVpwbWhMbXpFYzVlZzl3QTJLRHV3RjdONlE5Z2VZOExPcUtIWE9rSDg5LTBKaWhtWQ?oc=5",
+      "publisher": "Google News (India)",
+      "source_id": "gnews_drdo",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 11:33:53 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "dbd3adceacfe9a6c",
+      "title": "DRDO tests advanced Pinaka rocket, sharpening India’s long-range precision strike capability - Indiablooms",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSExIVDEyQnVOSTh6ZHBIOElWU2NkMk9kdlFhSUVNNDNYY3BzWmRZLXhiR1YzV2Y1TnNOSTNDMDA3TXQwQmlid0ZUYmhBbVY4ajVLajdMTkFuVnhBUkxNckNtSVJxWkhha1B5UVdhZkhNa1pKbmp6YXZlcjZOY2IxX2ViTHBtNG5fOG1SM2pyZTlHMVhCMGlhRmFnWklQNEJCcmJDQ0JXQThQaVh1ZmNuUnVPWGZWYkdsalZsSXROc1ZBYmFTZTBwNFY0aw?oc=5",
+      "publisher": "Google News (India)",
+      "source_id": "gnews_drdo",
+      "verification": "REPORTED",
+      "published_raw": "Tue, 29 Dec 2026 18:35:57 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
+    {
+      "id": "de52766ace90eb45",
+      "title": "DRDO conducts successful deep-dive trials of High Endurance Autonomous Underwater Vehicle - ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdUg0cUVMTHNzYldxVzJDd09rdWk1M3NKWFdzVUJsaEN5QWRtVEhrbjNGSllYQTVVNnVZUkNYUmpSbF96cmpuVUhvWDZqU3c3OXA2WFJQczF6Yk5OMXc2cG1CMnBTRUVHUURvamNEVTRGOFdJSnlYRXp2X0RzLTRLUjVaZjZzR0NvZDFyZm5mWG8zQ0N2cU9wRjIzS0RaNjlmUnpyTDdsbDRzdnFSSGpBcnhEWUpuelIyR211a25veUtxZmw2a0RFVUs3NDk5c3p3WTFnQnZZSXoxaFZqM1pIcWNGd2NMRWozTlE?oc=5",
+      "publisher": "ANI via Google News",
+      "source_id": "ani_search",
+      "verification": "REPORTED",
+      "published_raw": "Fri, 25 Dec 2026 08:35:00 GMT",
+      "fetched_at_ist": "30 Dec 2026, 07:37 AM IST",
+      "status": "review_queue"
+    },
     {
       "id": "2e978b071e947a4b",
       "title": "भारत की राष्ट्रपति राउरकेला में बीजू पटनायक प्रौद्योगिकी विश्वविद्यालय के दीक्षांत समारोह में शामिल हुईं",
