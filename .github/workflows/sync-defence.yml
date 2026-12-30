@@ -37,9 +37,20 @@ jobs:
         run: |
           python3 - <<'PY' >> "$GITHUB_OUTPUT"
           import json, time, os
-          last = json.load(open('data.json')).get('saved', 0)
+          from datetime import datetime
+          data = json.load(open("data.json"))
+          last = data.get("saved", 0) / 1000
           recovery = os.environ['SCHEDULE'].startswith('37 ')
-          if not recovery or time.time() - last / 1000 >= 6 * 3600:
+          retry = not recovery or time.time() - last >= 6 * 3600
+          if recovery and not retry:
+              try:
+                  saved = json.load(open("official-feed.json"))
+                  retry = any(not f["ok"] and f["key"] in saved and
+                              datetime.fromisoformat(saved[f["key"]]["checked"]).timestamp() > last
+                              for f in data.get("feeds", []))
+              except (OSError, KeyError, TypeError, ValueError):
+                  pass
+          if retry:
               print("due=yes")
           PY
 

@@ -2,7 +2,7 @@ import unittest
 from unittest.mock import patch
 from datetime import datetime, timedelta
 
-from sources import IST, SOURCES, archive, collect_one, feed
+from sources import IST, SOURCES, archive, backup_archive, collect_one, feed
 from matching import accept, match
 from sync_sources import build
 
@@ -37,6 +37,26 @@ class PipelineTest(unittest.TestCase):
         self.assertEqual(read.call_count, 2)
         self.assertEqual(state["routes"], {"direct":"failed","alternate":"read"})
         self.assertEqual(rows[0]["verification"], "OFFICIAL")
+        self.assertEqual(rows[0]["published_raw"][:10], "2026-12-28")
+
+    def test_backup_age_and_provenance(self):
+        import json
+        from unittest.mock import Mock
+        source = next(x for x in SOURCES if x[0]=="pib")
+        check = NOW - timedelta(minutes=15)
+        cache = {"pib": {"url":source[-1], "checked":check.isoformat(), "entries":[
+            ["Indian Navy inducts INS Amini", "https://www.pib.gov.in/press?PRID=1", "28 Dec 2026"],
+            ["Indian Navy inducts INS Amini", "https://fake.org/1", "29 Dec 2026"]]}}
+        path = Mock()
+        path.read_text.return_value = json.dumps(cache)
+        self.assertIsNone(backup_archive("pib", NOW + timedelta(hours=4), path))
+        self.assertIsNone(backup_archive("pib", NOW - timedelta(hours=1), path))
+        saved = backup_archive("pib", NOW, path)
+        with patch("sources.download", side_effect=TimeoutError()), patch("sources.backup_archive", return_value=saved), self.assertLogs(level="WARNING"):
+            _, rows, info = collect_one(source, NOW, accept)
+        self.assertEqual(info["status"], "archive")
+        self.assertEqual(info["collected"], int(check.timestamp()*1000))
+        self.assertEqual(len(rows), 1)
         self.assertEqual(rows[0]["published_raw"][:10], "2026-12-28")
 
     def test_repeat_and_outage(self):

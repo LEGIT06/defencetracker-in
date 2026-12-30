@@ -10,6 +10,32 @@ export const due = stamp => !stamp || Date.now() - stamp > 7 * 3600000;
 
 let pending;
 let latestStamp = 0;
+const cacheKey = "defencetracker-in:public-snapshot:v2";
+function validate(data) {
+  if (![data.projects, data.events, data.scans, data.feeds].every(rows => Array.isArray(rows) && rows.length)) {
+    throw Error("Incomplete snapshot");
+  }
+  const ids = new Set(data.projects.map(p => p.id));
+  const reviewed = new Set(data.events.filter(e => !e.auto).map(e => e.project));
+  if (ids.size !== data.projects.length ||
+      data.projects.some(p => !reviewed.has(p.id) || ![p.id, p.name, p.category, p.service].every(x => typeof x === "string" && x)) ||
+      data.events.some(e => !ids.has(e.project) || !e.title || !e.status || !e.source || !/^\d{4}-\d{2}-\d{2}$/.test(e.published)) ||
+      data.scans.some(scan => !Array.isArray(scan.sources) || !Array.isArray(scan.failed)) ||
+      ![data.briefing, data.changes].every(Array.isArray)) throw Error("Invalid snapshot");
+  const stamp = data.scans[0].stamp;
+  if (!Number.isSafeInteger(stamp) || stamp <= 0 || stamp !== data.saved || stamp < latestStamp) throw Error("Stale snapshot");
+  latestStamp = stamp;
+  return data;
+}
+
+export function savedTracker(fallback) {
+  try {
+    return validate(JSON.parse(localStorage.getItem(cacheKey)));
+  } catch {
+    return fallback;
+  }
+}
+
 export function loadTracker(manual) {
   if (pending) return pending;
   pending = (async () => {
@@ -21,13 +47,8 @@ export function loadTracker(manual) {
       url.searchParams.set("v", manual ? Date.now() : Math.floor(Date.now() / 300000));
       const response = await fetch(url, {cache:"no-store", signal:controller.signal});
       if (!response.ok) throw Error("Tracker unavailable");
-      const data = await response.json();
-      if (!data.projects?.length || !data.events?.length || !Array.isArray(data.scans)) throw Error("Invalid snapshot");
-      const ids = new Set(data.projects.map(p => p.id));
-      if (data.events.some(e => !ids.has(e.project) || !e.title || !e.published)) throw Error("Incomplete snapshot");
-      const stamp = data.scans[0]?.stamp || 0;
-      if (stamp < latestStamp) throw Error("Older snapshot");
-      latestStamp = stamp;
+      const data = validate(await response.json());
+      try { localStorage.setItem(cacheKey, JSON.stringify(data)); } catch { /* storage is optional */ }
       return data;
     } finally {
       clearTimeout(timer);
@@ -60,8 +81,9 @@ export function Briefing({data, busy, reload, keyword, publisher, confidence, fi
       h("h2", null, "Latest source reports"),
       h("button", {className:"btn", disabled:busy, onClick:reload}, busy ? "Loading…" : "Reload")),
     h("p", {className:"meta" + (offline || due(stamp) ? " warning" : "")},
-      offline ? "Reload failed. Showing saved records." : !stamp ? "Loading source history…" :
-      (due(stamp) ? "Check overdue · " : "") + "Last check " + lastCheck(stamp) + " · Every 6 hours"),
+      offline ? "Reload failed. Showing saved records." + (stamp ? " Last check " + lastCheck(stamp) : "") : !stamp ? "Loading source history…" :
+      (due(stamp) ? "Check overdue · " : "") + "Last check " + lastCheck(stamp) + " · Every 6 hours" +
+      (data.scans[0].failed.length ? " · " + data.scans[0].failed.length + " unavailable" : "")),
     !filtered && stories.slice(0,limit).map(article),
     !filtered && stories.length > limit && h("button", {className:"link", onClick:()=>setLimit(limit+10)}, "More reports ↓"),
     !filtered && limit > 3 && h("button", {className:"link", onClick:()=>setLimit(3)}, "Show less ↑"));
@@ -73,11 +95,13 @@ export function Checks({data}) {
     h("p", null, "Open a publisher for recent coverage. Indexed reports come via Google News."),
     (data.feeds || []).map(source => {
       const history = data.sourceItems?.[source.key] || [];
-      const status = ({direct:"Direct",index:"Indexed",no_matches:"No matches",empty:"Empty feed",unavailable:"Unavailable"})[source.status] || "Unknown";
+      const status = ({direct:"Direct",archive:"Official archive",index:"Indexed",no_matches:"No matches",empty:"Empty feed",unavailable:"Unavailable"})[source.status] || "Unknown";
       return h("details", {key:source.name},
         h("summary", null, h("strong", null, source.name), h("span",{className:"meta"},status)),
         h("p", null, source.lastGood ? "Last read " + lastCheck(source.lastGood) : "No successful read yet",
           source.latest ? " · Latest publication " + prettyDate(source.latest) : "",
+          source.routes?.backup === "read" ? " · Official archive from backup check" :
+          source.routes?.alternate === "read" ? " · Alternate official archive" :
           source.routes?.direct === "failed" ? " · Direct feed unavailable" : ""),
         history.map(article));
     }));

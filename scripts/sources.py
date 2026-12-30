@@ -1,12 +1,14 @@
 """Public, dated sources for the India programme tracker. No API keys required."""
 import calendar
 import html
+import json
 import logging
 import re
 import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from hashlib import sha256
+from pathlib import Path
 from urllib.parse import parse_qs, urlencode, urljoin, urlsplit
 
 import feedparser
@@ -129,6 +131,24 @@ def indexed(domain):
     return feed(download(url, "news.google.com"), domain)
 
 
+def backup_archive(sid, now, path=Path("official-feed.json")):
+    """Read a separate collector's output only when recent and from the official list."""
+    try:
+        saved = json.loads(path.read_text(encoding="utf8"))[sid]
+        checked = datetime.fromisoformat(saved["checked"])
+        if not timedelta(0) <= now - checked <= timedelta(hours=3):
+            return None
+        if saved["url"] not in {url for key, _, _, url in SOURCES if key == sid} | {ALTERNATE_ARCHIVES[sid]}:
+            return None
+        entries = saved["entries"]
+        if not isinstance(entries, list) or not 0 < len(entries) <= 400 or not all(
+                isinstance(row, list) and len(row) == 3 and all(isinstance(v, str) and v for v in row) for row in entries):
+            return None
+        return checked, entries
+    except (OSError, KeyError, ValueError, TypeError):
+        return None
+
+
 def collect_one(source, now, accept):
     sid, name, domain, url = source
     rows, routes = {}, {}
@@ -158,10 +178,25 @@ def collect_one(source, now, accept):
         except Exception as exc:
             routes[route] = "failed"
             logging.warning("%s %s: %s", name, route, str(exc)[:150])
+    archive_time = None
+    if sid in OFFICIAL and not rows and "read" not in routes.values():
+        fallback = backup_archive(sid, now)
+        if fallback:
+            archive_time, entries = fallback
+            for title, link, stamp in entries:
+                record = accept(sid, title, link, stamp, "direct", archive_time)
+                if record:
+                    rows[record["id"]] = record
+            routes["backup"] = "read"
     status = ("direct" if any(r["via"] == "direct" for r in rows.values()) else "index") if rows else (
         "no_matches" if "read" in routes.values() else "empty" if "empty" in routes.values() else "unavailable")
+    if archive_time and rows:
+        status = "archive"
     logging.info("%s: %s, %s eligible, %s", name, status, len(rows), routes)
-    return sid, list(rows.values()), {"name": name, "status": status, "read": len(rows), "routes": routes}
+    info = {"name": name, "status": status, "read": len(rows), "routes": routes}
+    if archive_time:
+        info["collected"] = int(archive_time.timestamp()*1000)
+    return sid, list(rows.values()), info
 
 
 def collect(now, accept):

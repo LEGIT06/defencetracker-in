@@ -12,6 +12,8 @@ from sources import IST, NAMES, collect, trusted
 
 DATA, UPDATES, STATE = map(Path, ("data.json", "updates.json", "sync_state.json"))
 TIME_FMT = "%d %b %Y, %I:%M %p IST"
+USABLE = ("direct", "index", "archive")
+READ = (*USABLE, "no_matches")
 
 
 def migrate(item, now):
@@ -78,7 +80,7 @@ def build(data, old, checks, now):
     health = {}
     for sid, fresh, info in checks:
         prior = old.get("source_health", {}).get(sid, {})
-        info["last_good"] = stamp if info["status"] in ("direct", "index", "no_matches") else prior.get("last_good")
+        info["last_good"] = info.get("collected", stamp) if info["status"] in READ else prior.get("last_good")
         info["latest"] = max((r["published_raw"][:10] for r in fresh), default=None)
         info["new_items"] = 0
         for r in fresh:
@@ -90,7 +92,7 @@ def build(data, old, checks, now):
                 info["new_items"] += 1
             rows[r["id"]] = r
         health[sid] = info
-    if not any(i["status"] in ("direct","index") for i in health.values()):
+    if not any(i["status"] in USABLE for i in health.values()):
         raise RuntimeError("No usable sources. Preserving the previous publication.")
     ordered = sorted(rows.values(), key=lambda x: x["published_raw"], reverse=True)[:600]
     base = [e for e in data["events"] if not e.get("auto")]
@@ -159,7 +161,7 @@ def build(data, old, checks, now):
     data["sourceItems"] = {sid: [dict(title=r["title"], url=r["url"], published=r["published_raw"][:10], via=r["via"])
                                        for r in ordered if r["source_id"] == sid][:12] for sid in health}
     data["pending"] = 0
-    data["feeds"] = [dict(key=sid, name=i["name"], ok=i["status"] in ("direct","index","no_matches"),
+    data["feeds"] = [dict(key=sid, name=i["name"], ok=i["status"] in READ,
                           count=i["read"], latest=i["latest"], lastGood=i["last_good"], status=i["status"], routes=i["routes"])
                      for sid,i in health.items()]
     unavailable = [f["name"] for f in data["feeds"] if not f["ok"]]
