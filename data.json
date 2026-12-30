@@ -2776,6 +2776,33 @@
   ],
   "scans": [
     {
+      "stamp": 1798671937000,
+      "added": 2,
+      "sources": [
+        "ET Defence",
+        "ThePrint",
+        "Raksha Anirveda",
+        "Indian Express",
+        "Hindustan Times",
+        "India Today",
+        "Times of India",
+        "The Tribune",
+        "ANI",
+        "Livefist Defence",
+        "HAL",
+        "BEL",
+        "Mazagon Dock",
+        "GRSE",
+        "BDL",
+        "Ministry of Defence"
+      ],
+      "failed": [
+        "PIB",
+        "DRDO press archive"
+      ],
+      "summary": "16 of 18 sources read. 5 project reports in the current feed."
+    },
+    {
       "stamp": 1798638150000,
       "added": 0,
       "sources": [
@@ -2933,34 +2960,32 @@
       "summary": "18 of 18 sources read. 7 project reports in the current feed."
     }
   ],
-  "saved": 1798638150000,
+  "saved": 1798671937000,
   "feeds": [
     {
       "key": "pib",
       "name": "PIB",
-      "ok": true,
-      "count": 22,
-      "latest": "2026-12-29",
+      "ok": false,
+      "count": 0,
+      "latest": null,
       "lastGood": 1798638093000,
-      "status": "archive",
+      "status": "unavailable",
       "routes": {
         "direct": "failed",
-        "alternate": "failed",
-        "backup": "read"
+        "alternate": "failed"
       }
     },
     {
       "key": "drdo",
       "name": "DRDO press archive",
-      "ok": true,
+      "ok": false,
       "count": 0,
       "latest": null,
       "lastGood": 1798638102000,
-      "status": "no_matches",
+      "status": "unavailable",
       "routes": {
         "direct": "failed",
-        "alternate": "failed",
-        "backup": "read"
+        "alternate": "failed"
       }
     },
     {
@@ -2969,7 +2994,7 @@
       "ok": true,
       "count": 4,
       "latest": "2026-12-30",
-      "lastGood": 1798638150000,
+      "lastGood": 1798671937000,
       "status": "direct",
       "routes": {
         "direct": "read"
@@ -2981,7 +3006,7 @@
       "ok": true,
       "count": 8,
       "latest": "2026-12-29",
-      "lastGood": 1798638150000,
+      "lastGood": 1798671937000,
       "status": "direct",
       "routes": {
         "direct": "read"
@@ -2992,8 +3017,8 @@
       "name": "Raksha Anirveda",
       "ok": true,
       "count": 10,
-      "latest": "2026-12-29",
-      "lastGood": 1798638150000,
+      "latest": "2026-12-30",
+      "lastGood": 1798671937000,
       "status": "direct",
       "routes": {
         "direct": "read"
@@ -3003,12 +3028,12 @@
       "key": "indian_express",
       "name": "Indian Express",
       "ok": true,
-      "count": 0,
-      "latest": null,
-      "lastGood": 1798638150000,
-      "status": "no_matches",
+      "count": 1,
+      "latest": "2026-12-31",
+      "lastGood": 1798671937000,
+      "status": "index",
       "routes": {
-        "direct": "failed",
+        "direct": "read",
         "index": "read"
       }
     },
@@ -3016,12 +3041,13 @@
       "key": "hindustan_times",
       "name": "Hindustan Times",
       "ok": true,
-      "count": 1,
+      "count": 3,
       "latest": "2026-12-30",
-      "lastGood": 1798638150000,
-      "status": "direct",
+      "lastGood": 1798671937000,
+      "status": "index",
       "routes": {
-        "direct": "read"
+        "direct": "read",
+        "index": "read"
       }
     },
     {
@@ -3030,7 +3056,7 @@
       "ok": true,
       "count": 3,
       "latest": "2026-12-30",
-      "lastGood": 1798638150000,
+      "lastGood": 1798671937000,
       "status": "index",
       "routes": {
         "direct": "read",
@@ -3043,7 +3069,7 @@
       "ok": true,
       "count": 7,
       "latest": "2026-12-30",
-      "lastGood": 1798638150000,
+      "lastGood": 1798671937000,
       "status": "index",
       "routes": {
         "direct": "read",
@@ -3056,7 +3082,7 @@
       "ok": true,
       "count": 4,
       "latest": "2026-12-30",
-      "lastGood": 1798638150000,
+      "lastGood": 1798671937000,
       "status": "index",
       "routes": {
         "direct": "failed",
@@ -3069,7 +3095,7 @@
       "ok": true,
       "count": 5,
       "latest": "2026-12-29",
-      "lastGood": 1798638150000,
+      "lastGood": 1798671937000,
       "status": "index",
       "routes": {
         "index": "read"
@@ -3081,7 +3107,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798638150000,
+      "lastGood": 1798671937000,
       "status": "no_matches",
       "routes": {
         "direct": "read",
@@ -3094,7 +3120,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798638150000,
+      "lastGood": 1798671937000,
       "status": "no_matches",
       "routes": {
         "index": "read"
@@ -3106,7 +3132,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798638150000,
+      "lastGood": 1798671937000,
       "status": "no_matches",
       "routes": {
         "index": "read"
@@ -3118,7 +3144,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798638150000,
+      "lastGood": 1798671937000,
       "status": "no_matches",
       "routes": {
         "index": "read"
@@ -3130,7 +3156,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798638150000,
+      "lastGood": 1798671937000,
       "status": "no_matches",
       "routes": {
         "index": "read"
@@ -3142,7 +3168,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798638150000,
+      "lastGood": 1798671937000,
       "status": "no_matches",
       "routes": {
         "index": "read"
@@ -3154,7 +3180,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798638150000,
+      "lastGood": 1798671937000,
       "status": "no_matches",
       "routes": {
         "index": "read"
@@ -3162,6 +3188,22 @@
     }
   ],
   "changes": [
+    {
+      "kind": "Added",
+      "stamp": 1798671937000,
+      "id": "news-602ad47bcb56940d739e",
+      "title": "Built by two Pune DRDO facilities, Pinaka guided rocket tested at its maximum range",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOd2h4S0hGT3dHMU1qbTdYVHRieXpFWF9Dc0oxbHNSSjJSOTRsN2Z5aHhRSFpxRWlsU1hrMkpGdGtMU2FVZzlMTVpCTjY4bEJjTExSZ3c5Z3RPSVNCVW5kbG9FM01PMTdGTnhxOVdUWk5hMXJYRGs5Qi1DeFpkNjJxZzk0SGk5VGgzbnZuQ2RHV0RKQmc5UGt3MFRjb3RsRUxYTzltNHo0aUpRYzcxOW41aE4wdzV3VFVQdzREeWppQkNMc2NLTzN3WHdMTnJQbkJ3aGNNN9IB2wFBVV95cUxQc2ltb0d6RDhpVTA1SWpkR01WLWtwNWUwVEFtQzhYQzNUV3JJNnBoekZXazNla1dZYVpidDhhaHBxTS1uaDBHZ1VraEFuZXpROGdITEwzNENidjIzek01VzY2Y0Jtd1hZTjl1aGhwNVdqeFRZS1I0dDF4cGRkbEw4X0RlWWEtcUdCUk9waVlSSGYtV253dFJmTVdqRmxUWGZYU0F0ZksyWkpXTVAtTWI4b1VkUlF5NmVXTVBGaDcybzdJNXBxWDhTMHdyWVk3Q3pCZVZMdk13bkozeXc",
+      "source": "Indian Express"
+    },
+    {
+      "kind": "Added",
+      "stamp": 1798671937000,
+      "id": "news-6c759f9d72ffc85ab4c3",
+      "title": "DRDO Successfully Flight-Tests Advanced Version of Pinaka Long Range Guided Rocket",
+      "url": "https://raksha-anirveda.com/drdo-successfully-flight-tests-advanced-version-of-pinaka-long-range-guided-rocket/",
+      "source": "Raksha Anirveda"
+    },
     {
       "kind": "Added",
       "stamp": 1798638114000,
@@ -3285,14 +3327,6 @@
     {
       "kind": "Added",
       "stamp": 1798597460000,
-      "id": "news-1a9c9a41768368e43654",
-      "title": "DRDO test-fires advanced version of Pinaka long-range guided rocket; MoD calls it major milestone",
-      "url": "https://www.hindustantimes.com/india-news/drdo-test-fires-advanced-version-of-pinaka-long-range-guided-rocket-mod-calls-it-major-milestone-101798573112345.html",
-      "source": "Hindustan Times"
-    },
-    {
-      "kind": "Added",
-      "stamp": 1798597460000,
       "id": "news-86fbac85ec7b95380066",
       "title": "Hughes Precision Advances India’s Defence Capabilities with Indigenous Sniper Ammunition Range",
       "url": "https://raksha-anirveda.com/hughes-precision-advances-indias-defence-capabilities-with-indigenous-sniper-ammunition-range/",
@@ -3351,6 +3385,30 @@
   "editor": false,
   "briefing": [
     {
+      "id": "news-602ad47bcb56940d739e",
+      "title": "Built by two Pune DRDO facilities, Pinaka guided rocket tested at its maximum range",
+      "source": "Indian Express",
+      "published": "2026-12-31",
+      "published_at": "2026-12-31T00:17:18+05:30",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOd2h4S0hGT3dHMU1qbTdYVHRieXpFWF9Dc0oxbHNSSjJSOTRsN2Z5aHhRSFpxRWlsU1hrMkpGdGtMU2FVZzlMTVpCTjY4bEJjTExSZ3c5Z3RPSVNCVW5kbG9FM01PMTdGTnhxOVdUWk5hMXJYRGs5Qi1DeFpkNjJxZzk0SGk5VGgzbnZuQ2RHV0RKQmc5UGt3MFRjb3RsRUxYTzltNHo0aUpRYzcxOW41aE4wdzV3VFVQdzREeWppQkNMc2NLTzN3WHdMTnJQbkJ3aGNNN9IB2wFBVV95cUxQc2ltb0d6RDhpVTA1SWpkR01WLWtwNWUwVEFtQzhYQzNUV3JJNnBoekZXazNla1dZYVpidDhhaHBxTS1uaDBHZ1VraEFuZXpROGdITEwzNENidjIzek01VzY2Y0Jtd1hZTjl1aGhwNVdqeFRZS1I0dDF4cGRkbEw4X0RlWWEtcUdCUk9waVlSSGYtV253dFJmTVdqRmxUWGZYU0F0ZksyWkpXTVAtTWI4b1VkUlF5NmVXTVBGaDcybzdJNXBxWDhTMHdyWVk3Q3pCZVZMdk13bkozeXc",
+      "via": "index",
+      "confidence": "Reported",
+      "fetched_at": "2026-12-31T04:35:37+05:30",
+      "related": true
+    },
+    {
+      "id": "news-6c759f9d72ffc85ab4c3",
+      "title": "DRDO Successfully Flight-Tests Advanced Version of Pinaka Long Range Guided Rocket",
+      "source": "Raksha Anirveda",
+      "published": "2026-12-30",
+      "published_at": "2026-12-30T21:22:06+05:30",
+      "url": "https://raksha-anirveda.com/drdo-successfully-flight-tests-advanced-version-of-pinaka-long-range-guided-rocket/",
+      "via": "direct",
+      "confidence": "Reported",
+      "fetched_at": "2026-12-31T04:35:37+05:30",
+      "related": true
+    },
+    {
       "id": "news-23c4d8a85582e5fab53d",
       "title": "India gears up for reusable test rocket",
       "source": "ET Defence",
@@ -3360,18 +3418,6 @@
       "fetched_at": "2026-12-30T19:11:54+05:30",
       "confidence": "Reported",
       "via": "direct"
-    },
-    {
-      "id": "news-1a9c9a41768368e43654",
-      "title": "DRDO test-fires advanced version of Pinaka long-range guided rocket; MoD calls it major milestone",
-      "source": "Hindustan Times",
-      "published": "2026-12-30",
-      "published_at": "2026-12-30T01:08:31+05:30",
-      "url": "https://www.hindustantimes.com/india-news/drdo-test-fires-advanced-version-of-pinaka-long-range-guided-rocket-mod-calls-it-major-milestone-101798573112345.html",
-      "via": "direct",
-      "confidence": "Reported",
-      "fetched_at": "2026-12-30T04:47:00+05:30",
-      "related": true
     },
     {
       "id": "news-df4059ea8197003af0b9",
@@ -3763,6 +3809,12 @@
     ],
     "raksha_anirveda": [
       {
+        "title": "DRDO Successfully Flight-Tests Advanced Version of Pinaka Long Range Guided Rocket",
+        "url": "https://raksha-anirveda.com/drdo-successfully-flight-tests-advanced-version-of-pinaka-long-range-guided-rocket/",
+        "published": "2026-12-30",
+        "via": "direct"
+      },
+      {
         "title": "Hughes Precision Advances India’s Defence Capabilities with Indigenous Sniper Ammunition Range",
         "url": "https://raksha-anirveda.com/hughes-precision-advances-indias-defence-capabilities-with-indigenous-sniper-ammunition-range/",
         "published": "2026-12-29",
@@ -3827,15 +3879,15 @@
         "url": "https://raksha-anirveda.com/mech-tech2-0-advances-23-indigenous-defence-projects/",
         "published": "2026-12-16",
         "via": "direct"
-      },
-      {
-        "title": "Project 75I: The Transfer Test",
-        "url": "https://raksha-anirveda.com/project-75i-the-transfer-test/",
-        "published": "2026-12-03",
-        "via": "direct"
       }
     ],
     "indian_express": [
+      {
+        "title": "Built by two Pune DRDO facilities, Pinaka guided rocket tested at its maximum range",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOd2h4S0hGT3dHMU1qbTdYVHRieXpFWF9Dc0oxbHNSSjJSOTRsN2Z5aHhRSFpxRWlsU1hrMkpGdGtMU2FVZzlMTVpCTjY4bEJjTExSZ3c5Z3RPSVNCVW5kbG9FM01PMTdGTnhxOVdUWk5hMXJYRGs5Qi1DeFpkNjJxZzk0SGk5VGgzbnZuQ2RHV0RKQmc5UGt3MFRjb3RsRUxYTzltNHo0aUpRYzcxOW41aE4wdzV3VFVQdzREeWppQkNMc2NLTzN3WHdMTnJQbkJ3aGNNN9IB2wFBVV95cUxQc2ltb0d6RDhpVTA1SWpkR01WLWtwNWUwVEFtQzhYQzNUV3JJNnBoekZXazNla1dZYVpidDhhaHBxTS1uaDBHZ1VraEFuZXpROGdITEwzNENidjIzek01VzY2Y0Jtd1hZTjl1aGhwNVdqeFRZS1I0dDF4cGRkbEw4X0RlWWEtcUdCUk9waVlSSGYtV253dFJmTVdqRmxUWGZYU0F0ZksyWkpXTVAtTWI4b1VkUlF5NmVXTVBGaDcybzdJNXBxWDhTMHdyWVk3Q3pCZVZMdk13bkozeXc",
+        "published": "2026-12-31",
+        "via": "index"
+      },
       {
         "title": "Air Force inducts indigenous trainer aircraft Ankur",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQURka1NUcVFrRm5VNVVEc0pYdnBHWVJxem9RT294bkNMcDBYOHBTZG9oYUtqaU9VX1dYbEN1YnNTOU5SbUQzZU5TcFdRZ2tQbnVzeXVUczhPR1JadFJ3Zml3VjBXZzU1UVloOGJfaFY5dy0yV21JV0k4ZjBsaVA5UnpaVGJtMDlVN2h3cVBQTEROSC14dDVxVlNDT21jWkRuU3E00gGqAUFVX3lxTE5ETElKZGFaSU9WZGZQVkRmMFQzYWh4U25jRm5IVzFYSlZvTXlpMlJoTElSbzlJLS1hZUVrM2VMbXllOXZSbzQ5dGQ2V0pUc3Z1cFYyRXZreDNfVndjM1ZmNFNuNUJ2TDQtMFJSUm1yYjJQNkxUd0p4TFJKclNzdlRVSllVb0hydnhUUUhKeWFNTmF6b3BGRE5YV29EMVhUbFhwRF8wMTVpX25R",

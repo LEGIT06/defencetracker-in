@@ -1,32 +1,28 @@
 {
-  "last_sync_ist": "30 Dec 2026, 07:12 PM IST",
-  "total_records": 84,
-  "new_this_run": 4,
+  "last_sync_ist": "31 Dec 2026, 04:35 AM IST",
+  "total_records": 89,
+  "new_this_run": 6,
   "source_health": {
     "pib": {
       "name": "PIB",
-      "status": "archive",
-      "read": 22,
-      "routes": {
-        "direct": "failed",
-        "alternate": "failed",
-        "backup": "read"
-      },
-      "collected": 1798638093000,
-      "last_good": 1798638093000,
-      "latest": "2026-12-29",
-      "new_items": 3
-    },
-    "drdo": {
-      "name": "DRDO press archive",
-      "status": "no_matches",
+      "status": "unavailable",
       "read": 0,
       "routes": {
         "direct": "failed",
-        "alternate": "failed",
-        "backup": "read"
+        "alternate": "failed"
       },
-      "collected": 1798638102000,
+      "last_good": 1798638093000,
+      "latest": null,
+      "new_items": 0
+    },
+    "drdo": {
+      "name": "DRDO press archive",
+      "status": "unavailable",
+      "read": 0,
+      "routes": {
+        "direct": "failed",
+        "alternate": "failed"
+      },
       "last_good": 1798638102000,
       "latest": null,
       "new_items": 0
@@ -38,7 +34,7 @@
       "routes": {
         "direct": "read"
       },
-      "last_good": 1798638150000,
+      "last_good": 1798671937000,
       "latest": "2026-12-30",
       "new_items": 0
     },
@@ -49,7 +45,7 @@
       "routes": {
         "direct": "read"
       },
-      "last_good": 1798638150000,
+      "last_good": 1798671937000,
       "latest": "2026-12-29",
       "new_items": 1
     },
@@ -60,32 +56,33 @@
       "routes": {
         "direct": "read"
       },
-      "last_good": 1798638150000,
-      "latest": "2026-12-29",
-      "new_items": 0
+      "last_good": 1798671937000,
+      "latest": "2026-12-30",
+      "new_items": 1
     },
     "indian_express": {
       "name": "Indian Express",
-      "status": "no_matches",
-      "read": 0,
+      "status": "index",
+      "read": 1,
       "routes": {
-        "direct": "failed",
+        "direct": "read",
         "index": "read"
       },
-      "last_good": 1798638150000,
-      "latest": null,
-      "new_items": 0
+      "last_good": 1798671937000,
+      "latest": "2026-12-31",
+      "new_items": 1
     },
     "hindustan_times": {
       "name": "Hindustan Times",
-      "status": "direct",
-      "read": 1,
+      "status": "index",
+      "read": 3,
       "routes": {
-        "direct": "read"
+        "direct": "read",
+        "index": "read"
       },
-      "last_good": 1798638150000,
+      "last_good": 1798671937000,
       "latest": "2026-12-30",
-      "new_items": 0
+      "new_items": 3
     },
     "india_today": {
       "name": "India Today",
@@ -95,7 +92,7 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798638150000,
+      "last_good": 1798671937000,
       "latest": "2026-12-30",
       "new_items": 0
     },
@@ -107,7 +104,7 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798638150000,
+      "last_good": 1798671937000,
       "latest": "2026-12-30",
       "new_items": 0
     },
@@ -119,7 +116,7 @@
         "direct": "failed",
         "index": "read"
       },
-      "last_good": 1798638150000,
+      "last_good": 1798671937000,
       "latest": "2026-12-30",
       "new_items": 0
     },
@@ -130,7 +127,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798638150000,
+      "last_good": 1798671937000,
       "latest": "2026-12-29",
       "new_items": 0
     },
@@ -142,7 +139,7 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798638150000,
+      "last_good": 1798671937000,
       "latest": null,
       "new_items": 0
     },
@@ -153,7 +150,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798638150000,
+      "last_good": 1798671937000,
       "latest": null,
       "new_items": 0
     },
@@ -164,7 +161,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798638150000,
+      "last_good": 1798671937000,
       "latest": null,
       "new_items": 0
     },
@@ -175,7 +172,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798638150000,
+      "last_good": 1798671937000,
       "latest": null,
       "new_items": 0
     },
@@ -186,7 +183,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798638150000,
+      "last_good": 1798671937000,
       "latest": null,
       "new_items": 0
     },
@@ -197,7 +194,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798638150000,
+      "last_good": 1798671937000,
       "latest": null,
       "new_items": 0
     },
@@ -208,12 +205,48 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798638150000,
+      "last_good": 1798671937000,
       "latest": null,
       "new_items": 0
     }
   },
   "records": [
+    {
+      "id": "602ad47bcb56940d739e",
+      "title": "Built by two Pune DRDO facilities, Pinaka guided rocket tested at its maximum range",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOd2h4S0hGT3dHMU1qbTdYVHRieXpFWF9Dc0oxbHNSSjJSOTRsN2Z5aHhRSFpxRWlsU1hrMkpGdGtMU2FVZzlMTVpCTjY4bEJjTExSZ3c5Z3RPSVNCVW5kbG9FM01PMTdGTnhxOVdUWk5hMXJYRGs5Qi1DeFpkNjJxZzk0SGk5VGgzbnZuQ2RHV0RKQmc5UGt3MFRjb3RsRUxYTzltNHo0aUpRYzcxOW41aE4wdzV3VFVQdzREeWppQkNMc2NLTzN3WHdMTnJQbkJ3aGNNN9IB2wFBVV95cUxQc2ltb0d6RDhpVTA1SWpkR01WLWtwNWUwVEFtQzhYQzNUV3JJNnBoekZXazNla1dZYVpidDhhaHBxTS1uaDBHZ1VraEFuZXpROGdITEwzNENidjIzek01VzY2Y0Jtd1hZTjl1aGhwNVdqeFRZS1I0dDF4cGRkbEw4X0RlWWEtcUdCUk9waVlSSGYtV253dFJmTVdqRmxUWGZYU0F0ZksyWkpXTVAtTWI4b1VkUlF5NmVXTVBGaDcybzdJNXBxWDhTMHdyWVk3Q3pCZVZMdk13bkozeXc",
+      "publisher": "Indian Express",
+      "source_id": "indian_express",
+      "verification": "REPORTED",
+      "via": "index",
+      "published_raw": "2026-12-31T00:17:18+05:30",
+      "fetched_at": "2026-12-31T04:35:37+05:30",
+      "project": "pinaka"
+    },
+    {
+      "id": "6c759f9d72ffc85ab4c3",
+      "title": "DRDO Successfully Flight-Tests Advanced Version of Pinaka Long Range Guided Rocket",
+      "url": "https://raksha-anirveda.com/drdo-successfully-flight-tests-advanced-version-of-pinaka-long-range-guided-rocket/",
+      "publisher": "Raksha Anirveda",
+      "source_id": "raksha_anirveda",
+      "verification": "REPORTED",
+      "via": "direct",
+      "published_raw": "2026-12-30T21:22:06+05:30",
+      "fetched_at": "2026-12-31T04:35:37+05:30",
+      "project": "pinaka"
+    },
+    {
+      "id": "de534a0bc41be1729201",
+      "title": "DRDO Successfully Tests Pinaka Long-Range Guided Rocket, Hits Target With Precision | Videos",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZk5aal9UdFY4ZTk0MFZxVXVqR0M5SER2TUJiZ2hGLXk2RkRkV3VIcklfanNQX0dMSXR0V0R5X3RCVnVRb3V6NFNFQUVCa0lfaXJ1Mk5xSmRfeGJaMDBIX1pnWS02ckVXNzItblpMaXp2YU5zdXlIRHJ2X1RQZ1VMa2QtRHdlOWV5b251SV9PWEdvZFVBTVpfbnpMZjU1UEJLb0pqek03RWgwOFlZRW1RM29xSUhfMi1OMkQzVVpTR2RjWHQ5bnloTTNpZl9FQlhwNjlIQlRxVjbSAd4BQVVfeXFMTS1ockhBUU5wd1BLU1AwMTl4dnlOOUw3SnlTY3hVeUU4eUFLc1hSeExKM1QzcE54UVhvU05DbEZnMGJJZVJCYVc0eldLem92TS0ySlBpc1k4dlR1MS1qQWM4WjYyWUZTSTNIbE95S0hEV19DazFPTWNaUmhmYjBFclp1MXc1OG95UDM4UDFGV1lCb3c2LVZiX01vRGtNVGJvWjl5R3VKVE1GVTBmWkZrU2hCZGRVeDRnR2IxT3hadkpKNGphUTBaeWcxWEtqZ1Y3YkxoQlhKUk9MVldlRW5B",
+      "publisher": "Hindustan Times",
+      "source_id": "hindustan_times",
+      "verification": "REPORTED",
+      "via": "index",
+      "published_raw": "2026-12-30T19:57:08+05:30",
+      "fetched_at": "2026-12-31T04:35:37+05:30",
+      "project": "pinaka"
+    },
     {
       "id": "d83359061daf4fd71968",
       "title": "India's Pinaka Rocket Gets Deadlier: DRDO Tests Advanced Version, Pakistan Takes Note",
@@ -224,6 +257,18 @@
       "via": "index",
       "published_raw": "2026-12-30T18:53:00+05:30",
       "fetched_at": "2026-12-30T19:11:54+05:30",
+      "project": "pinaka"
+    },
+    {
+      "id": "e770462dfa5196e9f2a1",
+      "title": "Pinaka LRGR successful test boosts India's ‘atmanirbharta’ in defence push | Videos",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOHZQemQ1aE1oc212eHRieXhfbzdsZWNGV3F2QXY4b0I2R0dlQWhTYzJPRXN1R1F1WmM4bjNpRVFnSzdROTVPYUZzUXZOQnVkVEMwY3VqTHFTSkdjZUI2WWg5aERTUXV0MXJybkIybzhOYzRGU2Z4QnprXzc0ZjM4N3pqMERqNlA1VVplal9DYmdENEVpamRraW12TjJYT3NIWURDNzhTTU5ZZUl1VUNjVHllUHZkM1VaVEc4dy1UOVBqTmNuRlJ6Y1hR0gHPAUFVX3lxTE50XzM4N2RUdnh6cklTM2Z2WEdaOWRMVThJUVFaUFQ4eDZNSHlEZ0sxMXZXbUV4bWlpanR2dnlEbTRKbldzN3Mzd2VQUFB4TXEzWFpvQVl1VDBTQ19EOWNickxvMm1nRGpCRFVYTVJ0aGxtSEhCV0lDYmtfbW5uektsUmNwOGFGekRBVmotbmhtRjVPendjTUZJRjllR2ZjSVZCaHA1NnpFZko0cFdQYVcxSWI0T29QN3dDR0RMMlBnNXBVZlVoSGp2SFJFVFpZSQ",
+      "publisher": "Hindustan Times",
+      "source_id": "hindustan_times",
+      "verification": "REPORTED",
+      "via": "index",
+      "published_raw": "2026-12-30T15:56:59+05:30",
+      "fetched_at": "2026-12-31T04:35:37+05:30",
       "project": "pinaka"
     },
     {
@@ -284,6 +329,18 @@
       "via": "direct",
       "published_raw": "2026-12-30T01:08:31+05:30",
       "fetched_at": "2026-12-30T04:47:00+05:30",
+      "project": "pinaka"
+    },
+    {
+      "id": "fae70f6dcde6f80332a4",
+      "title": "DRDO test-fires advanced version of Pinaka long-range guided rocket; MoD calls it major milestone | India News",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOY2diX3ctbTJnMElWZl9wUXlFbndoanRoVWVzMnNUY242VGFibWNiMDgtbW5yRWE5LWEwdHkzS3J2T2RuRGpkQ3BNRzEyV3JUWXFPdFVsb1ZfeEFYLVpldFhmNUlfRk9QNkZkaEduYmdYbHlxYVRKV3FVU1RMZ0lCSG1IZkl6ZEZFWGNpcDYzTDZDWTI2SDYwMExXYTRxSTJFQmc1UFRxWldlNmFfV2VrMG50cEZsaGtPMEhrdnliTGRCdnpIVTJwZ01GNzJHWFdjSndzSHVxOHpNNFJuZEFweFJUeFFaM0U0Z3M0M1pXRznSAfYBQVVfeXFMTzhkN0JCY0VpYzItVkJTZEZzYjNYbV95dmhYWEpKVnF3bUpwWDk3UElGTl90YUdUd2p2SXA3RFRFRm9EUXp0dVlZNDZKWGRNM3Y1Z1JPUHVXalNTZGtuSG5sSE11TlgxOXRzdWJkTlAzYVlvTXAzNWRoVk1fM18xYVN6NGRiZFlWaXd4SE9sLUI3RmYtcEkxbk14NTNDUUFjT3FQQ3FsT3pnbVhOeEYzOWtWek5Jd1lqN3dHMEdyamx2b3dPWlJ4S29lN2FSNU51cWFWLXBXWUVFNDFpa0w0cHZzRFFnR20xbGtySU5acHp4REt5dHJB",
+      "publisher": "Hindustan Times",
+      "source_id": "hindustan_times",
+      "verification": "REPORTED",
+      "via": "index",
+      "published_raw": "2026-12-30T01:08:31+05:30",
+      "fetched_at": "2026-12-31T04:35:37+05:30",
       "project": "pinaka"
     },
     {
