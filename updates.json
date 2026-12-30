@@ -1,53 +1,57 @@
 {
-  "last_sync_ist": "30 Dec 2026, 07:58 AM IST",
-  "total_records": 175,
-  "new_this_run": 0,
+  "last_sync_ist": "30 Dec 2026, 08:01 AM IST",
+  "total_records": 188,
+  "new_this_run": 13,
   "source_health": {
     "pib": {
       "name": "PIB",
-      "status": "unavailable",
-      "read": 0,
+      "status": "archive",
+      "read": 49,
       "routes": {
         "direct": "failed",
-        "alternate": "failed"
+        "alternate": "failed",
+        "backup": "read"
       },
-      "last_good": 1798597627000,
-      "latest": null,
+      "collected": 1798597769000,
+      "last_good": 1798597769000,
+      "latest": "2026-12-29",
       "new_items": 0
     },
     "drdo": {
       "name": "DRDO press archive",
-      "status": "unavailable",
-      "read": 0,
+      "status": "archive",
+      "read": 2,
       "routes": {
         "direct": "failed",
-        "alternate": "failed"
+        "alternate": "failed",
+        "backup": "read"
       },
-      "last_good": 1798597627000,
-      "latest": null,
-      "new_items": 0
+      "collected": 1798597774000,
+      "last_good": 1798597774000,
+      "latest": "2026-11-30",
+      "new_items": 2
     },
     "et_defence": {
       "name": "ET Defence",
-      "status": "direct",
-      "read": 10,
+      "status": "index",
+      "read": 15,
       "routes": {
-        "direct": "read"
+        "direct": "failed",
+        "index": "read"
       },
-      "last_good": 1798597698000,
-      "latest": "2026-12-29",
-      "new_items": 0
+      "last_good": 1798597889000,
+      "latest": "2026-12-30",
+      "new_items": 11
     },
     "theprint": {
       "name": "ThePrint",
-      "status": "index",
-      "read": 10,
+      "status": "direct",
+      "read": 14,
       "routes": {
-        "direct": "empty",
-        "index": "read"
+        "direct": "read"
       },
-      "last_good": 1798597698000,
-      "latest": "2026-12-29",
+      "last_good": 1798597889000,
+      "latest": "2026-12-28",
       "new_items": 0
     },
     "raksha_anirveda": {
@@ -57,7 +61,7 @@
       "routes": {
         "direct": "read"
       },
-      "last_good": 1798597698000,
+      "last_good": 1798597889000,
       "latest": "2026-12-29",
       "new_items": 0
     },
@@ -69,7 +73,7 @@
         "direct": "failed",
         "index": "read"
       },
-      "last_good": 1798597698000,
+      "last_good": 1798597889000,
       "latest": "2026-12-29",
       "new_items": 0
     },
@@ -80,7 +84,7 @@
       "routes": {
         "direct": "read"
       },
-      "last_good": 1798597698000,
+      "last_good": 1798597889000,
       "latest": "2026-12-30",
       "new_items": 0
     },
@@ -91,7 +95,7 @@
       "routes": {
         "direct": "read"
       },
-      "last_good": 1798597698000,
+      "last_good": 1798597889000,
       "latest": "2026-12-30",
       "new_items": 0
     },
@@ -102,19 +106,19 @@
       "routes": {
         "direct": "read"
       },
-      "last_good": 1798597698000,
+      "last_good": 1798597889000,
       "latest": "2026-12-29",
       "new_items": 0
     },
     "tribune": {
       "name": "The Tribune",
       "status": "index",
-      "read": 14,
+      "read": 13,
       "routes": {
         "direct": "failed",
         "index": "read"
       },
-      "last_good": 1798597698000,
+      "last_good": 1798597889000,
       "latest": "2026-12-29",
       "new_items": 0
     },
@@ -125,7 +129,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798597698000,
+      "last_good": 1798597889000,
       "latest": "2026-12-29",
       "new_items": 0
     },
@@ -137,7 +141,7 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798597698000,
+      "last_good": 1798597889000,
       "latest": "2026-12-23",
       "new_items": 0
     },
@@ -148,7 +152,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798597698000,
+      "last_good": 1798597889000,
       "latest": null,
       "new_items": 0
     },
@@ -159,7 +163,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798597698000,
+      "last_good": 1798597889000,
       "latest": null,
       "new_items": 0
     },
@@ -170,7 +174,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798597698000,
+      "last_good": 1798597889000,
       "latest": null,
       "new_items": 0
     },
@@ -181,7 +185,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798597698000,
+      "last_good": 1798597889000,
       "latest": null,
       "new_items": 0
     },
@@ -192,7 +196,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798597698000,
+      "last_good": 1798597889000,
       "latest": null,
       "new_items": 0
     },
@@ -203,7 +207,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798597698000,
+      "last_good": 1798597889000,
       "latest": null,
       "new_items": 0
     }
@@ -232,6 +236,18 @@
       "published_raw": "2026-12-30T00:25:20+05:30",
       "fetched_at": "2026-12-30T07:37:00+05:30",
       "project": "pinaka"
+    },
+    {
+      "id": "06f5b8ef67653c997a5f",
+      "title": "Indian Army soldier removed from Battery Havildar Major post after Exercise Kavach incident in 2024; Delhi HC overturns AFT ruling on Red Ink Entry plea",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PeDFHSzU1dDI4c2xzWHkzQk1ISzJmOFJma1RiZ1Q1ZVBVVlFvLXEtTnZpYnFacWNISU5waGcteFN6N0s3UmtZSnRybDkxLXJlTG4tZG5nbDBRd093OFhlZWpR",
+      "publisher": "ET Defence",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "via": "index",
+      "published_raw": "2026-12-30T00:12:13+05:30",
+      "fetched_at": "2026-12-30T08:01:29+05:30",
+      "project": ""
     },
     {
       "id": "bb1f4a3eb1d2af0b1847",
@@ -666,6 +682,18 @@
       "project": ""
     },
     {
+      "id": "de1e3f92b4dfca97a435",
+      "title": "BharatNet Phase-3: Tejas partners with Pratap Technocrats to supply routers for multiple packages",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOal9xaXhCdk5HaTRLb2ZIUERid2J3Z0JKSFNIOGtqZm4waGl4YUkyUEt0MmJ6a0thODh1VWIzUE1pYzhTSTNyTVQ4anM2ZHFudm1oeFJ1c2hyWV9hc0VfRVNsX2FQVk5nVkp4V1hHTmZuTndXN3dCd0lyNGhyZWRQT3R2OXF4RDZjMWpQYkUtZkhBUE05X2dsaGFEbmJWRVU4OUxiYlZBakxDY1ZabWQzM3pXNklKTkFBZGtIZEZVdVF0QmZ0bWIxSmdRTkVvdXZMMDZ3UXBBclFYN21FRW0xbnZ5U2w0R0NScGpqN9IBigJBVV95cUxPY2NGVjdTZ1NSUm4zaXpiU2N1QjhneG5QTnVtb0o2MXlOSHVzcWVhYnJRZ0ljNkhmM21obDE1cE1wQ0FycEZidTI3RDZnelBmZFIzS190RzBhUWM3WnVNQTVMRm9pLXp4MWd2YmVodEV6cXViMWN0WVlGdTRraXdxVDFYek1haWI1bWd6a1FWdTkyOTdiZWRYaER6N0V5aWJIbTdrZmRRZTRPY1NLWDQ3RGJKd29sc01TN1ZvTERHNTRpTzYzd0E3WkF1QXFWU2tqbUpyWnJ4Unk2eXk1bERqVXU0aXRBdlFQTmo0RTN6RmVuVTV2NjFoMXBzcENSRnJRVmpTU0NoakVaQQ",
+      "publisher": "ET Defence",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "via": "index",
+      "published_raw": "2026-12-28T17:29:00+05:30",
+      "fetched_at": "2026-12-30T08:01:29+05:30",
+      "project": ""
+    },
+    {
       "id": "1768c9fc6f3237ca86aa",
       "title": "Sagar Defence to supply maritime drone systems for Fast Patrol Vessels, Coast Guard training ship",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSkItSmZodHRDOGl1amRxc3JqWkthT3dCaFJLQWZsREdZbWl5TVB6ZWx4VHJhNGpOaS1RV1lVamc2Nzh5aTk2Z1FuZ0dsbTA5eE44QklJUlJHSll3NVRvdnFpc0NQdVp2NmFYZFp0dVF5RjhYMWZZTjA1QVp3UmtYVU1WMFRPaHlLQnJoYlB6eGdKMkwwZGc5ZkJ0MGN6MURCRlR2b3d0U2Rjc1M5dDd6blZCeTVJTldhZ1BLaHBVUll5U3EydGdVbFd0UnB1UdIB0wFBVV95cUxNWVFTZDlnRkhNVE9rV2hkcEg4Ri1KRDhNOWM4b1JuNThJUEhleGFzMV92ejFBZ1k3Um0xOWc2SGo2VVVMTGpoZGYtTDBwRFZRNkVpVENnaEZWTWJkU0oyNjNHRDd3b29pWU5INDl3VjZMcGJIc2tiSVRZZmlMVGVJWTJoanJxREhmNHBFZEJUdEZBcG5ZV3g3bE9SYWFLUENXNHBXSWdQaHNXdWVlT2RqU0ttTFRFcmpURVprMXVIXzRDaXlYRW1vQk9lWlNGbzQwVHNr",
@@ -723,6 +751,78 @@
       "via": "index",
       "published_raw": "2026-12-28T13:30:00+05:30",
       "fetched_at": "2026-12-30T07:54:20+05:30",
+      "project": ""
+    },
+    {
+      "id": "bd72b94967d029f2a3c5",
+      "title": "make in india defence manufacturing",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOT01Bcm90TlBVMjNOaS1ESjJMMDYwYVZUT01wUWdsNHp2b2VqT3g5UjB3ZVdMODdmNFYzSzhmbWRvelhDbUJwY0tTemlEWFdSZ2k4c09GTDNSUzBtTFREdm15ZHhTRHpnSTNZbnlISjlHLVlQYkFLRXFWaThNTkNWVnFjbmhWMG8",
+      "publisher": "ET Defence",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "via": "index",
+      "published_raw": "2026-12-28T07:44:25+05:30",
+      "fetched_at": "2026-12-30T08:01:29+05:30",
+      "project": ""
+    },
+    {
+      "id": "a421b3448628fafbf6b1",
+      "title": "Russia leans into local defence deals with India",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTTNuMU1WdHR1QnQtYkVIQzRwYy1qTVJfdDZuX1pJRHpjeVZvT2d4Slg1VXdQbjNicUZOa1liMVh0SVFsZFlGXzJ3aFFGTDFmOGlsb2hNQ2hNVWxRRm9pdllJZF9yRW52dmwwaURKb09qcWdZS3YzQnN2SlhKU1phdkpSb2ZqWFlPZlFJVlFGcFlPMmM2alVSeVNULWZFenNBUHFqZWcwMFhwcDVZcWRKQ3VCOXlGaG13UjhGTVF2aWJMdkHSAcgBQVVfeXFMTUYtVnRkNF9wY29ldEMzX0poTm5ocFZEeGxabGl0RDItQlpWVXZhMG04OFF3bnhYRmtmVzVpM0hhYXRFb1RxNUN3MGk4WHhqbjk2WUhpRmQxWXJqYllQMzJzamRKVG9RSWhNclF4MXRsbHJKczE1cHRvVkFOMk51STFIU2Z1M0t6SWlTVjhHZjNveGc5Vnh5bmpEdGxkNzNkY2ZpNTN3UEoyY09VaEdSTmNnMGl2dUtSZk9ORWUwUnUtejBvVkNLUlk",
+      "publisher": "ET Defence",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "via": "index",
+      "published_raw": "2026-12-27T23:43:45+05:30",
+      "fetched_at": "2026-12-30T08:01:29+05:30",
+      "project": ""
+    },
+    {
+      "id": "94ae5674ab58caf88f67",
+      "title": "Indian Navy gets its first woman hydrographer in Goa",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT29sTTZLWmhwVmZvNVFGQlV5b1BKSE8zUkxEUF9XU1hoaDZ3b1VJTzZTdzF6bk00TjEwbEstUnViNzRMWk5qOWhvOXExWG5RYjJKdmtHalltai1OMG5TNEtzMlAtd3FyMmYxN1E2clc4REpkVkJMelQ4cGNxS2I3V3FnVF9lZmhHUGFIQmRYekpRYWI1ekJaN0pxRWRfeldGQjI4VEY0R0ZYdUlxR2lFRTZHbDhSS0tKb0dybEI0d2JSU0puRHc5TNIBzgFBVV95cUxNM0J4VDZmSmRudkN3U0x6UGxhQmFjTlM1U0g5SnJrUmxHcmZjZlZDaW5IQzFtb3poYWJ1ZDk0aUE3SXJGd2JPdEU0YTVUMDlKMGt0Y2Zhd2dNbTRFQ3RCdG9NcjYxbmZJUkI2Z2NERi1YckQxNTVFcnZ1NW9BZDhDenNMS2J1aFZvak5fcG0tNU91UlFyTDktZHdZVlJTeEF0Q3BLOWJBUklPT3gzNkdHSUgtcndkdlc0b1Z1S1pyUENsWlFfSjZ5Q3Z3VldYdw",
+      "publisher": "ET Defence",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "via": "index",
+      "published_raw": "2026-12-27T23:43:45+05:30",
+      "fetched_at": "2026-12-30T08:01:29+05:30",
+      "project": ""
+    },
+    {
+      "id": "9dd880a334b35648f356",
+      "title": "DRDO completes successful deep dive trials of HEAUV",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNU13TnNDUERycnhpckpicUFqVmdpUWFLMFNqNGJOdV9CVTAydmRkMkIyYWk4X3o1Y1gyQWhHbTNwYk4yYnp6bjFBdTZ1enkyeE5KaFR3WDFaLUJXN2xBeWpqQnFBWHlaVW1saV9seV9fZkpFYjZTSGRsWW1TMHgyOVl3ZXFfU2J0N0hGTmFIY3BhOTM5WHJQanRidU42NXpZc3c3RjA2S2hFZU13ODhBWVEwaW53M3FuT3M5NFFTUEJKWmFhLUdKSG4xOHNCZ9IB0wFBVV95cUxNZTdRVWhzN0twdldSUUp3ZlF2SF9oNkpubTdUU0UzZjFET25TYXkyRUl0TDhDTUF2MG9DcFJmLU5yNW1WdnFUS3pFcGlxcy1ZZDZiWTNoOFZqMkdWcWZjZ3R4dnVhUGR2ejk3WThjVjhXWGxBYUVpNmJtQ3hrMEpVc1ltUGVPSGxPQmhwajZGY1dOUHFzdDZoVzVKZmJCX0tZT21PRGVrSEFITGVfVUdIZ2VNQnZRaWlQdVlra2RPWUN5SFo1ZVhrOFQyVk9uVlpRaUgw",
+      "publisher": "ET Defence",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "via": "index",
+      "published_raw": "2026-12-27T23:43:45+05:30",
+      "fetched_at": "2026-12-30T08:01:29+05:30",
+      "project": "heauv"
+    },
+    {
+      "id": "4c20babb53d169c9a83e",
+      "title": "India's defence tech boom gets real",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSU5qUE1Gc0pxdk5Fck4tUjhkc1JkTmxfV0U5NUg1MUlCMkJZZDBISzZ3NE5GRkpFenRMd2VoMDdmYXE1czAwT3M1Z0gtSHRpVl9RNVJEa05JckU1NUZ1S1d0TjdiUm1UZGFHNGJlTWJiQXBUU2k3eGhrQTJVcERoQWJmUmVaVXBxd3JyQk1Hbk50ZWRfVWE5d1R1U0gyeDIzNERrN1Jn0gGrAUFVX3lxTE1XS2ZaUy1iNGs1S0ZTbnk4S1A4UkZkaTNGdHV3RnVKaXNJUVRSZmRjUGs5aWp3ck5zcU9udnlMOHlWVy1hQ3VNd1RHc1hSU2pyYTMzMjNuYmRRQ1ZPLTZzRmFZcnpfTjByc3lpcjVhS2RRR1VfMVdJaGxDRUVkclJIclA2ZExWdElsemxWYnRwbXRveDd5WC1pUXRlUHZfcGVsdVJmTjM3X1Jlaw",
+      "publisher": "ET Defence",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "via": "index",
+      "published_raw": "2026-12-27T23:43:44+05:30",
+      "fetched_at": "2026-12-30T08:01:29+05:30",
+      "project": ""
+    },
+    {
+      "id": "6a88233965987c15ae81",
+      "title": "Why Turkey’s critique of India’s fighter jets misses the point",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYVFRRnRpb05HUU1xMFJfUW5PTXhnd1JkZHhSeVN6NmdLR3c4Uk9QcE9qTkk1X0c5S2dQM09aQU1FZGhhZXR3ZlRhcHFISEU3QlJBNHdWMG5IYzNXVkgta3NTTmwzR0pkb0hLaWpwczRKenlaVEFiNnhmdEpYaDN0WUZqX3pNNjJZanQxdTJRdEVnOWVjRDR1ejMwSk9CVU1CSF9GME5YcWEyQXJERzZzSFdlQzdoVDE0RHBzYzlNVUxtRHF0ZjRzUkF4TEt3d3fSAdQBQVVfeXFMUE5URnh0MGVFeDFkZnBnMzZJdXFWTE1GeXJpSUI3eUdGemRfcDRhVk5MdEhRYUM1cXlMLUwwOTVVR3hHOGlWa2g3Y0tFb2U0VERSQTcwMGdubExyWUthVGpIdDlPRlF3SnRmZk9YQ3VIZ2dLV1BIbWkwTXphNEdMTDFHZ0lTZ21XSVQ4Z19CWENsNDRtcUVnZ1c2LWh3aXIwOUpCa1U1c09IWW9HM0J2cFlKSkoxTktaTk9HUGZNeHI2M2dtNUFYNUwtS3VWMDY3S2taQWQ",
+      "publisher": "ET Defence",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "via": "index",
+      "published_raw": "2026-12-27T23:41:48+05:30",
+      "fetched_at": "2026-12-30T08:01:29+05:30",
       "project": ""
     },
     {
@@ -880,6 +980,42 @@
       "published_raw": "2026-12-26T17:16:02+05:30",
       "fetched_at": "2026-12-30T07:54:20+05:30",
       "project": ""
+    },
+    {
+      "id": "57b794221bc640cb010a",
+      "title": "DRDO conducts successful deep-dive trials of High Endurance Autonomous Underwater Vehicle",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHUU5qaEdUa3FNX09XMWZwWldpYlB3Rk5RamxMV2d0eldvYnBHZmEzTlIzOWg0VTdpSmNtejJfU2NqVUhtVUtQS1NsOVBGaUwxMTN2cllfeHp0TURKQUhzaWRn",
+      "publisher": "ET Defence",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "via": "index",
+      "published_raw": "2026-12-26T11:58:52+05:30",
+      "fetched_at": "2026-12-30T08:01:29+05:30",
+      "project": "heauv"
+    },
+    {
+      "id": "475dd7057f96ee1a6124",
+      "title": "Big-ticket buys, procurement reform and drones reshape India’s defence strategy in 2026",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9QVFZlSjVZekN2S1hCQm84U1RKNnNYRlJMMk5tbDFMX1JQYkpmUHh0WldZRUpmMFQ3YnlZNGdVdVp0MGdGckJhOTBmNmVkSXA1cnE0XzFmTFlDNXAtT0FWVHl3",
+      "publisher": "ET Defence",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "via": "index",
+      "published_raw": "2026-12-26T11:57:26+05:30",
+      "fetched_at": "2026-12-30T08:01:29+05:30",
+      "project": ""
+    },
+    {
+      "id": "6fc2fe539eda1dbfb40e",
+      "title": "DRDO conducts successful deep-dive trials of underwater autopilot vehicle HEAUV in Arabian Sea",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qNDBHX0NtNEp3RnRUd19MOGhYRWdtb05UVlIwWXNBUU4tSGdPSi0yS2dkQkdGWE1URDFzVVNwc0pEYVVoc2RtZEtFdThmOXN0eFBIZ2tMS0ROMFFRa1ZzOTF3",
+      "publisher": "ET Defence",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "via": "index",
+      "published_raw": "2026-12-26T11:28:13+05:30",
+      "fetched_at": "2026-12-30T08:01:29+05:30",
+      "project": "heauv"
     },
     {
       "id": "63033bf60268aeeb46b8",
@@ -2298,6 +2434,18 @@
       "project": ""
     },
     {
+      "id": "ea81d9e4c8390f00c602",
+      "title": "DRDO must accelerate the transformation of its R&D approach to position India as a global leader in critical & emerging technologies",
+      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2343938&reg=3&lang=1",
+      "publisher": "DRDO press archive",
+      "source_id": "drdo",
+      "verification": "OFFICIAL",
+      "via": "direct",
+      "published_raw": "2026-11-30T00:00:00+05:30",
+      "fetched_at": "2026-12-30T07:59:34+05:30",
+      "project": ""
+    },
+    {
       "id": "81cf9a8443a5191fed87",
       "title": "65TH ANNUAL CONFERENCE OF THE INDIAN SOCIETY OF AEROSPACE MEDICINE (ISAM) 26 - 27 NOVEMBER 2026",
       "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2340726&reg=3&lang=1+",
@@ -2307,6 +2455,18 @@
       "via": "direct",
       "published_raw": "2026-11-24T00:00:00+05:30",
       "fetched_at": "2026-12-30T07:57:07+05:30",
+      "project": ""
+    },
+    {
+      "id": "de69cfe3b2ed6e16698f",
+      "title": "65TH ANNUAL CONFERENCE OF THE INDIAN SOCIETY OF AEROSPACE MEDICINE (ISAM) 26 - 27 NOVEMBER 2026",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2340726&reg=3&lang=1",
+      "publisher": "DRDO press archive",
+      "source_id": "drdo",
+      "verification": "OFFICIAL",
+      "via": "direct",
+      "published_raw": "2026-11-24T00:00:00+05:30",
+      "fetched_at": "2026-12-30T07:59:34+05:30",
       "project": ""
     }
   ]

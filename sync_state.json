@@ -1,51 +1,55 @@
 {
-  "last_successful_sync_ist": "30 Dec 2026, 07:58 AM IST",
+  "last_successful_sync_ist": "30 Dec 2026, 08:01 AM IST",
   "source_health": {
     "pib": {
       "name": "PIB",
-      "status": "unavailable",
-      "read": 0,
+      "status": "archive",
+      "read": 49,
       "routes": {
         "direct": "failed",
-        "alternate": "failed"
+        "alternate": "failed",
+        "backup": "read"
       },
-      "last_good": 1798597627000,
-      "latest": null,
+      "collected": 1798597769000,
+      "last_good": 1798597769000,
+      "latest": "2026-12-29",
       "new_items": 0
     },
     "drdo": {
       "name": "DRDO press archive",
-      "status": "unavailable",
-      "read": 0,
+      "status": "archive",
+      "read": 2,
       "routes": {
         "direct": "failed",
-        "alternate": "failed"
+        "alternate": "failed",
+        "backup": "read"
       },
-      "last_good": 1798597627000,
-      "latest": null,
-      "new_items": 0
+      "collected": 1798597774000,
+      "last_good": 1798597774000,
+      "latest": "2026-11-30",
+      "new_items": 2
     },
     "et_defence": {
       "name": "ET Defence",
-      "status": "direct",
-      "read": 10,
+      "status": "index",
+      "read": 15,
       "routes": {
-        "direct": "read"
+        "direct": "failed",
+        "index": "read"
       },
-      "last_good": 1798597698000,
-      "latest": "2026-12-29",
-      "new_items": 0
+      "last_good": 1798597889000,
+      "latest": "2026-12-30",
+      "new_items": 11
     },
     "theprint": {
       "name": "ThePrint",
-      "status": "index",
-      "read": 10,
+      "status": "direct",
+      "read": 14,
       "routes": {
-        "direct": "empty",
-        "index": "read"
+        "direct": "read"
       },
-      "last_good": 1798597698000,
-      "latest": "2026-12-29",
+      "last_good": 1798597889000,
+      "latest": "2026-12-28",
       "new_items": 0
     },
     "raksha_anirveda": {
@@ -55,7 +59,7 @@
       "routes": {
         "direct": "read"
       },
-      "last_good": 1798597698000,
+      "last_good": 1798597889000,
       "latest": "2026-12-29",
       "new_items": 0
     },
@@ -67,7 +71,7 @@
         "direct": "failed",
         "index": "read"
       },
-      "last_good": 1798597698000,
+      "last_good": 1798597889000,
       "latest": "2026-12-29",
       "new_items": 0
     },
@@ -78,7 +82,7 @@
       "routes": {
         "direct": "read"
       },
-      "last_good": 1798597698000,
+      "last_good": 1798597889000,
       "latest": "2026-12-30",
       "new_items": 0
     },
@@ -89,7 +93,7 @@
       "routes": {
         "direct": "read"
       },
-      "last_good": 1798597698000,
+      "last_good": 1798597889000,
       "latest": "2026-12-30",
       "new_items": 0
     },
@@ -100,19 +104,19 @@
       "routes": {
         "direct": "read"
       },
-      "last_good": 1798597698000,
+      "last_good": 1798597889000,
       "latest": "2026-12-29",
       "new_items": 0
     },
     "tribune": {
       "name": "The Tribune",
       "status": "index",
-      "read": 14,
+      "read": 13,
       "routes": {
         "direct": "failed",
         "index": "read"
       },
-      "last_good": 1798597698000,
+      "last_good": 1798597889000,
       "latest": "2026-12-29",
       "new_items": 0
     },
@@ -123,7 +127,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798597698000,
+      "last_good": 1798597889000,
       "latest": "2026-12-29",
       "new_items": 0
     },
@@ -135,7 +139,7 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798597698000,
+      "last_good": 1798597889000,
       "latest": "2026-12-23",
       "new_items": 0
     },
@@ -146,7 +150,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798597698000,
+      "last_good": 1798597889000,
       "latest": null,
       "new_items": 0
     },
@@ -157,7 +161,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798597698000,
+      "last_good": 1798597889000,
       "latest": null,
       "new_items": 0
     },
@@ -168,7 +172,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798597698000,
+      "last_good": 1798597889000,
       "latest": null,
       "new_items": 0
     },
@@ -179,7 +183,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798597698000,
+      "last_good": 1798597889000,
       "latest": null,
       "new_items": 0
     },
@@ -190,7 +194,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798597698000,
+      "last_good": 1798597889000,
       "latest": null,
       "new_items": 0
     },
@@ -201,7 +205,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798597698000,
+      "last_good": 1798597889000,
       "latest": null,
       "new_items": 0
     }
