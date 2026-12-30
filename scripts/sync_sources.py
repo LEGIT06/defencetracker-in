@@ -61,11 +61,12 @@ DEFENCE_KEYWORDS = [
     r"\bGRSE\b", r"\bBEL\b", r"\bBDL\b", r"\bL&T\b", r"\bGhatak\b",
     r"\bUttam\b", r"\bAESA\b", r"\bsubmarines?\b", r"\bmissiles?\b",
     r"\bprocurement\b", r"\bdefenc?e\b", r"\bartillery\b", r"\bdrone\b",
+    r"रक्षा", r"सेना", r"मिसाइल", r"नौसेना", r"वायुसेना", r"पनडुब्बी", r"डीआरडीओ",
 ]
 KEYWORD_REGEX = re.compile("|".join(DEFENCE_KEYWORDS), re.IGNORECASE)
 
 DIRECT_PASS_IDS = {
-    "pib", "drdo", "et_defence", "theprint", "raksha_anirveda",
+    "drdo", "et_defence", "theprint", "raksha_anirveda",
     "bharat_rakshak", "gnews_drdo", "gnews_mod", "gnews_navy_iaf",
 }
 
