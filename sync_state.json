@@ -1,5 +1,5 @@
 {
-  "last_successful_sync_ist": "31 Dec 2026, 05:29 AM IST",
+  "last_successful_sync_ist": "31 Dec 2026, 11:32 AM IST",
   "source_health": {
     "pib": {
       "name": "PIB",
@@ -10,8 +10,8 @@
         "alternate": "failed",
         "backup": "read"
       },
-      "collected": 1798675113000,
-      "last_good": 1798675113000,
+      "collected": 1798696932000,
+      "last_good": 1798696932000,
       "latest": "2026-12-29",
       "new_items": 3
     },
@@ -24,8 +24,8 @@
         "alternate": "failed",
         "backup": "read"
       },
-      "collected": 1798675120000,
-      "last_good": 1798675120000,
+      "collected": 1798696944000,
+      "last_good": 1798696944000,
       "latest": null,
       "new_items": 0
     },
@@ -36,20 +36,21 @@
       "routes": {
         "direct": "read"
       },
-      "last_good": 1798675164000,
+      "last_good": 1798696979000,
       "latest": "2026-12-30",
       "new_items": 0
     },
     "theprint": {
       "name": "ThePrint",
-      "status": "direct",
-      "read": 8,
+      "status": "index",
+      "read": 6,
       "routes": {
-        "direct": "read"
+        "direct": "empty",
+        "index": "read"
       },
-      "last_good": 1798675164000,
+      "last_good": 1798696979000,
       "latest": "2026-12-29",
-      "new_items": 1
+      "new_items": 0
     },
     "raksha_anirveda": {
       "name": "Raksha Anirveda",
@@ -58,7 +59,7 @@
       "routes": {
         "direct": "read"
       },
-      "last_good": 1798675164000,
+      "last_good": 1798696979000,
       "latest": "2026-12-30",
       "new_items": 0
     },
@@ -70,7 +71,7 @@
         "direct": "failed",
         "index": "read"
       },
-      "last_good": 1798675164000,
+      "last_good": 1798696979000,
       "latest": "2026-12-31",
       "new_items": 0
     },
@@ -82,20 +83,20 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798675164000,
+      "last_good": 1798696979000,
       "latest": "2026-12-30",
       "new_items": 0
     },
     "india_today": {
       "name": "India Today",
-      "status": "index",
-      "read": 3,
+      "status": "no_matches",
+      "read": 0,
       "routes": {
         "direct": "read",
-        "index": "read"
+        "index": "failed"
       },
-      "last_good": 1798675164000,
-      "latest": "2026-12-30",
+      "last_good": 1798696979000,
+      "latest": null,
       "new_items": 0
     },
     "toi": {
@@ -106,7 +107,7 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798675164000,
+      "last_good": 1798696979000,
       "latest": "2026-12-30",
       "new_items": 0
     },
@@ -118,19 +119,19 @@
         "direct": "failed",
         "index": "read"
       },
-      "last_good": 1798675164000,
+      "last_good": 1798696979000,
       "latest": "2026-12-30",
       "new_items": 0
     },
     "ani_search": {
       "name": "ANI",
-      "status": "index",
-      "read": 5,
+      "status": "unavailable",
+      "read": 0,
       "routes": {
-        "index": "read"
+        "index": "failed"
       },
       "last_good": 1798675164000,
-      "latest": "2026-12-29",
+      "latest": null,
       "new_items": 0
     },
     "bharat_rakshak": {
@@ -141,7 +142,7 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798675164000,
+      "last_good": 1798696979000,
       "latest": null,
       "new_items": 0
     },
@@ -152,7 +153,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798675164000,
+      "last_good": 1798696979000,
       "latest": null,
       "new_items": 0
     },
@@ -163,7 +164,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798675164000,
+      "last_good": 1798696979000,
       "latest": null,
       "new_items": 0
     },
@@ -174,7 +175,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798675164000,
+      "last_good": 1798696979000,
       "latest": null,
       "new_items": 0
     },
@@ -185,7 +186,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798675164000,
+      "last_good": 1798696979000,
       "latest": null,
       "new_items": 0
     },
@@ -196,16 +197,16 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798675164000,
+      "last_good": 1798696979000,
       "latest": null,
       "new_items": 0
     },
     "mod": {
       "name": "Ministry of Defence",
-      "status": "no_matches",
+      "status": "unavailable",
       "read": 0,
       "routes": {
-        "index": "read"
+        "index": "failed"
       },
       "last_good": 1798675164000,
       "latest": null,

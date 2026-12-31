@@ -2776,6 +2776,33 @@
   ],
   "scans": [
     {
+      "stamp": 1798696979000,
+      "added": 0,
+      "sources": [
+        "PIB",
+        "DRDO press archive",
+        "ET Defence",
+        "ThePrint",
+        "Raksha Anirveda",
+        "Indian Express",
+        "Hindustan Times",
+        "India Today",
+        "Times of India",
+        "The Tribune",
+        "Livefist Defence",
+        "HAL",
+        "BEL",
+        "Mazagon Dock",
+        "GRSE",
+        "BDL"
+      ],
+      "failed": [
+        "ANI",
+        "Ministry of Defence"
+      ],
+      "summary": "16 of 18 sources read. 5 project reports in the current feed."
+    },
+    {
       "stamp": 1798675164000,
       "added": 0,
       "sources": [
@@ -2986,7 +3013,7 @@
       "summary": "18 of 18 sources read. 7 project reports in the current feed."
     }
   ],
-  "saved": 1798675164000,
+  "saved": 1798696979000,
   "feeds": [
     {
       "key": "pib",
@@ -2994,7 +3021,7 @@
       "ok": true,
       "count": 22,
       "latest": "2026-12-29",
-      "lastGood": 1798675113000,
+      "lastGood": 1798696932000,
       "status": "archive",
       "routes": {
         "direct": "failed",
@@ -3008,7 +3035,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798675120000,
+      "lastGood": 1798696944000,
       "status": "no_matches",
       "routes": {
         "direct": "failed",
@@ -3022,7 +3049,7 @@
       "ok": true,
       "count": 4,
       "latest": "2026-12-30",
-      "lastGood": 1798675164000,
+      "lastGood": 1798696979000,
       "status": "direct",
       "routes": {
         "direct": "read"
@@ -3032,12 +3059,13 @@
       "key": "theprint",
       "name": "ThePrint",
       "ok": true,
-      "count": 8,
+      "count": 6,
       "latest": "2026-12-29",
-      "lastGood": 1798675164000,
-      "status": "direct",
+      "lastGood": 1798696979000,
+      "status": "index",
       "routes": {
-        "direct": "read"
+        "direct": "empty",
+        "index": "read"
       }
     },
     {
@@ -3046,7 +3074,7 @@
       "ok": true,
       "count": 10,
       "latest": "2026-12-30",
-      "lastGood": 1798675164000,
+      "lastGood": 1798696979000,
       "status": "direct",
       "routes": {
         "direct": "read"
@@ -3058,7 +3086,7 @@
       "ok": true,
       "count": 1,
       "latest": "2026-12-31",
-      "lastGood": 1798675164000,
+      "lastGood": 1798696979000,
       "status": "index",
       "routes": {
         "direct": "failed",
@@ -3071,7 +3099,7 @@
       "ok": true,
       "count": 3,
       "latest": "2026-12-30",
-      "lastGood": 1798675164000,
+      "lastGood": 1798696979000,
       "status": "index",
       "routes": {
         "direct": "read",
@@ -3082,13 +3110,13 @@
       "key": "india_today",
       "name": "India Today",
       "ok": true,
-      "count": 3,
-      "latest": "2026-12-30",
-      "lastGood": 1798675164000,
-      "status": "index",
+      "count": 0,
+      "latest": null,
+      "lastGood": 1798696979000,
+      "status": "no_matches",
       "routes": {
         "direct": "read",
-        "index": "read"
+        "index": "failed"
       }
     },
     {
@@ -3097,7 +3125,7 @@
       "ok": true,
       "count": 7,
       "latest": "2026-12-30",
-      "lastGood": 1798675164000,
+      "lastGood": 1798696979000,
       "status": "index",
       "routes": {
         "direct": "read",
@@ -3110,7 +3138,7 @@
       "ok": true,
       "count": 4,
       "latest": "2026-12-30",
-      "lastGood": 1798675164000,
+      "lastGood": 1798696979000,
       "status": "index",
       "routes": {
         "direct": "failed",
@@ -3120,13 +3148,13 @@
     {
       "key": "ani_search",
       "name": "ANI",
-      "ok": true,
-      "count": 5,
-      "latest": "2026-12-29",
+      "ok": false,
+      "count": 0,
+      "latest": null,
       "lastGood": 1798675164000,
-      "status": "index",
+      "status": "unavailable",
       "routes": {
-        "index": "read"
+        "index": "failed"
       }
     },
     {
@@ -3135,7 +3163,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798675164000,
+      "lastGood": 1798696979000,
       "status": "no_matches",
       "routes": {
         "direct": "read",
@@ -3148,7 +3176,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798675164000,
+      "lastGood": 1798696979000,
       "status": "no_matches",
       "routes": {
         "index": "read"
@@ -3160,7 +3188,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798675164000,
+      "lastGood": 1798696979000,
       "status": "no_matches",
       "routes": {
         "index": "read"
@@ -3172,7 +3200,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798675164000,
+      "lastGood": 1798696979000,
       "status": "no_matches",
       "routes": {
         "index": "read"
@@ -3184,7 +3212,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798675164000,
+      "lastGood": 1798696979000,
       "status": "no_matches",
       "routes": {
         "index": "read"
@@ -3196,7 +3224,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798675164000,
+      "lastGood": 1798696979000,
       "status": "no_matches",
       "routes": {
         "index": "read"
@@ -3205,13 +3233,13 @@
     {
       "key": "mod",
       "name": "Ministry of Defence",
-      "ok": true,
+      "ok": false,
       "count": 0,
       "latest": null,
       "lastGood": 1798675164000,
-      "status": "no_matches",
+      "status": "unavailable",
       "routes": {
-        "index": "read"
+        "index": "failed"
       }
     }
   ],
