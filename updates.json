@@ -1,29 +1,33 @@
 {
-  "last_sync_ist": "31 Dec 2026, 03:00 PM IST",
-  "total_records": 89,
-  "new_this_run": 1,
+  "last_sync_ist": "31 Dec 2026, 05:37 PM IST",
+  "total_records": 90,
+  "new_this_run": 5,
   "source_health": {
     "pib": {
       "name": "PIB",
-      "status": "unavailable",
-      "read": 0,
+      "status": "archive",
+      "read": 22,
       "routes": {
         "direct": "failed",
-        "alternate": "failed"
+        "alternate": "failed",
+        "backup": "read"
       },
-      "last_good": 1798696932000,
-      "latest": null,
-      "new_items": 0
+      "collected": 1798718800000,
+      "last_good": 1798718800000,
+      "latest": "2026-12-29",
+      "new_items": 3
     },
     "drdo": {
       "name": "DRDO press archive",
-      "status": "unavailable",
+      "status": "no_matches",
       "read": 0,
       "routes": {
         "direct": "failed",
-        "alternate": "failed"
+        "alternate": "failed",
+        "backup": "read"
       },
-      "last_good": 1798696944000,
+      "collected": 1798718806000,
+      "last_good": 1798718806000,
       "latest": null,
       "new_items": 0
     },
@@ -34,7 +38,7 @@
       "routes": {
         "direct": "read"
       },
-      "last_good": 1798709444000,
+      "last_good": 1798718843000,
       "latest": "2026-12-30",
       "new_items": 0
     },
@@ -45,20 +49,20 @@
       "routes": {
         "direct": "read"
       },
-      "last_good": 1798709444000,
+      "last_good": 1798718843000,
       "latest": "2026-12-29",
       "new_items": 1
     },
     "raksha_anirveda": {
       "name": "Raksha Anirveda",
       "status": "direct",
-      "read": 10,
+      "read": 11,
       "routes": {
         "direct": "read"
       },
-      "last_good": 1798709444000,
-      "latest": "2026-12-30",
-      "new_items": 0
+      "last_good": 1798718843000,
+      "latest": "2026-12-31",
+      "new_items": 1
     },
     "indian_express": {
       "name": "Indian Express",
@@ -68,7 +72,7 @@
         "direct": "failed",
         "index": "read"
       },
-      "last_good": 1798709444000,
+      "last_good": 1798718843000,
       "latest": "2026-12-31",
       "new_items": 0
     },
@@ -80,7 +84,7 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798709444000,
+      "last_good": 1798718843000,
       "latest": "2026-12-30",
       "new_items": 0
     },
@@ -92,7 +96,7 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798709444000,
+      "last_good": 1798718843000,
       "latest": "2026-12-30",
       "new_items": 0
     },
@@ -104,7 +108,7 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798709444000,
+      "last_good": 1798718843000,
       "latest": "2026-12-30",
       "new_items": 0
     },
@@ -116,7 +120,7 @@
         "direct": "failed",
         "index": "read"
       },
-      "last_good": 1798709444000,
+      "last_good": 1798718843000,
       "latest": "2026-12-30",
       "new_items": 0
     },
@@ -127,7 +131,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798709444000,
+      "last_good": 1798718843000,
       "latest": "2026-12-29",
       "new_items": 0
     },
@@ -139,7 +143,7 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798709444000,
+      "last_good": 1798718843000,
       "latest": null,
       "new_items": 0
     },
@@ -150,7 +154,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798709444000,
+      "last_good": 1798718843000,
       "latest": null,
       "new_items": 0
     },
@@ -161,7 +165,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798709444000,
+      "last_good": 1798718843000,
       "latest": null,
       "new_items": 0
     },
@@ -172,7 +176,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798709444000,
+      "last_good": 1798718843000,
       "latest": null,
       "new_items": 0
     },
@@ -183,7 +187,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798709444000,
+      "last_good": 1798718843000,
       "latest": null,
       "new_items": 0
     },
@@ -194,7 +198,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798709444000,
+      "last_good": 1798718843000,
       "latest": null,
       "new_items": 0
     },
@@ -205,12 +209,24 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798709444000,
+      "last_good": 1798718843000,
       "latest": null,
       "new_items": 0
     }
   },
   "records": [
+    {
+      "id": "a80e8d515804dcddc43e",
+      "title": "India Launches AI-Enabled Coast Guard Ships",
+      "url": "https://raksha-anirveda.com/india-launches-ai-enabled-coast-guard-ships/",
+      "publisher": "Raksha Anirveda",
+      "source_id": "raksha_anirveda",
+      "verification": "REPORTED",
+      "via": "direct",
+      "published_raw": "2026-12-31T15:29:47+05:30",
+      "fetched_at": "2026-12-31T17:37:23+05:30",
+      "project": ""
+    },
     {
       "id": "602ad47bcb56940d739e",
       "title": "Built by two Pune DRDO facilities, Pinaka guided rocket tested at its maximum range",
