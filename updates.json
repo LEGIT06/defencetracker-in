@@ -1,7 +1,7 @@
 {
-  "last_sync_ist": "31 Dec 2026, 05:37 PM IST",
+  "last_sync_ist": "31 Dec 2026, 11:38 PM IST",
   "total_records": 90,
-  "new_this_run": 5,
+  "new_this_run": 4,
   "source_health": {
     "pib": {
       "name": "PIB",
@@ -12,8 +12,8 @@
         "alternate": "failed",
         "backup": "read"
       },
-      "collected": 1798718800000,
-      "last_good": 1798718800000,
+      "collected": 1798740460000,
+      "last_good": 1798740460000,
       "latest": "2026-12-29",
       "new_items": 3
     },
@@ -26,8 +26,8 @@
         "alternate": "failed",
         "backup": "read"
       },
-      "collected": 1798718806000,
-      "last_good": 1798718806000,
+      "collected": 1798740464000,
+      "last_good": 1798740464000,
       "latest": null,
       "new_items": 0
     },
@@ -38,18 +38,19 @@
       "routes": {
         "direct": "read"
       },
-      "last_good": 1798718843000,
+      "last_good": 1798740496000,
       "latest": "2026-12-30",
       "new_items": 0
     },
     "theprint": {
       "name": "ThePrint",
       "status": "direct",
-      "read": 8,
+      "read": 14,
       "routes": {
-        "direct": "read"
+        "direct": "read",
+        "index": "read"
       },
-      "last_good": 1798718843000,
+      "last_good": 1798740496000,
       "latest": "2026-12-29",
       "new_items": 1
     },
@@ -60,9 +61,9 @@
       "routes": {
         "direct": "read"
       },
-      "last_good": 1798718843000,
+      "last_good": 1798740496000,
       "latest": "2026-12-31",
-      "new_items": 1
+      "new_items": 0
     },
     "indian_express": {
       "name": "Indian Express",
@@ -72,7 +73,7 @@
         "direct": "failed",
         "index": "read"
       },
-      "last_good": 1798718843000,
+      "last_good": 1798740496000,
       "latest": "2026-12-31",
       "new_items": 0
     },
@@ -84,7 +85,7 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798718843000,
+      "last_good": 1798740496000,
       "latest": "2026-12-30",
       "new_items": 0
     },
@@ -96,7 +97,7 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798718843000,
+      "last_good": 1798740496000,
       "latest": "2026-12-30",
       "new_items": 0
     },
@@ -108,7 +109,7 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798718843000,
+      "last_good": 1798740496000,
       "latest": "2026-12-30",
       "new_items": 0
     },
@@ -120,7 +121,7 @@
         "direct": "failed",
         "index": "read"
       },
-      "last_good": 1798718843000,
+      "last_good": 1798740496000,
       "latest": "2026-12-30",
       "new_items": 0
     },
@@ -131,7 +132,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798718843000,
+      "last_good": 1798740496000,
       "latest": "2026-12-29",
       "new_items": 0
     },
@@ -143,7 +144,7 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798718843000,
+      "last_good": 1798740496000,
       "latest": null,
       "new_items": 0
     },
@@ -154,7 +155,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798718843000,
+      "last_good": 1798740496000,
       "latest": null,
       "new_items": 0
     },
@@ -165,7 +166,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798718843000,
+      "last_good": 1798740496000,
       "latest": null,
       "new_items": 0
     },
@@ -176,7 +177,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798718843000,
+      "last_good": 1798740496000,
       "latest": null,
       "new_items": 0
     },
@@ -187,7 +188,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798718843000,
+      "last_good": 1798740496000,
       "latest": null,
       "new_items": 0
     },
@@ -198,7 +199,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798718843000,
+      "last_good": 1798740496000,
       "latest": null,
       "new_items": 0
     },
@@ -209,7 +210,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798718843000,
+      "last_good": 1798740496000,
       "latest": null,
       "new_items": 0
     }
@@ -991,7 +992,7 @@
       "source_id": "ani_search",
       "verification": "REPORTED",
       "via": "index",
-      "published_raw": "2026-12-22T20:23:06+05:30",
+      "published_raw": "2026-12-22T13:30:00+05:30",
       "fetched_at": "2026-12-30T07:54:20+05:30",
       "project": "htt40"
     },

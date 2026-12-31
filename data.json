@@ -2776,6 +2776,32 @@
   ],
   "scans": [
     {
+      "stamp": 1798740496000,
+      "added": 0,
+      "sources": [
+        "PIB",
+        "DRDO press archive",
+        "ET Defence",
+        "ThePrint",
+        "Raksha Anirveda",
+        "Indian Express",
+        "Hindustan Times",
+        "India Today",
+        "Times of India",
+        "The Tribune",
+        "ANI",
+        "Livefist Defence",
+        "HAL",
+        "BEL",
+        "Mazagon Dock",
+        "GRSE",
+        "BDL",
+        "Ministry of Defence"
+      ],
+      "failed": [],
+      "summary": "18 of 18 sources read. 5 project reports in the current feed."
+    },
+    {
       "stamp": 1798718843000,
       "added": 1,
       "sources": [
@@ -3012,35 +3038,9 @@
         "DRDO press archive"
       ],
       "summary": "16 of 18 sources read. 7 project reports in the current feed."
-    },
-    {
-      "stamp": 1798597627000,
-      "added": 18,
-      "sources": [
-        "PIB",
-        "DRDO press archive",
-        "ET Defence",
-        "ThePrint",
-        "Raksha Anirveda",
-        "Indian Express",
-        "Hindustan Times",
-        "India Today",
-        "Times of India",
-        "The Tribune",
-        "ANI",
-        "Livefist Defence",
-        "HAL",
-        "BEL",
-        "Mazagon Dock",
-        "GRSE",
-        "BDL",
-        "Ministry of Defence"
-      ],
-      "failed": [],
-      "summary": "18 of 18 sources read. 7 project reports in the current feed."
     }
   ],
-  "saved": 1798718843000,
+  "saved": 1798740496000,
   "feeds": [
     {
       "key": "pib",
@@ -3048,7 +3048,7 @@
       "ok": true,
       "count": 22,
       "latest": "2026-12-29",
-      "lastGood": 1798718800000,
+      "lastGood": 1798740460000,
       "status": "archive",
       "routes": {
         "direct": "failed",
@@ -3062,7 +3062,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798718806000,
+      "lastGood": 1798740464000,
       "status": "no_matches",
       "routes": {
         "direct": "failed",
@@ -3076,7 +3076,7 @@
       "ok": true,
       "count": 4,
       "latest": "2026-12-30",
-      "lastGood": 1798718843000,
+      "lastGood": 1798740496000,
       "status": "direct",
       "routes": {
         "direct": "read"
@@ -3086,12 +3086,13 @@
       "key": "theprint",
       "name": "ThePrint",
       "ok": true,
-      "count": 8,
+      "count": 14,
       "latest": "2026-12-29",
-      "lastGood": 1798718843000,
+      "lastGood": 1798740496000,
       "status": "direct",
       "routes": {
-        "direct": "read"
+        "direct": "read",
+        "index": "read"
       }
     },
     {
@@ -3100,7 +3101,7 @@
       "ok": true,
       "count": 11,
       "latest": "2026-12-31",
-      "lastGood": 1798718843000,
+      "lastGood": 1798740496000,
       "status": "direct",
       "routes": {
         "direct": "read"
@@ -3112,7 +3113,7 @@
       "ok": true,
       "count": 1,
       "latest": "2026-12-31",
-      "lastGood": 1798718843000,
+      "lastGood": 1798740496000,
       "status": "index",
       "routes": {
         "direct": "failed",
@@ -3125,7 +3126,7 @@
       "ok": true,
       "count": 3,
       "latest": "2026-12-30",
-      "lastGood": 1798718843000,
+      "lastGood": 1798740496000,
       "status": "index",
       "routes": {
         "direct": "read",
@@ -3138,7 +3139,7 @@
       "ok": true,
       "count": 2,
       "latest": "2026-12-30",
-      "lastGood": 1798718843000,
+      "lastGood": 1798740496000,
       "status": "index",
       "routes": {
         "direct": "read",
@@ -3151,7 +3152,7 @@
       "ok": true,
       "count": 7,
       "latest": "2026-12-30",
-      "lastGood": 1798718843000,
+      "lastGood": 1798740496000,
       "status": "index",
       "routes": {
         "direct": "read",
@@ -3164,7 +3165,7 @@
       "ok": true,
       "count": 4,
       "latest": "2026-12-30",
-      "lastGood": 1798718843000,
+      "lastGood": 1798740496000,
       "status": "index",
       "routes": {
         "direct": "failed",
@@ -3177,7 +3178,7 @@
       "ok": true,
       "count": 5,
       "latest": "2026-12-29",
-      "lastGood": 1798718843000,
+      "lastGood": 1798740496000,
       "status": "index",
       "routes": {
         "index": "read"
@@ -3189,7 +3190,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798718843000,
+      "lastGood": 1798740496000,
       "status": "no_matches",
       "routes": {
         "direct": "read",
@@ -3202,7 +3203,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798718843000,
+      "lastGood": 1798740496000,
       "status": "no_matches",
       "routes": {
         "index": "read"
@@ -3214,7 +3215,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798718843000,
+      "lastGood": 1798740496000,
       "status": "no_matches",
       "routes": {
         "index": "read"
@@ -3226,7 +3227,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798718843000,
+      "lastGood": 1798740496000,
       "status": "no_matches",
       "routes": {
         "index": "read"
@@ -3238,7 +3239,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798718843000,
+      "lastGood": 1798740496000,
       "status": "no_matches",
       "routes": {
         "index": "read"
@@ -3250,7 +3251,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798718843000,
+      "lastGood": 1798740496000,
       "status": "no_matches",
       "routes": {
         "index": "read"
@@ -3262,7 +3263,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798718843000,
+      "lastGood": 1798740496000,
       "status": "no_matches",
       "routes": {
         "index": "read"

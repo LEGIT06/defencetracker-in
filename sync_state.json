@@ -1,5 +1,5 @@
 {
-  "last_successful_sync_ist": "31 Dec 2026, 05:37 PM IST",
+  "last_successful_sync_ist": "31 Dec 2026, 11:38 PM IST",
   "source_health": {
     "pib": {
       "name": "PIB",
@@ -10,8 +10,8 @@
         "alternate": "failed",
         "backup": "read"
       },
-      "collected": 1798718800000,
-      "last_good": 1798718800000,
+      "collected": 1798740460000,
+      "last_good": 1798740460000,
       "latest": "2026-12-29",
       "new_items": 3
     },
@@ -24,8 +24,8 @@
         "alternate": "failed",
         "backup": "read"
       },
-      "collected": 1798718806000,
-      "last_good": 1798718806000,
+      "collected": 1798740464000,
+      "last_good": 1798740464000,
       "latest": null,
       "new_items": 0
     },
@@ -36,18 +36,19 @@
       "routes": {
         "direct": "read"
       },
-      "last_good": 1798718843000,
+      "last_good": 1798740496000,
       "latest": "2026-12-30",
       "new_items": 0
     },
     "theprint": {
       "name": "ThePrint",
       "status": "direct",
-      "read": 8,
+      "read": 14,
       "routes": {
-        "direct": "read"
+        "direct": "read",
+        "index": "read"
       },
-      "last_good": 1798718843000,
+      "last_good": 1798740496000,
       "latest": "2026-12-29",
       "new_items": 1
     },
@@ -58,9 +59,9 @@
       "routes": {
         "direct": "read"
       },
-      "last_good": 1798718843000,
+      "last_good": 1798740496000,
       "latest": "2026-12-31",
-      "new_items": 1
+      "new_items": 0
     },
     "indian_express": {
       "name": "Indian Express",
@@ -70,7 +71,7 @@
         "direct": "failed",
         "index": "read"
       },
-      "last_good": 1798718843000,
+      "last_good": 1798740496000,
       "latest": "2026-12-31",
       "new_items": 0
     },
@@ -82,7 +83,7 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798718843000,
+      "last_good": 1798740496000,
       "latest": "2026-12-30",
       "new_items": 0
     },
@@ -94,7 +95,7 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798718843000,
+      "last_good": 1798740496000,
       "latest": "2026-12-30",
       "new_items": 0
     },
@@ -106,7 +107,7 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798718843000,
+      "last_good": 1798740496000,
       "latest": "2026-12-30",
       "new_items": 0
     },
@@ -118,7 +119,7 @@
         "direct": "failed",
         "index": "read"
       },
-      "last_good": 1798718843000,
+      "last_good": 1798740496000,
       "latest": "2026-12-30",
       "new_items": 0
     },
@@ -129,7 +130,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798718843000,
+      "last_good": 1798740496000,
       "latest": "2026-12-29",
       "new_items": 0
     },
@@ -141,7 +142,7 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798718843000,
+      "last_good": 1798740496000,
       "latest": null,
       "new_items": 0
     },
@@ -152,7 +153,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798718843000,
+      "last_good": 1798740496000,
       "latest": null,
       "new_items": 0
     },
@@ -163,7 +164,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798718843000,
+      "last_good": 1798740496000,
       "latest": null,
       "new_items": 0
     },
@@ -174,7 +175,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798718843000,
+      "last_good": 1798740496000,
       "latest": null,
       "new_items": 0
     },
@@ -185,7 +186,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798718843000,
+      "last_good": 1798740496000,
       "latest": null,
       "new_items": 0
     },
@@ -196,7 +197,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798718843000,
+      "last_good": 1798740496000,
       "latest": null,
       "new_items": 0
     },
@@ -207,7 +208,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798718843000,
+      "last_good": 1798740496000,
       "latest": null,
       "new_items": 0
     }
