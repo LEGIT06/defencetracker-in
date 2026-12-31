@@ -1,30 +1,26 @@
 {
-  "last_successful_sync_ist": "31 Dec 2026, 11:32 AM IST",
+  "last_successful_sync_ist": "31 Dec 2026, 03:00 PM IST",
   "source_health": {
     "pib": {
       "name": "PIB",
-      "status": "archive",
-      "read": 22,
-      "routes": {
-        "direct": "failed",
-        "alternate": "failed",
-        "backup": "read"
-      },
-      "collected": 1798696932000,
-      "last_good": 1798696932000,
-      "latest": "2026-12-29",
-      "new_items": 3
-    },
-    "drdo": {
-      "name": "DRDO press archive",
-      "status": "no_matches",
+      "status": "unavailable",
       "read": 0,
       "routes": {
         "direct": "failed",
-        "alternate": "failed",
-        "backup": "read"
+        "alternate": "failed"
       },
-      "collected": 1798696944000,
+      "last_good": 1798696932000,
+      "latest": null,
+      "new_items": 0
+    },
+    "drdo": {
+      "name": "DRDO press archive",
+      "status": "unavailable",
+      "read": 0,
+      "routes": {
+        "direct": "failed",
+        "alternate": "failed"
+      },
       "last_good": 1798696944000,
       "latest": null,
       "new_items": 0
@@ -36,21 +32,20 @@
       "routes": {
         "direct": "read"
       },
-      "last_good": 1798696979000,
+      "last_good": 1798709444000,
       "latest": "2026-12-30",
       "new_items": 0
     },
     "theprint": {
       "name": "ThePrint",
-      "status": "index",
-      "read": 6,
+      "status": "direct",
+      "read": 8,
       "routes": {
-        "direct": "empty",
-        "index": "read"
+        "direct": "read"
       },
-      "last_good": 1798696979000,
+      "last_good": 1798709444000,
       "latest": "2026-12-29",
-      "new_items": 0
+      "new_items": 1
     },
     "raksha_anirveda": {
       "name": "Raksha Anirveda",
@@ -59,7 +54,7 @@
       "routes": {
         "direct": "read"
       },
-      "last_good": 1798696979000,
+      "last_good": 1798709444000,
       "latest": "2026-12-30",
       "new_items": 0
     },
@@ -71,7 +66,7 @@
         "direct": "failed",
         "index": "read"
       },
-      "last_good": 1798696979000,
+      "last_good": 1798709444000,
       "latest": "2026-12-31",
       "new_items": 0
     },
@@ -83,20 +78,20 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798696979000,
+      "last_good": 1798709444000,
       "latest": "2026-12-30",
       "new_items": 0
     },
     "india_today": {
       "name": "India Today",
-      "status": "no_matches",
-      "read": 0,
+      "status": "index",
+      "read": 2,
       "routes": {
         "direct": "read",
-        "index": "failed"
+        "index": "read"
       },
-      "last_good": 1798696979000,
-      "latest": null,
+      "last_good": 1798709444000,
+      "latest": "2026-12-30",
       "new_items": 0
     },
     "toi": {
@@ -107,7 +102,7 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798696979000,
+      "last_good": 1798709444000,
       "latest": "2026-12-30",
       "new_items": 0
     },
@@ -119,19 +114,19 @@
         "direct": "failed",
         "index": "read"
       },
-      "last_good": 1798696979000,
+      "last_good": 1798709444000,
       "latest": "2026-12-30",
       "new_items": 0
     },
     "ani_search": {
       "name": "ANI",
-      "status": "unavailable",
-      "read": 0,
+      "status": "index",
+      "read": 5,
       "routes": {
-        "index": "failed"
+        "index": "read"
       },
-      "last_good": 1798675164000,
-      "latest": null,
+      "last_good": 1798709444000,
+      "latest": "2026-12-29",
       "new_items": 0
     },
     "bharat_rakshak": {
@@ -142,7 +137,7 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798696979000,
+      "last_good": 1798709444000,
       "latest": null,
       "new_items": 0
     },
@@ -153,7 +148,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798696979000,
+      "last_good": 1798709444000,
       "latest": null,
       "new_items": 0
     },
@@ -164,7 +159,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798696979000,
+      "last_good": 1798709444000,
       "latest": null,
       "new_items": 0
     },
@@ -175,7 +170,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798696979000,
+      "last_good": 1798709444000,
       "latest": null,
       "new_items": 0
     },
@@ -186,7 +181,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798696979000,
+      "last_good": 1798709444000,
       "latest": null,
       "new_items": 0
     },
@@ -197,18 +192,18 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798696979000,
+      "last_good": 1798709444000,
       "latest": null,
       "new_items": 0
     },
     "mod": {
       "name": "Ministry of Defence",
-      "status": "unavailable",
+      "status": "no_matches",
       "read": 0,
       "routes": {
-        "index": "failed"
+        "index": "read"
       },
-      "last_good": 1798675164000,
+      "last_good": 1798709444000,
       "latest": null,
       "new_items": 0
     }
