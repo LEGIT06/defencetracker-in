@@ -2684,6 +2684,23 @@
       "hash": "9f1660627462876963634ef93a9fa7c7373b2b7141535c45e03ddaacfbaeca91"
     },
     {
+      "id": "news-03c28586f462e47d3194",
+      "title": "India Clears Sudarshan Chakra for Development",
+      "source": "Raksha Anirveda",
+      "url": "https://raksha-anirveda.com/india-clears-sudarshan-chakra-for-development/",
+      "published": "2027-01-01",
+      "published_at": "2027-01-01T11:59:03+05:30",
+      "fetched_at": "2027-01-01T17:29:20+05:30",
+      "confidence": "Reported",
+      "via": "direct",
+      "auto": true,
+      "project": "sudarshan",
+      "status": "Source report",
+      "detail": "Media report from Raksha Anirveda. Follow the source for the full report.",
+      "extra": [],
+      "date_origin": "Source publication date"
+    },
+    {
       "id": "news-875a797d3b3b430afd86",
       "title": "Defence ministry clears Sudarshan Chakra missile shield project",
       "source": "Hindustan Times",
@@ -2809,6 +2826,33 @@
     }
   ],
   "scans": [
+    {
+      "stamp": 1798804760000,
+      "added": 2,
+      "sources": [
+        "DRDO press archive",
+        "ET Defence",
+        "ThePrint",
+        "Raksha Anirveda",
+        "Indian Express",
+        "Hindustan Times",
+        "India Today",
+        "Times of India",
+        "The Tribune",
+        "ANI",
+        "Livefist Defence",
+        "HAL",
+        "BEL",
+        "Mazagon Dock",
+        "GRSE",
+        "BDL",
+        "Ministry of Defence"
+      ],
+      "failed": [
+        "PIB"
+      ],
+      "summary": "17 of 18 sources read. 8 project reports in the current feed."
+    },
     {
       "stamp": 1798783490000,
       "added": 3,
@@ -3047,35 +3091,9 @@
       ],
       "failed": [],
       "summary": "18 of 18 sources read. 5 project reports in the current feed."
-    },
-    {
-      "stamp": 1798638114000,
-      "added": 12,
-      "sources": [
-        "PIB",
-        "DRDO press archive",
-        "ET Defence",
-        "ThePrint",
-        "Raksha Anirveda",
-        "Indian Express",
-        "Hindustan Times",
-        "India Today",
-        "Times of India",
-        "The Tribune",
-        "ANI",
-        "Livefist Defence",
-        "HAL",
-        "BEL",
-        "Mazagon Dock",
-        "GRSE",
-        "BDL",
-        "Ministry of Defence"
-      ],
-      "failed": [],
-      "summary": "18 of 18 sources read. 5 project reports in the current feed."
     }
   ],
-  "saved": 1798783490000,
+  "saved": 1798804760000,
   "feeds": [
     {
       "key": "pib",
@@ -3096,7 +3114,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798783459000,
+      "lastGood": 1798804733000,
       "status": "no_matches",
       "routes": {
         "direct": "failed",
@@ -3110,7 +3128,7 @@
       "ok": true,
       "count": 8,
       "latest": "2026-12-30",
-      "lastGood": 1798783490000,
+      "lastGood": 1798804760000,
       "status": "direct",
       "routes": {
         "direct": "read",
@@ -3121,12 +3139,12 @@
       "key": "theprint",
       "name": "ThePrint",
       "ok": true,
-      "count": 7,
+      "count": 15,
       "latest": "2027-01-01",
-      "lastGood": 1798783490000,
-      "status": "index",
+      "lastGood": 1798804760000,
+      "status": "direct",
       "routes": {
-        "direct": "empty",
+        "direct": "read",
         "index": "read"
       }
     },
@@ -3134,9 +3152,9 @@
       "key": "raksha_anirveda",
       "name": "Raksha Anirveda",
       "ok": true,
-      "count": 11,
-      "latest": "2026-12-31",
-      "lastGood": 1798783490000,
+      "count": 12,
+      "latest": "2027-01-01",
+      "lastGood": 1798804760000,
       "status": "direct",
       "routes": {
         "direct": "read"
@@ -3148,7 +3166,7 @@
       "ok": true,
       "count": 1,
       "latest": "2026-12-31",
-      "lastGood": 1798783490000,
+      "lastGood": 1798804760000,
       "status": "index",
       "routes": {
         "direct": "failed",
@@ -3161,7 +3179,7 @@
       "ok": true,
       "count": 1,
       "latest": "2027-01-01",
-      "lastGood": 1798783490000,
+      "lastGood": 1798804760000,
       "status": "direct",
       "routes": {
         "direct": "read"
@@ -3173,7 +3191,7 @@
       "ok": true,
       "count": 1,
       "latest": "2026-12-30",
-      "lastGood": 1798783490000,
+      "lastGood": 1798804760000,
       "status": "index",
       "routes": {
         "direct": "read",
@@ -3184,9 +3202,9 @@
       "key": "toi",
       "name": "Times of India",
       "ok": true,
-      "count": 7,
-      "latest": "2026-12-30",
-      "lastGood": 1798783490000,
+      "count": 6,
+      "latest": "2026-12-31",
+      "lastGood": 1798804760000,
       "status": "index",
       "routes": {
         "direct": "read",
@@ -3197,9 +3215,9 @@
       "key": "tribune",
       "name": "The Tribune",
       "ok": true,
-      "count": 4,
+      "count": 3,
       "latest": "2026-12-30",
-      "lastGood": 1798783490000,
+      "lastGood": 1798804760000,
       "status": "index",
       "routes": {
         "direct": "failed",
@@ -3210,9 +3228,9 @@
       "key": "ani_search",
       "name": "ANI",
       "ok": true,
-      "count": 5,
+      "count": 3,
       "latest": "2026-12-29",
-      "lastGood": 1798783490000,
+      "lastGood": 1798804760000,
       "status": "index",
       "routes": {
         "index": "read"
@@ -3224,7 +3242,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798783490000,
+      "lastGood": 1798804760000,
       "status": "no_matches",
       "routes": {
         "direct": "read",
@@ -3237,7 +3255,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798783490000,
+      "lastGood": 1798804760000,
       "status": "no_matches",
       "routes": {
         "index": "read"
@@ -3249,7 +3267,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798783490000,
+      "lastGood": 1798804760000,
       "status": "no_matches",
       "routes": {
         "index": "read"
@@ -3261,7 +3279,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798783490000,
+      "lastGood": 1798804760000,
       "status": "no_matches",
       "routes": {
         "index": "read"
@@ -3273,7 +3291,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798783490000,
+      "lastGood": 1798804760000,
       "status": "no_matches",
       "routes": {
         "index": "read"
@@ -3285,7 +3303,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798783490000,
+      "lastGood": 1798804760000,
       "status": "no_matches",
       "routes": {
         "index": "read"
@@ -3297,7 +3315,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798783490000,
+      "lastGood": 1798804760000,
       "status": "no_matches",
       "routes": {
         "index": "read"
@@ -3305,6 +3323,22 @@
     }
   ],
   "changes": [
+    {
+      "kind": "Added",
+      "stamp": 1798804760000,
+      "id": "news-03c28586f462e47d3194",
+      "title": "India Clears Sudarshan Chakra for Development",
+      "url": "https://raksha-anirveda.com/india-clears-sudarshan-chakra-for-development/",
+      "source": "Raksha Anirveda"
+    },
+    {
+      "kind": "Added",
+      "stamp": 1798804760000,
+      "id": "news-cd871c481aaaffeaa952",
+      "title": "Packing a punch: DRDO’s long-range Pinaka hits target at 120km range at Chandipur test range",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaVdlNk5XTEJKMjI0b2FlYk1YeUZNbWc2NGhqTS1leFhON21Zd0FNLU4tVHAtU3EtUzFRNHRyUHdHNWoxbFVNS2Z3cFdHWjMxcl9JMEFlNnMtVUE3X3FfZzllOXBVQWtQalBIQUgxYTk1VXVYQUt5bnl0aFBZbzdLaGRKQlpFY3dWOEEyb3NfV3RleEY2NnJ3ZnZKbnI3NlJGRUZGRW15cHZTR0lZVEdsZnlnOFprQldwY0lraW1BTkpYWENDelVFRHo4cnhmd2xxUmQ1X3dTUTB3VFJNZlk2cnl1SXR1U0MtVWtVNTBnRdIB9AFBVV95cUxQRVo0UnM4RVYtMk5pMHQtQWdZOHFvRXkxVVZuM3lXTjN3SllrNFRKYUc1MWlDaHdqREpxUzJrdkhwQ21teWFKdUtFMW1WbGZJTl9Ud1hYZkJOUUxwWlljSHBZN3A1VUdEUmpTd0RUTlFSZm5hczBRb2VPclN6enV5WXZaRGl1ejNmZlFZZGtMamlmSTNaM3pPbHo3RVRpcnVCRFpfUHpmdGpuNGllendKY19STXVveEVfd0tlc2pHakZhbmV2X3pLNnRGX1pFc3JUa2lmNFpIWG5KelRIQ3lLWG03Z2gxak53bnZja01RTDBQVGI3",
+      "source": "Times of India"
+    },
     {
       "kind": "Added",
       "stamp": 1798783490000,
@@ -3336,14 +3370,6 @@
       "title": "India Launches AI-Enabled Coast Guard Ships",
       "url": "https://raksha-anirveda.com/india-launches-ai-enabled-coast-guard-ships/",
       "source": "Raksha Anirveda"
-    },
-    {
-      "kind": "Added",
-      "stamp": 1798671937000,
-      "id": "news-602ad47bcb56940d739e",
-      "title": "Built by two Pune DRDO facilities, Pinaka guided rocket tested at its maximum range",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOd2h4S0hGT3dHMU1qbTdYVHRieXpFWF9Dc0oxbHNSSjJSOTRsN2Z5aHhRSFpxRWlsU1hrMkpGdGtMU2FVZzlMTVpCTjY4bEJjTExSZ3c5Z3RPSVNCVW5kbG9FM01PMTdGTnhxOVdUWk5hMXJYRGs5Qi1DeFpkNjJxZzk0SGk5VGgzbnZuQ2RHV0RKQmc5UGt3MFRjb3RsRUxYTzltNHo0aUpRYzcxOW41aE4wdzV3VFVQdzREeWppQkNMc2NLTzN3WHdMTnJQbkJ3aGNNN9IB2wFBVV95cUxQc2ltb0d6RDhpVTA1SWpkR01WLWtwNWUwVEFtQzhYQzNUV3JJNnBoekZXazNla1dZYVpidDhhaHBxTS1uaDBHZ1VraEFuZXpROGdITEwzNENidjIzek01VzY2Y0Jtd1hZTjl1aGhwNVdqeFRZS1I0dDF4cGRkbEw4X0RlWWEtcUdCUk9waVlSSGYtV253dFJmTVdqRmxUWGZYU0F0ZksyWkpXTVAtTWI4b1VkUlF5NmVXTVBGaDcybzdJNXBxWDhTMHdyWVk3Q3pCZVZMdk13bkozeXc",
-      "source": "Indian Express"
     },
     {
       "kind": "Added",
@@ -3545,6 +3571,18 @@
       "via": "index"
     },
     {
+      "id": "news-cd871c481aaaffeaa952",
+      "title": "Packing a punch: DRDO’s long-range Pinaka hits target at 120km range at Chandipur test range",
+      "source": "Times of India",
+      "published": "2026-12-31",
+      "published_at": "2026-12-31T17:30:00+05:30",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaVdlNk5XTEJKMjI0b2FlYk1YeUZNbWc2NGhqTS1leFhON21Zd0FNLU4tVHAtU3EtUzFRNHRyUHdHNWoxbFVNS2Z3cFdHWjMxcl9JMEFlNnMtVUE3X3FfZzllOXBVQWtQalBIQUgxYTk1VXVYQUt5bnl0aFBZbzdLaGRKQlpFY3dWOEEyb3NfV3RleEY2NnJ3ZnZKbnI3NlJGRUZGRW15cHZTR0lZVEdsZnlnOFprQldwY0lraW1BTkpYWENDelVFRHo4cnhmd2xxUmQ1X3dTUTB3VFJNZlk2cnl1SXR1U0MtVWtVNTBnRdIB9AFBVV95cUxQRVo0UnM4RVYtMk5pMHQtQWdZOHFvRXkxVVZuM3lXTjN3SllrNFRKYUc1MWlDaHdqREpxUzJrdkhwQ21teWFKdUtFMW1WbGZJTl9Ud1hYZkJOUUxwWlljSHBZN3A1VUdEUmpTd0RUTlFSZm5hczBRb2VPclN6enV5WXZaRGl1ejNmZlFZZGtMamlmSTNaM3pPbHo3RVRpcnVCRFpfUHpmdGpuNGllendKY19STXVveEVfd0tlc2pHakZhbmV2X3pLNnRGX1pFc3JUa2lmNFpIWG5KelRIQ3lLWG03Z2gxak53bnZja01RTDBQVGI3",
+      "via": "index",
+      "confidence": "Reported",
+      "fetched_at": "2026-12-30T19:11:54+05:30",
+      "related": true
+    },
+    {
       "id": "news-a80e8d515804dcddc43e",
       "title": "India Launches AI-Enabled Coast Guard Ships",
       "source": "Raksha Anirveda",
@@ -3554,18 +3592,6 @@
       "fetched_at": "2026-12-31T17:37:23+05:30",
       "confidence": "Reported",
       "via": "direct"
-    },
-    {
-      "id": "news-602ad47bcb56940d739e",
-      "title": "Built by two Pune DRDO facilities, Pinaka guided rocket tested at its maximum range",
-      "source": "Indian Express",
-      "published": "2026-12-31",
-      "published_at": "2026-12-31T00:17:18+05:30",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOd2h4S0hGT3dHMU1qbTdYVHRieXpFWF9Dc0oxbHNSSjJSOTRsN2Z5aHhRSFpxRWlsU1hrMkpGdGtMU2FVZzlMTVpCTjY4bEJjTExSZ3c5Z3RPSVNCVW5kbG9FM01PMTdGTnhxOVdUWk5hMXJYRGs5Qi1DeFpkNjJxZzk0SGk5VGgzbnZuQ2RHV0RKQmc5UGt3MFRjb3RsRUxYTzltNHo0aUpRYzcxOW41aE4wdzV3VFVQdzREeWppQkNMc2NLTzN3WHdMTnJQbkJ3aGNNN9IB2wFBVV95cUxQc2ltb0d6RDhpVTA1SWpkR01WLWtwNWUwVEFtQzhYQzNUV3JJNnBoekZXazNla1dZYVpidDhhaHBxTS1uaDBHZ1VraEFuZXpROGdITEwzNENidjIzek01VzY2Y0Jtd1hZTjl1aGhwNVdqeFRZS1I0dDF4cGRkbEw4X0RlWWEtcUdCUk9waVlSSGYtV253dFJmTVdqRmxUWGZYU0F0ZksyWkpXTVAtTWI4b1VkUlF5NmVXTVBGaDcybzdJNXBxWDhTMHdyWVk3Q3pCZVZMdk13bkozeXc",
-      "via": "index",
-      "confidence": "Reported",
-      "fetched_at": "2026-12-31T04:35:37+05:30",
-      "related": true
     },
     {
       "id": "news-6c759f9d72ffc85ab4c3",
@@ -3992,6 +4018,12 @@
     ],
     "raksha_anirveda": [
       {
+        "title": "India Clears Sudarshan Chakra for Development",
+        "url": "https://raksha-anirveda.com/india-clears-sudarshan-chakra-for-development/",
+        "published": "2027-01-01",
+        "via": "direct"
+      },
+      {
         "title": "India Launches AI-Enabled Coast Guard Ships",
         "url": "https://raksha-anirveda.com/india-launches-ai-enabled-coast-guard-ships/",
         "published": "2026-12-31",
@@ -4054,12 +4086,6 @@
       {
         "title": "Indian Army Displays Taara Robot, Built by General Autonomy",
         "url": "https://raksha-anirveda.com/indian-army-displays-taara-robot-built-by-general-autonomy/",
-        "published": "2026-12-18",
-        "via": "direct"
-      },
-      {
-        "title": "Indian Army Unveils Military-Focused AI Model ‘PRATHAM’",
-        "url": "https://raksha-anirveda.com/indian-army-unveils-military-focused-ai-model-pratham/",
         "published": "2026-12-18",
         "via": "direct"
       }

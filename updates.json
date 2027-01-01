@@ -1,7 +1,7 @@
 {
-  "last_sync_ist": "01 Jan 2027, 11:34 AM IST",
-  "total_records": 93,
-  "new_this_run": 3,
+  "last_sync_ist": "01 Jan 2027, 05:29 PM IST",
+  "total_records": 94,
+  "new_this_run": 2,
   "source_health": {
     "pib": {
       "name": "PIB",
@@ -24,8 +24,8 @@
         "alternate": "failed",
         "backup": "read"
       },
-      "collected": 1798783459000,
-      "last_good": 1798783459000,
+      "collected": 1798804733000,
+      "last_good": 1798804733000,
       "latest": null,
       "new_items": 0
     },
@@ -37,32 +37,32 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798783490000,
+      "last_good": 1798804760000,
       "latest": "2026-12-30",
-      "new_items": 1
+      "new_items": 0
     },
     "theprint": {
       "name": "ThePrint",
-      "status": "index",
-      "read": 7,
+      "status": "direct",
+      "read": 15,
       "routes": {
-        "direct": "empty",
+        "direct": "read",
         "index": "read"
       },
-      "last_good": 1798783490000,
+      "last_good": 1798804760000,
       "latest": "2027-01-01",
       "new_items": 1
     },
     "raksha_anirveda": {
       "name": "Raksha Anirveda",
       "status": "direct",
-      "read": 11,
+      "read": 12,
       "routes": {
         "direct": "read"
       },
-      "last_good": 1798783490000,
-      "latest": "2026-12-31",
-      "new_items": 0
+      "last_good": 1798804760000,
+      "latest": "2027-01-01",
+      "new_items": 1
     },
     "indian_express": {
       "name": "Indian Express",
@@ -72,7 +72,7 @@
         "direct": "failed",
         "index": "read"
       },
-      "last_good": 1798783490000,
+      "last_good": 1798804760000,
       "latest": "2026-12-31",
       "new_items": 0
     },
@@ -83,9 +83,9 @@
       "routes": {
         "direct": "read"
       },
-      "last_good": 1798783490000,
+      "last_good": 1798804760000,
       "latest": "2027-01-01",
-      "new_items": 1
+      "new_items": 0
     },
     "india_today": {
       "name": "India Today",
@@ -95,42 +95,42 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798783490000,
+      "last_good": 1798804760000,
       "latest": "2026-12-30",
       "new_items": 0
     },
     "toi": {
       "name": "Times of India",
       "status": "index",
-      "read": 7,
+      "read": 6,
       "routes": {
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798783490000,
-      "latest": "2026-12-30",
+      "last_good": 1798804760000,
+      "latest": "2026-12-31",
       "new_items": 0
     },
     "tribune": {
       "name": "The Tribune",
       "status": "index",
-      "read": 4,
+      "read": 3,
       "routes": {
         "direct": "failed",
         "index": "read"
       },
-      "last_good": 1798783490000,
+      "last_good": 1798804760000,
       "latest": "2026-12-30",
       "new_items": 0
     },
     "ani_search": {
       "name": "ANI",
       "status": "index",
-      "read": 5,
+      "read": 3,
       "routes": {
         "index": "read"
       },
-      "last_good": 1798783490000,
+      "last_good": 1798804760000,
       "latest": "2026-12-29",
       "new_items": 0
     },
@@ -142,7 +142,7 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798783490000,
+      "last_good": 1798804760000,
       "latest": null,
       "new_items": 0
     },
@@ -153,7 +153,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798783490000,
+      "last_good": 1798804760000,
       "latest": null,
       "new_items": 0
     },
@@ -164,7 +164,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798783490000,
+      "last_good": 1798804760000,
       "latest": null,
       "new_items": 0
     },
@@ -175,7 +175,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798783490000,
+      "last_good": 1798804760000,
       "latest": null,
       "new_items": 0
     },
@@ -186,7 +186,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798783490000,
+      "last_good": 1798804760000,
       "latest": null,
       "new_items": 0
     },
@@ -197,7 +197,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798783490000,
+      "last_good": 1798804760000,
       "latest": null,
       "new_items": 0
     },
@@ -208,12 +208,24 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798783490000,
+      "last_good": 1798804760000,
       "latest": null,
       "new_items": 0
     }
   },
   "records": [
+    {
+      "id": "03c28586f462e47d3194",
+      "title": "India Clears Sudarshan Chakra for Development",
+      "url": "https://raksha-anirveda.com/india-clears-sudarshan-chakra-for-development/",
+      "publisher": "Raksha Anirveda",
+      "source_id": "raksha_anirveda",
+      "verification": "REPORTED",
+      "via": "direct",
+      "published_raw": "2027-01-01T11:59:03+05:30",
+      "fetched_at": "2027-01-01T17:29:20+05:30",
+      "project": "sudarshan"
+    },
     {
       "id": "90a6d4c575cf017296ce",
       "title": "2027: India moves to seal fighter jet, submarine and transport plane deals to bolster combat prowess",
@@ -237,6 +249,18 @@
       "published_raw": "2027-01-01T06:43:26+05:30",
       "fetched_at": "2027-01-01T11:34:50+05:30",
       "project": "sudarshan"
+    },
+    {
+      "id": "cd871c481aaaffeaa952",
+      "title": "Packing a punch: DRDO’s long-range Pinaka hits target at 120km range at Chandipur test range",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaVdlNk5XTEJKMjI0b2FlYk1YeUZNbWc2NGhqTS1leFhON21Zd0FNLU4tVHAtU3EtUzFRNHRyUHdHNWoxbFVNS2Z3cFdHWjMxcl9JMEFlNnMtVUE3X3FfZzllOXBVQWtQalBIQUgxYTk1VXVYQUt5bnl0aFBZbzdLaGRKQlpFY3dWOEEyb3NfV3RleEY2NnJ3ZnZKbnI3NlJGRUZGRW15cHZTR0lZVEdsZnlnOFprQldwY0lraW1BTkpYWENDelVFRHo4cnhmd2xxUmQ1X3dTUTB3VFJNZlk2cnl1SXR1U0MtVWtVNTBnRdIB9AFBVV95cUxQRVo0UnM4RVYtMk5pMHQtQWdZOHFvRXkxVVZuM3lXTjN3SllrNFRKYUc1MWlDaHdqREpxUzJrdkhwQ21teWFKdUtFMW1WbGZJTl9Ud1hYZkJOUUxwWlljSHBZN3A1VUdEUmpTd0RUTlFSZm5hczBRb2VPclN6enV5WXZaRGl1ejNmZlFZZGtMamlmSTNaM3pPbHo3RVRpcnVCRFpfUHpmdGpuNGllendKY19STXVveEVfd0tlc2pHakZhbmV2X3pLNnRGX1pFc3JUa2lmNFpIWG5KelRIQ3lLWG03Z2gxak53bnZja01RTDBQVGI3",
+      "publisher": "Times of India",
+      "source_id": "toi",
+      "verification": "REPORTED",
+      "via": "index",
+      "published_raw": "2026-12-31T17:30:00+05:30",
+      "fetched_at": "2026-12-30T19:11:54+05:30",
+      "project": "pinaka"
     },
     {
       "id": "a80e8d515804dcddc43e",
@@ -452,18 +476,6 @@
       "via": "direct",
       "published_raw": "2026-12-29T22:04:19+05:30",
       "fetched_at": "2026-12-30T04:47:00+05:30",
-      "project": "pinaka"
-    },
-    {
-      "id": "cd871c481aaaffeaa952",
-      "title": "Packing a punch: DRDO’s long-range Pinaka hits target at 120km range at Chandipur test range",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaVdlNk5XTEJKMjI0b2FlYk1YeUZNbWc2NGhqTS1leFhON21Zd0FNLU4tVHAtU3EtUzFRNHRyUHdHNWoxbFVNS2Z3cFdHWjMxcl9JMEFlNnMtVUE3X3FfZzllOXBVQWtQalBIQUgxYTk1VXVYQUt5bnl0aFBZbzdLaGRKQlpFY3dWOEEyb3NfV3RleEY2NnJ3ZnZKbnI3NlJGRUZGRW15cHZTR0lZVEdsZnlnOFprQldwY0lraW1BTkpYWENDelVFRHo4cnhmd2xxUmQ1X3dTUTB3VFJNZlk2cnl1SXR1U0MtVWtVNTBnRdIB9AFBVV95cUxQRVo0UnM4RVYtMk5pMHQtQWdZOHFvRXkxVVZuM3lXTjN3SllrNFRKYUc1MWlDaHdqREpxUzJrdkhwQ21teWFKdUtFMW1WbGZJTl9Ud1hYZkJOUUxwWlljSHBZN3A1VUdEUmpTd0RUTlFSZm5hczBRb2VPclN6enV5WXZaRGl1ejNmZlFZZGtMamlmSTNaM3pPbHo3RVRpcnVCRFpfUHpmdGpuNGllendKY19STXVveEVfd0tlc2pHakZhbmV2X3pLNnRGX1pFc3JUa2lmNFpIWG5KelRIQ3lLWG03Z2gxak53bnZja01RTDBQVGI3",
-      "publisher": "Times of India",
-      "source_id": "toi",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-29T22:04:00+05:30",
-      "fetched_at": "2026-12-30T19:11:54+05:30",
       "project": "pinaka"
     },
     {

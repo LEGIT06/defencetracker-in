@@ -1,5 +1,5 @@
 {
-  "last_successful_sync_ist": "01 Jan 2027, 11:34 AM IST",
+  "last_successful_sync_ist": "01 Jan 2027, 05:29 PM IST",
   "source_health": {
     "pib": {
       "name": "PIB",
@@ -22,8 +22,8 @@
         "alternate": "failed",
         "backup": "read"
       },
-      "collected": 1798783459000,
-      "last_good": 1798783459000,
+      "collected": 1798804733000,
+      "last_good": 1798804733000,
       "latest": null,
       "new_items": 0
     },
@@ -35,32 +35,32 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798783490000,
+      "last_good": 1798804760000,
       "latest": "2026-12-30",
-      "new_items": 1
+      "new_items": 0
     },
     "theprint": {
       "name": "ThePrint",
-      "status": "index",
-      "read": 7,
+      "status": "direct",
+      "read": 15,
       "routes": {
-        "direct": "empty",
+        "direct": "read",
         "index": "read"
       },
-      "last_good": 1798783490000,
+      "last_good": 1798804760000,
       "latest": "2027-01-01",
       "new_items": 1
     },
     "raksha_anirveda": {
       "name": "Raksha Anirveda",
       "status": "direct",
-      "read": 11,
+      "read": 12,
       "routes": {
         "direct": "read"
       },
-      "last_good": 1798783490000,
-      "latest": "2026-12-31",
-      "new_items": 0
+      "last_good": 1798804760000,
+      "latest": "2027-01-01",
+      "new_items": 1
     },
     "indian_express": {
       "name": "Indian Express",
@@ -70,7 +70,7 @@
         "direct": "failed",
         "index": "read"
       },
-      "last_good": 1798783490000,
+      "last_good": 1798804760000,
       "latest": "2026-12-31",
       "new_items": 0
     },
@@ -81,9 +81,9 @@
       "routes": {
         "direct": "read"
       },
-      "last_good": 1798783490000,
+      "last_good": 1798804760000,
       "latest": "2027-01-01",
-      "new_items": 1
+      "new_items": 0
     },
     "india_today": {
       "name": "India Today",
@@ -93,42 +93,42 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798783490000,
+      "last_good": 1798804760000,
       "latest": "2026-12-30",
       "new_items": 0
     },
     "toi": {
       "name": "Times of India",
       "status": "index",
-      "read": 7,
+      "read": 6,
       "routes": {
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798783490000,
-      "latest": "2026-12-30",
+      "last_good": 1798804760000,
+      "latest": "2026-12-31",
       "new_items": 0
     },
     "tribune": {
       "name": "The Tribune",
       "status": "index",
-      "read": 4,
+      "read": 3,
       "routes": {
         "direct": "failed",
         "index": "read"
       },
-      "last_good": 1798783490000,
+      "last_good": 1798804760000,
       "latest": "2026-12-30",
       "new_items": 0
     },
     "ani_search": {
       "name": "ANI",
       "status": "index",
-      "read": 5,
+      "read": 3,
       "routes": {
         "index": "read"
       },
-      "last_good": 1798783490000,
+      "last_good": 1798804760000,
       "latest": "2026-12-29",
       "new_items": 0
     },
@@ -140,7 +140,7 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798783490000,
+      "last_good": 1798804760000,
       "latest": null,
       "new_items": 0
     },
@@ -151,7 +151,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798783490000,
+      "last_good": 1798804760000,
       "latest": null,
       "new_items": 0
     },
@@ -162,7 +162,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798783490000,
+      "last_good": 1798804760000,
       "latest": null,
       "new_items": 0
     },
@@ -173,7 +173,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798783490000,
+      "last_good": 1798804760000,
       "latest": null,
       "new_items": 0
     },
@@ -184,7 +184,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798783490000,
+      "last_good": 1798804760000,
       "latest": null,
       "new_items": 0
     },
@@ -195,7 +195,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798783490000,
+      "last_good": 1798804760000,
       "latest": null,
       "new_items": 0
     },
@@ -206,7 +206,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798783490000,
+      "last_good": 1798804760000,
       "latest": null,
       "new_items": 0
     }
