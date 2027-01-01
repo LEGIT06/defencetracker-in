@@ -1,7 +1,7 @@
 {
-  "last_sync_ist": "01 Jan 2027, 05:36 AM IST",
-  "total_records": 90,
-  "new_this_run": 1,
+  "last_sync_ist": "01 Jan 2027, 11:34 AM IST",
+  "total_records": 93,
+  "new_this_run": 3,
   "source_health": {
     "pib": {
       "name": "PIB",
@@ -24,32 +24,33 @@
         "alternate": "failed",
         "backup": "read"
       },
-      "collected": 1798761950000,
-      "last_good": 1798761950000,
+      "collected": 1798783459000,
+      "last_good": 1798783459000,
       "latest": null,
       "new_items": 0
     },
     "et_defence": {
       "name": "ET Defence",
       "status": "direct",
-      "read": 4,
-      "routes": {
-        "direct": "read"
-      },
-      "last_good": 1798761984000,
-      "latest": "2026-12-30",
-      "new_items": 0
-    },
-    "theprint": {
-      "name": "ThePrint",
-      "status": "direct",
-      "read": 14,
+      "read": 8,
       "routes": {
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798761984000,
-      "latest": "2026-12-29",
+      "last_good": 1798783490000,
+      "latest": "2026-12-30",
+      "new_items": 1
+    },
+    "theprint": {
+      "name": "ThePrint",
+      "status": "index",
+      "read": 7,
+      "routes": {
+        "direct": "empty",
+        "index": "read"
+      },
+      "last_good": 1798783490000,
+      "latest": "2027-01-01",
       "new_items": 1
     },
     "raksha_anirveda": {
@@ -59,7 +60,7 @@
       "routes": {
         "direct": "read"
       },
-      "last_good": 1798761984000,
+      "last_good": 1798783490000,
       "latest": "2026-12-31",
       "new_items": 0
     },
@@ -71,21 +72,20 @@
         "direct": "failed",
         "index": "read"
       },
-      "last_good": 1798761984000,
+      "last_good": 1798783490000,
       "latest": "2026-12-31",
       "new_items": 0
     },
     "hindustan_times": {
       "name": "Hindustan Times",
-      "status": "index",
-      "read": 3,
+      "status": "direct",
+      "read": 1,
       "routes": {
-        "direct": "read",
-        "index": "read"
+        "direct": "read"
       },
-      "last_good": 1798761984000,
-      "latest": "2026-12-30",
-      "new_items": 0
+      "last_good": 1798783490000,
+      "latest": "2027-01-01",
+      "new_items": 1
     },
     "india_today": {
       "name": "India Today",
@@ -95,7 +95,7 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798761984000,
+      "last_good": 1798783490000,
       "latest": "2026-12-30",
       "new_items": 0
     },
@@ -107,20 +107,20 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798761984000,
+      "last_good": 1798783490000,
       "latest": "2026-12-30",
       "new_items": 0
     },
     "tribune": {
       "name": "The Tribune",
-      "status": "unavailable",
-      "read": 0,
+      "status": "index",
+      "read": 4,
       "routes": {
         "direct": "failed",
-        "index": "failed"
+        "index": "read"
       },
-      "last_good": 1798740496000,
-      "latest": null,
+      "last_good": 1798783490000,
+      "latest": "2026-12-30",
       "new_items": 0
     },
     "ani_search": {
@@ -130,7 +130,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798761984000,
+      "last_good": 1798783490000,
       "latest": "2026-12-29",
       "new_items": 0
     },
@@ -142,7 +142,7 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798761984000,
+      "last_good": 1798783490000,
       "latest": null,
       "new_items": 0
     },
@@ -153,7 +153,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798761984000,
+      "last_good": 1798783490000,
       "latest": null,
       "new_items": 0
     },
@@ -164,18 +164,18 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798761984000,
+      "last_good": 1798783490000,
       "latest": null,
       "new_items": 0
     },
     "mdl": {
       "name": "Mazagon Dock",
-      "status": "unavailable",
+      "status": "no_matches",
       "read": 0,
       "routes": {
-        "index": "failed"
+        "index": "read"
       },
-      "last_good": 1798740496000,
+      "last_good": 1798783490000,
       "latest": null,
       "new_items": 0
     },
@@ -186,7 +186,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798761984000,
+      "last_good": 1798783490000,
       "latest": null,
       "new_items": 0
     },
@@ -197,7 +197,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798761984000,
+      "last_good": 1798783490000,
       "latest": null,
       "new_items": 0
     },
@@ -208,12 +208,36 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798761984000,
+      "last_good": 1798783490000,
       "latest": null,
       "new_items": 0
     }
   },
   "records": [
+    {
+      "id": "90a6d4c575cf017296ce",
+      "title": "2027: India moves to seal fighter jet, submarine and transport plane deals to bolster combat prowess",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQXd5VVFPN1ZjYnZvQWtUaGFER29GeThGeHhSdWk2bi1NN0dHdk9GaDdKajh0dWo4SVo5RjVmUXJ2TVJvMkVOQndnVTBfYkdkaW01WHh5Q3NRS2Z4Vzk4d3lrRTFMWjRSRUFHOHROazIzUGdVUUFrNnFlVjF4WkhZZjdKd1VFSTM2NTBqYjZqZFoxRjVQaEhJQ1ZfTkpHS1BLR21zb3ZDWXlSdS1KNHZ1V1FjcDJTbXZ2ZFJZU1Y3Q2ZTNmxqZi0weHhDLXJ1QdIB0wFBVV95cUxOUU9reDZJTkhtMVh2ZWpBODA2VTdjWnBvcEtjTmNNcDNUNkhGMmdtQXdDVnRKNVg3OG1IcndYY1QxSEVMQXhTV25UUHNwdkJKcnViT0hnUm4xTXVSSHBCTFlwc2prbE56cllWa1U0Tng5SU9pWVNBaTVJWndKR0NIWFE3OThsR2NGYjBuUDFHaHI3ZHJHRGdhWm5SVDJHRmlya2tvOGlLVlpJTkplZTFQMU5rQnFLSGFReGlmaURkLUpUZTQxOWU0MVdITGhzNlV4LXNz",
+      "publisher": "ThePrint",
+      "source_id": "theprint",
+      "verification": "REPORTED",
+      "via": "index",
+      "published_raw": "2027-01-01T10:15:36+05:30",
+      "fetched_at": "2027-01-01T11:34:50+05:30",
+      "project": ""
+    },
+    {
+      "id": "875a797d3b3b430afd86",
+      "title": "Defence ministry clears Sudarshan Chakra missile shield project",
+      "url": "https://www.hindustantimes.com/india-news/defence-ministry-clears-sudarshan-chakra-missile-shield-project-101798765556014.html",
+      "publisher": "Hindustan Times",
+      "source_id": "hindustan_times",
+      "verification": "REPORTED",
+      "via": "direct",
+      "published_raw": "2027-01-01T06:43:26+05:30",
+      "fetched_at": "2027-01-01T11:34:50+05:30",
+      "project": "sudarshan"
+    },
     {
       "id": "a80e8d515804dcddc43e",
       "title": "India Launches AI-Enabled Coast Guard Ships",
@@ -237,6 +261,18 @@
       "published_raw": "2026-12-31T00:17:18+05:30",
       "fetched_at": "2026-12-31T04:35:37+05:30",
       "project": "pinaka"
+    },
+    {
+      "id": "096809048f2d81d1b9ac",
+      "title": "India successfully testfires BrahMos cruise missile land-attack version",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9KSnVjMkJuSm93VDNxTmROY0pEbllQY1VhTmVDZVYwTXVoZVdBbGIyQlNWWU9hdG1LMGphdDRvZ05GZlpjRFEzTmR1eEt0ajJuT3lyTTlRYWtaVG14Z3ZKdnRzSHZjdDBSNXl4NFNoZldlcjI3Q05YaG5oSmg",
+      "publisher": "ET Defence",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "via": "index",
+      "published_raw": "2026-12-30T21:52:27+05:30",
+      "fetched_at": "2027-01-01T11:34:50+05:30",
+      "project": "brahmos"
     },
     {
       "id": "6c759f9d72ffc85ab4c3",
@@ -285,6 +321,18 @@
       "published_raw": "2026-12-30T15:56:59+05:30",
       "fetched_at": "2026-12-31T04:35:37+05:30",
       "project": "pinaka"
+    },
+    {
+      "id": "8a0c8d42944bcb5bcd2c",
+      "title": "Sagar Defence wins drone role across 21 Coast Guard vessels",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQ1lDaFFZeUgyamxTajdYanhnTHRaTzJvMTJGZ2RMYmo5Y00zWUkzalZvRlBmSXdrQVNyNVhaakRhMmEwc3pFQWs3Q0VSdy1KdDY2UVhiak5rbExfdmJqUWt2ZlFIWEpnM0NGZ25zb3czWmptNVl3a1ExLS1rMEIyMUZuSGxtSnhOTjBsQXQ5LVMxaEdaNGxwZWFzOGpjTF9BaW9rWEU0dXM2eWNsTXA4bER1SDhEQlBESXBKQ1k3YVc1NzItcmsyMXAyV1FGOWg3bUxnWUZ30gHbAUFVX3lxTE8zVC1PM0dHcWsxUVNLTFNaa3hnaU1XS2Q3alRFaFlzR0U4QnBtU3diSHZZLV9rTTlTZE5mV2ZZek1TNlNsT0hKN1duYkNaQUxlZWdxY1Q3LUYwdGNBeUthdlJLa3kwZnJuLXhvNGUyVHJVNDBuek5nT3UwRzBZdjh1YlZ0WWQxQ1d3WkVodl94WC1XWFpQRnNhRUJ0R2JXdVU4aUlrcmxTeEREc09rNFJUTFVzUmRUM2pHTmM0SjA0OEZBdzZaWjNoNmFLV3Y3WUFDemM0bXVuaUFBdw",
+      "publisher": "ET Defence",
+      "source_id": "et_defence",
+      "verification": "REPORTED",
+      "via": "index",
+      "published_raw": "2026-12-30T11:49:38+05:30",
+      "fetched_at": "2026-12-30T07:37:00+05:30",
+      "project": ""
     },
     {
       "id": "23c4d8a85582e5fab53d",
@@ -527,18 +575,6 @@
       "project": "drones"
     },
     {
-      "id": "8a0c8d42944bcb5bcd2c",
-      "title": "Sagar Defence wins drone role across 21 Coast Guard vessels",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQ1lDaFFZeUgyamxTajdYanhnTHRaTzJvMTJGZ2RMYmo5Y00zWUkzalZvRlBmSXdrQVNyNVhaakRhMmEwc3pFQWs3Q0VSdy1KdDY2UVhiak5rbExfdmJqUWt2ZlFIWEpnM0NGZ25zb3czWmptNVl3a1ExLS1rMEIyMUZuSGxtSnhOTjBsQXQ5LVMxaEdaNGxwZWFzOGpjTF9BaW9rWEU0dXM2eWNsTXA4bER1SDhEQlBESXBKQ1k3YVc1NzItcmsyMXAyV1FGOWg3bUxnWUZ30gHbAUFVX3lxTE8zVC1PM0dHcWsxUVNLTFNaa3hnaU1XS2Q3alRFaFlzR0U4QnBtU3diSHZZLV9rTTlTZE5mV2ZZek1TNlNsT0hKN1duYkNaQUxlZWdxY1Q3LUYwdGNBeUthdlJLa3kwZnJuLXhvNGUyVHJVNDBuek5nT3UwRzBZdjh1YlZ0WWQxQ1d3WkVodl94WC1XWFpQRnNhRUJ0R2JXdVU4aUlrcmxTeEREc09rNFJUTFVzUmRUM2pHTmM0SjA0OEZBdzZaWjNoNmFLV3Y3WUFDemM0bXVuaUFBdw",
-      "publisher": "ET Defence",
-      "source_id": "et_defence",
-      "verification": "REPORTED",
-      "via": "index",
-      "published_raw": "2026-12-29T12:41:29+05:30",
-      "fetched_at": "2026-12-30T07:37:00+05:30",
-      "project": ""
-    },
-    {
       "id": "a717e7d9a951adeb6f4f",
       "title": "Sagar Defence wins drone role across 21 Coast Guard vessels",
       "url": "https://defence.economictimes.indiatimes.com/news/policy-partnerships/sagar-defence-wins-drone-role-across-21-coast-guard-vessels/137130665",
@@ -612,14 +648,14 @@
     },
     {
       "id": "92698cd1b60bc53fb911",
-      "title": "New Reliance-Rolls-Royce company was incorporated weeks before AMCA engine complex pitch",
+      "title": "New Reliance-Rolls-Royce company incorporated amid race to co-develop AMCA engine",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSGdRTVN2cnl3UVpXbGF0SXc0bVR6bXVTNUtnOUIwYzFIQThtVG9tZHN0NFRLdE8zZE54R2JiMmhFYzJjMF9HWFkyendyM1NvMzlKdkExRU5oNzdveXRhVGtSYVJ6SXJJQzZ1RkdWWERjMWw1Zk5DQnpsUWRscngwMkpTaXZsQlVvNkhaTVdJTlZQX2tWYkExbDlZd3djMGpuU1ZvX09fR0hIeEE4c29EUEhYMkk0WEF1U3h5NGVjcnZKa2_SAcgBQVVfeXFMTzMycUNyc0dNUDZpTndvNG5TZHM0emhoTjRfcE9oTmJ5Nzk2VE9udlVtY1BSbGpzeFVaQlpZOVVvekhJTmtHcm5SbmNHb2ZmUHJ4VjJRRlJlNVU4enA2YjNJZ0owckUzcmVma0dtaUg0eGt3c3VxRUtNd2FmTzY4REh2RXZIV3Eyek45eElBNHpyMHFzMHQ2NVU5Z21mWW02dG5sZ3V6dkkzUmlpVUxTWXhIRFFOdF80SGZmb3NLS1dyTDZPZEJ5a3g",
       "publisher": "ThePrint",
       "source_id": "theprint",
       "verification": "REPORTED",
       "via": "index",
       "published_raw": "2026-12-28T20:48:29+05:30",
-      "fetched_at": "2026-12-30T07:54:20+05:30",
+      "fetched_at": "2027-01-01T11:34:50+05:30",
       "project": "amca"
     },
     {
