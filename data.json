@@ -2827,6 +2827,32 @@
   ],
   "scans": [
     {
+      "stamp": 1798826649000,
+      "added": 0,
+      "sources": [
+        "PIB",
+        "DRDO press archive",
+        "ET Defence",
+        "ThePrint",
+        "Raksha Anirveda",
+        "Indian Express",
+        "Hindustan Times",
+        "India Today",
+        "Times of India",
+        "The Tribune",
+        "ANI",
+        "Livefist Defence",
+        "HAL",
+        "BEL",
+        "Mazagon Dock",
+        "GRSE",
+        "BDL",
+        "Ministry of Defence"
+      ],
+      "failed": [],
+      "summary": "18 of 18 sources read. 8 project reports in the current feed."
+    },
+    {
       "stamp": 1798818721000,
       "added": 0,
       "sources": [
@@ -3065,61 +3091,36 @@
       ],
       "failed": [],
       "summary": "18 of 18 sources read. 5 project reports in the current feed."
-    },
-    {
-      "stamp": 1798671937000,
-      "added": 2,
-      "sources": [
-        "ET Defence",
-        "ThePrint",
-        "Raksha Anirveda",
-        "Indian Express",
-        "Hindustan Times",
-        "India Today",
-        "Times of India",
-        "The Tribune",
-        "ANI",
-        "Livefist Defence",
-        "HAL",
-        "BEL",
-        "Mazagon Dock",
-        "GRSE",
-        "BDL",
-        "Ministry of Defence"
-      ],
-      "failed": [
-        "PIB",
-        "DRDO press archive"
-      ],
-      "summary": "16 of 18 sources read. 5 project reports in the current feed."
     }
   ],
-  "saved": 1798818721000,
+  "saved": 1798826649000,
   "feeds": [
     {
       "key": "pib",
       "name": "PIB",
-      "ok": false,
+      "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798740460000,
-      "status": "unavailable",
+      "lastGood": 1798826615000,
+      "status": "no_matches",
       "routes": {
         "direct": "failed",
-        "alternate": "failed"
+        "alternate": "failed",
+        "backup": "read"
       }
     },
     {
       "key": "drdo",
       "name": "DRDO press archive",
-      "ok": false,
+      "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798804733000,
-      "status": "unavailable",
+      "lastGood": 1798826620000,
+      "status": "no_matches",
       "routes": {
         "direct": "failed",
-        "alternate": "failed"
+        "alternate": "failed",
+        "backup": "read"
       }
     },
     {
@@ -3128,7 +3129,7 @@
       "ok": true,
       "count": 8,
       "latest": "2026-12-30",
-      "lastGood": 1798818721000,
+      "lastGood": 1798826649000,
       "status": "direct",
       "routes": {
         "direct": "read",
@@ -3139,12 +3140,12 @@
       "key": "theprint",
       "name": "ThePrint",
       "ok": true,
-      "count": 6,
+      "count": 14,
       "latest": "2027-01-01",
-      "lastGood": 1798818721000,
-      "status": "index",
+      "lastGood": 1798826649000,
+      "status": "direct",
       "routes": {
-        "direct": "empty",
+        "direct": "read",
         "index": "read"
       }
     },
@@ -3154,7 +3155,7 @@
       "ok": true,
       "count": 12,
       "latest": "2027-01-01",
-      "lastGood": 1798818721000,
+      "lastGood": 1798826649000,
       "status": "direct",
       "routes": {
         "direct": "read"
@@ -3166,7 +3167,7 @@
       "ok": true,
       "count": 1,
       "latest": "2026-12-31",
-      "lastGood": 1798818721000,
+      "lastGood": 1798826649000,
       "status": "index",
       "routes": {
         "direct": "failed",
@@ -3179,7 +3180,7 @@
       "ok": true,
       "count": 1,
       "latest": "2027-01-01",
-      "lastGood": 1798818721000,
+      "lastGood": 1798826649000,
       "status": "direct",
       "routes": {
         "direct": "read"
@@ -3191,7 +3192,7 @@
       "ok": true,
       "count": 1,
       "latest": "2026-12-30",
-      "lastGood": 1798818721000,
+      "lastGood": 1798826649000,
       "status": "index",
       "routes": {
         "direct": "read",
@@ -3202,9 +3203,9 @@
       "key": "toi",
       "name": "Times of India",
       "ok": true,
-      "count": 5,
+      "count": 4,
       "latest": "2026-12-31",
-      "lastGood": 1798818721000,
+      "lastGood": 1798826649000,
       "status": "index",
       "routes": {
         "direct": "read",
@@ -3217,7 +3218,7 @@
       "ok": true,
       "count": 3,
       "latest": "2026-12-30",
-      "lastGood": 1798818721000,
+      "lastGood": 1798826649000,
       "status": "index",
       "routes": {
         "direct": "failed",
@@ -3230,7 +3231,7 @@
       "ok": true,
       "count": 3,
       "latest": "2026-12-29",
-      "lastGood": 1798818721000,
+      "lastGood": 1798826649000,
       "status": "index",
       "routes": {
         "index": "read"
@@ -3242,7 +3243,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798818721000,
+      "lastGood": 1798826649000,
       "status": "no_matches",
       "routes": {
         "direct": "read",
@@ -3255,7 +3256,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798818721000,
+      "lastGood": 1798826649000,
       "status": "no_matches",
       "routes": {
         "index": "read"
@@ -3267,7 +3268,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798818721000,
+      "lastGood": 1798826649000,
       "status": "no_matches",
       "routes": {
         "index": "read"
@@ -3279,7 +3280,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798818721000,
+      "lastGood": 1798826649000,
       "status": "no_matches",
       "routes": {
         "index": "read"
@@ -3291,7 +3292,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798818721000,
+      "lastGood": 1798826649000,
       "status": "no_matches",
       "routes": {
         "index": "read"
@@ -3303,7 +3304,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798818721000,
+      "lastGood": 1798826649000,
       "status": "no_matches",
       "routes": {
         "index": "read"
@@ -3315,7 +3316,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798818721000,
+      "lastGood": 1798826649000,
       "status": "no_matches",
       "routes": {
         "index": "read"
