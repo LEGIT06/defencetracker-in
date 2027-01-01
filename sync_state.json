@@ -1,19 +1,17 @@
 {
-  "last_successful_sync_ist": "31 Dec 2026, 11:38 PM IST",
+  "last_successful_sync_ist": "01 Jan 2027, 05:36 AM IST",
   "source_health": {
     "pib": {
       "name": "PIB",
-      "status": "archive",
-      "read": 22,
+      "status": "unavailable",
+      "read": 0,
       "routes": {
         "direct": "failed",
-        "alternate": "failed",
-        "backup": "read"
+        "alternate": "failed"
       },
-      "collected": 1798740460000,
       "last_good": 1798740460000,
-      "latest": "2026-12-29",
-      "new_items": 3
+      "latest": null,
+      "new_items": 0
     },
     "drdo": {
       "name": "DRDO press archive",
@@ -24,8 +22,8 @@
         "alternate": "failed",
         "backup": "read"
       },
-      "collected": 1798740464000,
-      "last_good": 1798740464000,
+      "collected": 1798761950000,
+      "last_good": 1798761950000,
       "latest": null,
       "new_items": 0
     },
@@ -36,7 +34,7 @@
       "routes": {
         "direct": "read"
       },
-      "last_good": 1798740496000,
+      "last_good": 1798761984000,
       "latest": "2026-12-30",
       "new_items": 0
     },
@@ -48,7 +46,7 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798740496000,
+      "last_good": 1798761984000,
       "latest": "2026-12-29",
       "new_items": 1
     },
@@ -59,7 +57,7 @@
       "routes": {
         "direct": "read"
       },
-      "last_good": 1798740496000,
+      "last_good": 1798761984000,
       "latest": "2026-12-31",
       "new_items": 0
     },
@@ -71,7 +69,7 @@
         "direct": "failed",
         "index": "read"
       },
-      "last_good": 1798740496000,
+      "last_good": 1798761984000,
       "latest": "2026-12-31",
       "new_items": 0
     },
@@ -83,19 +81,19 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798740496000,
+      "last_good": 1798761984000,
       "latest": "2026-12-30",
       "new_items": 0
     },
     "india_today": {
       "name": "India Today",
       "status": "index",
-      "read": 2,
+      "read": 1,
       "routes": {
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798740496000,
+      "last_good": 1798761984000,
       "latest": "2026-12-30",
       "new_items": 0
     },
@@ -107,20 +105,20 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798740496000,
+      "last_good": 1798761984000,
       "latest": "2026-12-30",
       "new_items": 0
     },
     "tribune": {
       "name": "The Tribune",
-      "status": "index",
-      "read": 4,
+      "status": "unavailable",
+      "read": 0,
       "routes": {
         "direct": "failed",
-        "index": "read"
+        "index": "failed"
       },
       "last_good": 1798740496000,
-      "latest": "2026-12-30",
+      "latest": null,
       "new_items": 0
     },
     "ani_search": {
@@ -130,7 +128,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798740496000,
+      "last_good": 1798761984000,
       "latest": "2026-12-29",
       "new_items": 0
     },
@@ -142,7 +140,7 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798740496000,
+      "last_good": 1798761984000,
       "latest": null,
       "new_items": 0
     },
@@ -153,7 +151,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798740496000,
+      "last_good": 1798761984000,
       "latest": null,
       "new_items": 0
     },
@@ -164,16 +162,16 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798740496000,
+      "last_good": 1798761984000,
       "latest": null,
       "new_items": 0
     },
     "mdl": {
       "name": "Mazagon Dock",
-      "status": "no_matches",
+      "status": "unavailable",
       "read": 0,
       "routes": {
-        "index": "read"
+        "index": "failed"
       },
       "last_good": 1798740496000,
       "latest": null,
@@ -186,7 +184,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798740496000,
+      "last_good": 1798761984000,
       "latest": null,
       "new_items": 0
     },
@@ -197,7 +195,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798740496000,
+      "last_good": 1798761984000,
       "latest": null,
       "new_items": 0
     },
@@ -208,7 +206,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798740496000,
+      "last_good": 1798761984000,
       "latest": null,
       "new_items": 0
     }

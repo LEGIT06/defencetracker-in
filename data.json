@@ -2776,6 +2776,33 @@
   ],
   "scans": [
     {
+      "stamp": 1798761984000,
+      "added": 0,
+      "sources": [
+        "DRDO press archive",
+        "ET Defence",
+        "ThePrint",
+        "Raksha Anirveda",
+        "Indian Express",
+        "Hindustan Times",
+        "India Today",
+        "Times of India",
+        "ANI",
+        "Livefist Defence",
+        "HAL",
+        "BEL",
+        "GRSE",
+        "BDL",
+        "Ministry of Defence"
+      ],
+      "failed": [
+        "PIB",
+        "The Tribune",
+        "Mazagon Dock"
+      ],
+      "summary": "15 of 18 sources read. 5 project reports in the current feed."
+    },
+    {
       "stamp": 1798740496000,
       "added": 0,
       "sources": [
@@ -3011,49 +3038,21 @@
       ],
       "failed": [],
       "summary": "18 of 18 sources read. 7 project reports in the current feed."
-    },
-    {
-      "stamp": 1798597698000,
-      "added": 0,
-      "sources": [
-        "ET Defence",
-        "ThePrint",
-        "Raksha Anirveda",
-        "Indian Express",
-        "Hindustan Times",
-        "India Today",
-        "Times of India",
-        "The Tribune",
-        "ANI",
-        "Livefist Defence",
-        "HAL",
-        "BEL",
-        "Mazagon Dock",
-        "GRSE",
-        "BDL",
-        "Ministry of Defence"
-      ],
-      "failed": [
-        "PIB",
-        "DRDO press archive"
-      ],
-      "summary": "16 of 18 sources read. 7 project reports in the current feed."
     }
   ],
-  "saved": 1798740496000,
+  "saved": 1798761984000,
   "feeds": [
     {
       "key": "pib",
       "name": "PIB",
-      "ok": true,
-      "count": 22,
-      "latest": "2026-12-29",
+      "ok": false,
+      "count": 0,
+      "latest": null,
       "lastGood": 1798740460000,
-      "status": "archive",
+      "status": "unavailable",
       "routes": {
         "direct": "failed",
-        "alternate": "failed",
-        "backup": "read"
+        "alternate": "failed"
       }
     },
     {
@@ -3062,7 +3061,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798740464000,
+      "lastGood": 1798761950000,
       "status": "no_matches",
       "routes": {
         "direct": "failed",
@@ -3076,7 +3075,7 @@
       "ok": true,
       "count": 4,
       "latest": "2026-12-30",
-      "lastGood": 1798740496000,
+      "lastGood": 1798761984000,
       "status": "direct",
       "routes": {
         "direct": "read"
@@ -3088,7 +3087,7 @@
       "ok": true,
       "count": 14,
       "latest": "2026-12-29",
-      "lastGood": 1798740496000,
+      "lastGood": 1798761984000,
       "status": "direct",
       "routes": {
         "direct": "read",
@@ -3101,7 +3100,7 @@
       "ok": true,
       "count": 11,
       "latest": "2026-12-31",
-      "lastGood": 1798740496000,
+      "lastGood": 1798761984000,
       "status": "direct",
       "routes": {
         "direct": "read"
@@ -3113,7 +3112,7 @@
       "ok": true,
       "count": 1,
       "latest": "2026-12-31",
-      "lastGood": 1798740496000,
+      "lastGood": 1798761984000,
       "status": "index",
       "routes": {
         "direct": "failed",
@@ -3126,7 +3125,7 @@
       "ok": true,
       "count": 3,
       "latest": "2026-12-30",
-      "lastGood": 1798740496000,
+      "lastGood": 1798761984000,
       "status": "index",
       "routes": {
         "direct": "read",
@@ -3137,9 +3136,9 @@
       "key": "india_today",
       "name": "India Today",
       "ok": true,
-      "count": 2,
+      "count": 1,
       "latest": "2026-12-30",
-      "lastGood": 1798740496000,
+      "lastGood": 1798761984000,
       "status": "index",
       "routes": {
         "direct": "read",
@@ -3152,7 +3151,7 @@
       "ok": true,
       "count": 7,
       "latest": "2026-12-30",
-      "lastGood": 1798740496000,
+      "lastGood": 1798761984000,
       "status": "index",
       "routes": {
         "direct": "read",
@@ -3162,14 +3161,14 @@
     {
       "key": "tribune",
       "name": "The Tribune",
-      "ok": true,
-      "count": 4,
-      "latest": "2026-12-30",
+      "ok": false,
+      "count": 0,
+      "latest": null,
       "lastGood": 1798740496000,
-      "status": "index",
+      "status": "unavailable",
       "routes": {
         "direct": "failed",
-        "index": "read"
+        "index": "failed"
       }
     },
     {
@@ -3178,7 +3177,7 @@
       "ok": true,
       "count": 5,
       "latest": "2026-12-29",
-      "lastGood": 1798740496000,
+      "lastGood": 1798761984000,
       "status": "index",
       "routes": {
         "index": "read"
@@ -3190,7 +3189,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798740496000,
+      "lastGood": 1798761984000,
       "status": "no_matches",
       "routes": {
         "direct": "read",
@@ -3203,7 +3202,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798740496000,
+      "lastGood": 1798761984000,
       "status": "no_matches",
       "routes": {
         "index": "read"
@@ -3215,7 +3214,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798740496000,
+      "lastGood": 1798761984000,
       "status": "no_matches",
       "routes": {
         "index": "read"
@@ -3224,13 +3223,13 @@
     {
       "key": "mdl",
       "name": "Mazagon Dock",
-      "ok": true,
+      "ok": false,
       "count": 0,
       "latest": null,
       "lastGood": 1798740496000,
-      "status": "no_matches",
+      "status": "unavailable",
       "routes": {
-        "index": "read"
+        "index": "failed"
       }
     },
     {
@@ -3239,7 +3238,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798740496000,
+      "lastGood": 1798761984000,
       "status": "no_matches",
       "routes": {
         "index": "read"
@@ -3251,7 +3250,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798740496000,
+      "lastGood": 1798761984000,
       "status": "no_matches",
       "routes": {
         "index": "read"
@@ -3263,7 +3262,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798740496000,
+      "lastGood": 1798761984000,
       "status": "no_matches",
       "routes": {
         "index": "read"
