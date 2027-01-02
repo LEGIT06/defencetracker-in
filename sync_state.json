@@ -1,5 +1,5 @@
 {
-  "last_successful_sync_ist": "02 Jan 2027, 11:37 AM IST",
+  "last_successful_sync_ist": "02 Jan 2027, 05:32 PM IST",
   "source_health": {
     "pib": {
       "name": "PIB",
@@ -10,8 +10,8 @@
         "alternate": "failed",
         "backup": "read"
       },
-      "collected": 1798870013000,
-      "last_good": 1798870013000,
+      "collected": 1798891330000,
+      "last_good": 1798891330000,
       "latest": null,
       "new_items": 0
     },
@@ -24,43 +24,43 @@
         "alternate": "failed",
         "backup": "read"
       },
-      "collected": 1798870021000,
-      "last_good": 1798870021000,
+      "collected": 1798891334000,
+      "last_good": 1798891334000,
       "latest": null,
       "new_items": 0
     },
     "et_defence": {
       "name": "ET Defence",
       "status": "direct",
-      "read": 8,
+      "read": 6,
       "routes": {
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798870054000,
+      "last_good": 1798891364000,
       "latest": "2026-12-30",
       "new_items": 0
     },
     "theprint": {
       "name": "ThePrint",
-      "status": "index",
-      "read": 6,
+      "status": "direct",
+      "read": 11,
       "routes": {
-        "direct": "empty",
+        "direct": "read",
         "index": "read"
       },
-      "last_good": 1798870054000,
+      "last_good": 1798891364000,
       "latest": "2027-01-01",
       "new_items": 0
     },
     "raksha_anirveda": {
       "name": "Raksha Anirveda",
       "status": "direct",
-      "read": 12,
+      "read": 10,
       "routes": {
         "direct": "read"
       },
-      "last_good": 1798870054000,
+      "last_good": 1798891364000,
       "latest": "2027-01-01",
       "new_items": 0
     },
@@ -72,7 +72,7 @@
         "direct": "failed",
         "index": "read"
       },
-      "last_good": 1798870054000,
+      "last_good": 1798891364000,
       "latest": "2026-12-31",
       "new_items": 0
     },
@@ -84,9 +84,9 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798870054000,
+      "last_good": 1798891364000,
       "latest": "2027-01-01",
-      "new_items": 1
+      "new_items": 0
     },
     "india_today": {
       "name": "India Today",
@@ -96,9 +96,9 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798870054000,
+      "last_good": 1798891364000,
       "latest": "2027-01-01",
-      "new_items": 1
+      "new_items": 0
     },
     "toi": {
       "name": "Times of India",
@@ -108,7 +108,7 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798870054000,
+      "last_good": 1798891364000,
       "latest": "2026-12-31",
       "new_items": 0
     },
@@ -120,7 +120,7 @@
         "direct": "failed",
         "index": "read"
       },
-      "last_good": 1798870054000,
+      "last_good": 1798891364000,
       "latest": "2026-12-30",
       "new_items": 0
     },
@@ -131,9 +131,9 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798870054000,
+      "last_good": 1798891364000,
       "latest": "2027-01-02",
-      "new_items": 1
+      "new_items": 0
     },
     "bharat_rakshak": {
       "name": "Livefist Defence",
@@ -143,7 +143,7 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798870054000,
+      "last_good": 1798891364000,
       "latest": null,
       "new_items": 0
     },
@@ -154,7 +154,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798870054000,
+      "last_good": 1798891364000,
       "latest": null,
       "new_items": 0
     },
@@ -165,7 +165,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798870054000,
+      "last_good": 1798891364000,
       "latest": null,
       "new_items": 0
     },
@@ -176,7 +176,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798870054000,
+      "last_good": 1798891364000,
       "latest": null,
       "new_items": 0
     },
@@ -187,7 +187,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798870054000,
+      "last_good": 1798891364000,
       "latest": null,
       "new_items": 0
     },
@@ -198,7 +198,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798870054000,
+      "last_good": 1798891364000,
       "latest": null,
       "new_items": 0
     },
@@ -209,7 +209,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798870054000,
+      "last_good": 1798891364000,
       "latest": null,
       "new_items": 0
     }
