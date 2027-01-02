@@ -1,5 +1,5 @@
 {
-  "last_successful_sync_ist": "02 Jan 2027, 05:36 AM IST",
+  "last_successful_sync_ist": "02 Jan 2027, 11:37 AM IST",
   "source_health": {
     "pib": {
       "name": "PIB",
@@ -10,8 +10,8 @@
         "alternate": "failed",
         "backup": "read"
       },
-      "collected": 1798848327000,
-      "last_good": 1798848327000,
+      "collected": 1798870013000,
+      "last_good": 1798870013000,
       "latest": null,
       "new_items": 0
     },
@@ -24,8 +24,8 @@
         "alternate": "failed",
         "backup": "read"
       },
-      "collected": 1798848333000,
-      "last_good": 1798848333000,
+      "collected": 1798870021000,
+      "last_good": 1798870021000,
       "latest": null,
       "new_items": 0
     },
@@ -37,21 +37,21 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798848382000,
+      "last_good": 1798870054000,
       "latest": "2026-12-30",
       "new_items": 0
     },
     "theprint": {
       "name": "ThePrint",
-      "status": "direct",
-      "read": 14,
+      "status": "index",
+      "read": 6,
       "routes": {
-        "direct": "read",
+        "direct": "empty",
         "index": "read"
       },
-      "last_good": 1798848382000,
+      "last_good": 1798870054000,
       "latest": "2027-01-01",
-      "new_items": 1
+      "new_items": 0
     },
     "raksha_anirveda": {
       "name": "Raksha Anirveda",
@@ -60,7 +60,7 @@
       "routes": {
         "direct": "read"
       },
-      "last_good": 1798848382000,
+      "last_good": 1798870054000,
       "latest": "2027-01-01",
       "new_items": 0
     },
@@ -72,32 +72,33 @@
         "direct": "failed",
         "index": "read"
       },
-      "last_good": 1798848382000,
+      "last_good": 1798870054000,
       "latest": "2026-12-31",
       "new_items": 0
     },
     "hindustan_times": {
       "name": "Hindustan Times",
-      "status": "direct",
-      "read": 1,
-      "routes": {
-        "direct": "read"
-      },
-      "last_good": 1798848382000,
-      "latest": "2027-01-01",
-      "new_items": 0
-    },
-    "india_today": {
-      "name": "India Today",
       "status": "index",
-      "read": 1,
+      "read": 4,
       "routes": {
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798848382000,
-      "latest": "2026-12-30",
-      "new_items": 0
+      "last_good": 1798870054000,
+      "latest": "2027-01-01",
+      "new_items": 1
+    },
+    "india_today": {
+      "name": "India Today",
+      "status": "index",
+      "read": 2,
+      "routes": {
+        "direct": "read",
+        "index": "read"
+      },
+      "last_good": 1798870054000,
+      "latest": "2027-01-01",
+      "new_items": 1
     },
     "toi": {
       "name": "Times of India",
@@ -107,7 +108,7 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798848382000,
+      "last_good": 1798870054000,
       "latest": "2026-12-31",
       "new_items": 0
     },
@@ -119,20 +120,20 @@
         "direct": "failed",
         "index": "read"
       },
-      "last_good": 1798848382000,
+      "last_good": 1798870054000,
       "latest": "2026-12-30",
       "new_items": 0
     },
     "ani_search": {
       "name": "ANI",
       "status": "index",
-      "read": 3,
+      "read": 4,
       "routes": {
         "index": "read"
       },
-      "last_good": 1798848382000,
-      "latest": "2026-12-29",
-      "new_items": 0
+      "last_good": 1798870054000,
+      "latest": "2027-01-02",
+      "new_items": 1
     },
     "bharat_rakshak": {
       "name": "Livefist Defence",
@@ -142,7 +143,7 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798848382000,
+      "last_good": 1798870054000,
       "latest": null,
       "new_items": 0
     },
@@ -153,7 +154,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798848382000,
+      "last_good": 1798870054000,
       "latest": null,
       "new_items": 0
     },
@@ -164,7 +165,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798848382000,
+      "last_good": 1798870054000,
       "latest": null,
       "new_items": 0
     },
@@ -175,7 +176,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798848382000,
+      "last_good": 1798870054000,
       "latest": null,
       "new_items": 0
     },
@@ -186,7 +187,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798848382000,
+      "last_good": 1798870054000,
       "latest": null,
       "new_items": 0
     },
@@ -197,7 +198,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798848382000,
+      "last_good": 1798870054000,
       "latest": null,
       "new_items": 0
     },
@@ -208,7 +209,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798848382000,
+      "last_good": 1798870054000,
       "latest": null,
       "new_items": 0
     }

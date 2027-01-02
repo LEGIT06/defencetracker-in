@@ -2718,6 +2718,23 @@
       "date_origin": "Source publication date"
     },
     {
+      "id": "news-335ad2dafeb6ead8ad90",
+      "title": "Defence ministry clears Sudarshan Chakra missile shield project | India News",
+      "source": "Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYXNMbDhCOFZpWGR6N2RrMDJKSkhEczREVlAtM2FWcnhmZWFaUGFXSGpTZ1ZFSW9WWVpTdTZOYU9hM1daeno3RHVkcERuQmtjSWtxYUdCeVR3M1BuV3NNcWlsT0xGLXJ1Nm1aZk53enh3b21aU2VhX3Z0MWEtOUhiQ1ZsY3VPUk5lTE5EMTF4TGl5ZFktSWx2YlRwc201d3hweFJzUFJzRHg4SzJRNEhmbFNSRVBGdWw4Q3VmX0NfUUZoNFJi0gHKAUFVX3lxTE5naXVBOG1YazJyYUpoZVRvTjFrUkZxV3drVFNlQmZySXJQTzlsQ05FeFZObkwtSW0zaUQ3SF9yNFFqMVZkaEt1QVBta2Q3c3pxMEt3anZfeU8zRHpYRkFzMGVWWkpfczBjVVFuZ3pIb0xXMENGYjVzYktiU295eGxOS3EwcWFpT1NSVERydVF0X0ZKY1hFbTRHeGdSMFdzX2gtZVpvdnBXSTJDQktxeXdmempId21XMER5OVdlOU5Jcy1zVUYzVVJmSkE",
+      "published": "2027-01-01",
+      "published_at": "2027-01-01T06:43:26+05:30",
+      "fetched_at": "2027-01-02T11:37:34+05:30",
+      "confidence": "Reported",
+      "via": "index",
+      "auto": true,
+      "project": "sudarshan",
+      "status": "Source report",
+      "detail": "Report from Hindustan Times via Google News. Follow the source for the full report.",
+      "extra": [],
+      "date_origin": "Source publication date"
+    },
+    {
       "id": "news-096809048f2d81d1b9ac",
       "title": "India successfully testfires BrahMos cruise missile land-attack version",
       "source": "ET Defence",
@@ -2826,6 +2843,32 @@
     }
   ],
   "scans": [
+    {
+      "stamp": 1798870054000,
+      "added": 3,
+      "sources": [
+        "PIB",
+        "DRDO press archive",
+        "ET Defence",
+        "ThePrint",
+        "Raksha Anirveda",
+        "Indian Express",
+        "Hindustan Times",
+        "India Today",
+        "Times of India",
+        "The Tribune",
+        "ANI",
+        "Livefist Defence",
+        "HAL",
+        "BEL",
+        "Mazagon Dock",
+        "GRSE",
+        "BDL",
+        "Ministry of Defence"
+      ],
+      "failed": [],
+      "summary": "18 of 18 sources read. 9 project reports in the current feed."
+    },
     {
       "stamp": 1798848382000,
       "added": 0,
@@ -3064,36 +3107,9 @@
         "DRDO press archive"
       ],
       "summary": "16 of 18 sources read. 5 project reports in the current feed."
-    },
-    {
-      "stamp": 1798696979000,
-      "added": 0,
-      "sources": [
-        "PIB",
-        "DRDO press archive",
-        "ET Defence",
-        "ThePrint",
-        "Raksha Anirveda",
-        "Indian Express",
-        "Hindustan Times",
-        "India Today",
-        "Times of India",
-        "The Tribune",
-        "Livefist Defence",
-        "HAL",
-        "BEL",
-        "Mazagon Dock",
-        "GRSE",
-        "BDL"
-      ],
-      "failed": [
-        "ANI",
-        "Ministry of Defence"
-      ],
-      "summary": "16 of 18 sources read. 5 project reports in the current feed."
     }
   ],
-  "saved": 1798848382000,
+  "saved": 1798870054000,
   "feeds": [
     {
       "key": "pib",
@@ -3101,7 +3117,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798848327000,
+      "lastGood": 1798870013000,
       "status": "no_matches",
       "routes": {
         "direct": "failed",
@@ -3115,7 +3131,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798848333000,
+      "lastGood": 1798870021000,
       "status": "no_matches",
       "routes": {
         "direct": "failed",
@@ -3129,7 +3145,7 @@
       "ok": true,
       "count": 8,
       "latest": "2026-12-30",
-      "lastGood": 1798848382000,
+      "lastGood": 1798870054000,
       "status": "direct",
       "routes": {
         "direct": "read",
@@ -3140,12 +3156,12 @@
       "key": "theprint",
       "name": "ThePrint",
       "ok": true,
-      "count": 14,
+      "count": 6,
       "latest": "2027-01-01",
-      "lastGood": 1798848382000,
-      "status": "direct",
+      "lastGood": 1798870054000,
+      "status": "index",
       "routes": {
-        "direct": "read",
+        "direct": "empty",
         "index": "read"
       }
     },
@@ -3155,7 +3171,7 @@
       "ok": true,
       "count": 12,
       "latest": "2027-01-01",
-      "lastGood": 1798848382000,
+      "lastGood": 1798870054000,
       "status": "direct",
       "routes": {
         "direct": "read"
@@ -3167,7 +3183,7 @@
       "ok": true,
       "count": 1,
       "latest": "2026-12-31",
-      "lastGood": 1798848382000,
+      "lastGood": 1798870054000,
       "status": "index",
       "routes": {
         "direct": "failed",
@@ -3178,21 +3194,22 @@
       "key": "hindustan_times",
       "name": "Hindustan Times",
       "ok": true,
-      "count": 1,
+      "count": 4,
       "latest": "2027-01-01",
-      "lastGood": 1798848382000,
-      "status": "direct",
+      "lastGood": 1798870054000,
+      "status": "index",
       "routes": {
-        "direct": "read"
+        "direct": "read",
+        "index": "read"
       }
     },
     {
       "key": "india_today",
       "name": "India Today",
       "ok": true,
-      "count": 1,
-      "latest": "2026-12-30",
-      "lastGood": 1798848382000,
+      "count": 2,
+      "latest": "2027-01-01",
+      "lastGood": 1798870054000,
       "status": "index",
       "routes": {
         "direct": "read",
@@ -3205,7 +3222,7 @@
       "ok": true,
       "count": 4,
       "latest": "2026-12-31",
-      "lastGood": 1798848382000,
+      "lastGood": 1798870054000,
       "status": "index",
       "routes": {
         "direct": "read",
@@ -3218,7 +3235,7 @@
       "ok": true,
       "count": 3,
       "latest": "2026-12-30",
-      "lastGood": 1798848382000,
+      "lastGood": 1798870054000,
       "status": "index",
       "routes": {
         "direct": "failed",
@@ -3229,9 +3246,9 @@
       "key": "ani_search",
       "name": "ANI",
       "ok": true,
-      "count": 3,
-      "latest": "2026-12-29",
-      "lastGood": 1798848382000,
+      "count": 4,
+      "latest": "2027-01-02",
+      "lastGood": 1798870054000,
       "status": "index",
       "routes": {
         "index": "read"
@@ -3243,7 +3260,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798848382000,
+      "lastGood": 1798870054000,
       "status": "no_matches",
       "routes": {
         "direct": "read",
@@ -3256,7 +3273,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798848382000,
+      "lastGood": 1798870054000,
       "status": "no_matches",
       "routes": {
         "index": "read"
@@ -3268,7 +3285,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798848382000,
+      "lastGood": 1798870054000,
       "status": "no_matches",
       "routes": {
         "index": "read"
@@ -3280,7 +3297,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798848382000,
+      "lastGood": 1798870054000,
       "status": "no_matches",
       "routes": {
         "index": "read"
@@ -3292,7 +3309,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798848382000,
+      "lastGood": 1798870054000,
       "status": "no_matches",
       "routes": {
         "index": "read"
@@ -3304,7 +3321,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798848382000,
+      "lastGood": 1798870054000,
       "status": "no_matches",
       "routes": {
         "index": "read"
@@ -3316,7 +3333,7 @@
       "ok": true,
       "count": 0,
       "latest": null,
-      "lastGood": 1798848382000,
+      "lastGood": 1798870054000,
       "status": "no_matches",
       "routes": {
         "index": "read"
@@ -3324,6 +3341,30 @@
     }
   ],
   "changes": [
+    {
+      "kind": "Added",
+      "stamp": 1798870054000,
+      "id": "news-3ec0f6bcc10777f998a7",
+      "title": "\"Standing shoulder to shoulder with people of Gurez\": Indian Army steps up rescue push, deploys Chinook helicopter for evacuations, assistance",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPcmE4MzY2WVdxZTNnMmowRV92VHRNcnVGTE55TDdPdXRobjQ2cDJfWnZpXzB3X1I1ZlhtNXpaSVVMZ2JYM0l3NHNWU1hEV1Myb2lqTS1mVFM3SzZkT1Q4TGhMaHNNekhWN05pSVRKRU1zWU1GS0FFbGVmLXJBNHQ0RElTbFlZOVk3RHFVS210NHA3ak9Nb29jNndIQjd6SnFmVGlzR0gwOTBxYzBYZW16RHFmZzFsXy1rLWIxN1FjQTVyRTNlS1hrRXo5cnVlOGs3c2xoVEpydlB1OVo4V3NpZnhJMUFDWnhUaUxCRjFZWnNWVW9US1ZGbzg1bFFxRG1OTGxQMGpUMU11TDRkS3FDbTloNXlqc2lrN0c0VDNlc09CSU9ldnFMS0JKQUczQQ",
+      "source": "ANI"
+    },
+    {
+      "kind": "Added",
+      "stamp": 1798870054000,
+      "id": "news-2ad39b635ef2d967b84d",
+      "title": "North Korea ballistic missile launch - India Today Malayalam",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iRk5pcTJoUzNsYVFsLU4xVXNiS3pMWWlyNm96R1RMUTc4ci1CM3Q5RTcyb2Nic3RHS2RkLVFKMzBYSkRxTHdGM2p6RXdnZm1QX3ZZaHR2UEJsZUpBQ2tqMDR5NVoxODQ2MUVTR19sUmVvV0pDbS1uZ2RHODc4bDA",
+      "source": "India Today"
+    },
+    {
+      "kind": "Added",
+      "stamp": 1798870054000,
+      "id": "news-335ad2dafeb6ead8ad90",
+      "title": "Defence ministry clears Sudarshan Chakra missile shield project | India News",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYXNMbDhCOFZpWGR6N2RrMDJKSkhEczREVlAtM2FWcnhmZWFaUGFXSGpTZ1ZFSW9WWVpTdTZOYU9hM1daeno3RHVkcERuQmtjSWtxYUdCeVR3M1BuV3NNcWlsT0xGLXJ1Nm1aZk53enh3b21aU2VhX3Z0MWEtOUhiQ1ZsY3VPUk5lTE5EMTF4TGl5ZFktSWx2YlRwc201d3hweFJzUFJzRHg4SzJRNEhmbFNSRVBGdWw4Q3VmX0NfUUZoNFJi0gHKAUFVX3lxTE5naXVBOG1YazJyYUpoZVRvTjFrUkZxV3drVFNlQmZySXJQTzlsQ05FeFZObkwtSW0zaUQ3SF9yNFFqMVZkaEt1QVBta2Q3c3pxMEt3anZfeU8zRHpYRkFzMGVWWkpfczBjVVFuZ3pIb0xXMENGYjVzYktiU295eGxOS3EwcWFpT1NSVERydVF0X0ZKY1hFbTRHeGdSMFdzX2gtZVpvdnBXSTJDQktxeXdmempId21XMER5OVdlOU5Jcy1zVUYzVVJmSkE",
+      "source": "Hindustan Times"
+    },
     {
       "kind": "Added",
       "stamp": 1798804760000,
@@ -3560,6 +3601,28 @@
   "pending": 0,
   "editor": false,
   "briefing": [
+    {
+      "id": "news-3ec0f6bcc10777f998a7",
+      "title": "\"Standing shoulder to shoulder with people of Gurez\": Indian Army steps up rescue push, deploys Chinook helicopter for evacuations, assistance",
+      "source": "ANI",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPcmE4MzY2WVdxZTNnMmowRV92VHRNcnVGTE55TDdPdXRobjQ2cDJfWnZpXzB3X1I1ZlhtNXpaSVVMZ2JYM0l3NHNWU1hEV1Myb2lqTS1mVFM3SzZkT1Q4TGhMaHNNekhWN05pSVRKRU1zWU1GS0FFbGVmLXJBNHQ0RElTbFlZOVk3RHFVS210NHA3ak9Nb29jNndIQjd6SnFmVGlzR0gwOTBxYzBYZW16RHFmZzFsXy1rLWIxN1FjQTVyRTNlS1hrRXo5cnVlOGs3c2xoVEpydlB1OVo4V3NpZnhJMUFDWnhUaUxCRjFZWnNWVW9US1ZGbzg1bFFxRG1OTGxQMGpUMU11TDRkS3FDbTloNXlqc2lrN0c0VDNlc09CSU9ldnFMS0JKQUczQQ",
+      "published": "2027-01-02",
+      "published_at": "2027-01-02T11:19:00+05:30",
+      "fetched_at": "2027-01-02T11:37:34+05:30",
+      "confidence": "Reported",
+      "via": "index"
+    },
+    {
+      "id": "news-2ad39b635ef2d967b84d",
+      "title": "North Korea ballistic missile launch - India Today Malayalam",
+      "source": "India Today",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iRk5pcTJoUzNsYVFsLU4xVXNiS3pMWWlyNm96R1RMUTc4ci1CM3Q5RTcyb2Nic3RHS2RkLVFKMzBYSkRxTHdGM2p6RXdnZm1QX3ZZaHR2UEJsZUpBQ2tqMDR5NVoxODQ2MUVTR19sUmVvV0pDbS1uZ2RHODc4bDA",
+      "published": "2027-01-01",
+      "published_at": "2027-01-01T18:45:44+05:30",
+      "fetched_at": "2027-01-02T11:37:34+05:30",
+      "confidence": "Reported",
+      "via": "index"
+    },
     {
       "id": "news-90a6d4c575cf017296ce",
       "title": "2027: India moves to seal fighter jet, submarine and transport plane deals to bolster combat prowess",
@@ -4113,6 +4176,12 @@
         "via": "direct"
       },
       {
+        "title": "Defence ministry clears Sudarshan Chakra missile shield project | India News",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYXNMbDhCOFZpWGR6N2RrMDJKSkhEczREVlAtM2FWcnhmZWFaUGFXSGpTZ1ZFSW9WWVpTdTZOYU9hM1daeno3RHVkcERuQmtjSWtxYUdCeVR3M1BuV3NNcWlsT0xGLXJ1Nm1aZk53enh3b21aU2VhX3Z0MWEtOUhiQ1ZsY3VPUk5lTE5EMTF4TGl5ZFktSWx2YlRwc201d3hweFJzUFJzRHg4SzJRNEhmbFNSRVBGdWw4Q3VmX0NfUUZoNFJi0gHKAUFVX3lxTE5naXVBOG1YazJyYUpoZVRvTjFrUkZxV3drVFNlQmZySXJQTzlsQ05FeFZObkwtSW0zaUQ3SF9yNFFqMVZkaEt1QVBta2Q3c3pxMEt3anZfeU8zRHpYRkFzMGVWWkpfczBjVVFuZ3pIb0xXMENGYjVzYktiU295eGxOS3EwcWFpT1NSVERydVF0X0ZKY1hFbTRHeGdSMFdzX2gtZVpvdnBXSTJDQktxeXdmempId21XMER5OVdlOU5Jcy1zVUYzVVJmSkE",
+        "published": "2027-01-01",
+        "via": "index"
+      },
+      {
         "title": "DRDO test-fires advanced version of Pinaka long-range guided rocket; MoD calls it major milestone",
         "url": "https://www.hindustantimes.com/india-news/drdo-test-fires-advanced-version-of-pinaka-long-range-guided-rocket-mod-calls-it-major-milestone-101798573112345.html",
         "published": "2026-12-30",
@@ -4120,6 +4189,12 @@
       }
     ],
     "india_today": [
+      {
+        "title": "North Korea ballistic missile launch - India Today Malayalam",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iRk5pcTJoUzNsYVFsLU4xVXNiS3pMWWlyNm96R1RMUTc4ci1CM3Q5RTcyb2Nic3RHS2RkLVFKMzBYSkRxTHdGM2p6RXdnZm1QX3ZZaHR2UEJsZUpBQ2tqMDR5NVoxODQ2MUVTR19sUmVvV0pDbS1uZ2RHODc4bDA",
+        "published": "2027-01-01",
+        "via": "index"
+      },
       {
         "title": "DRDO tests advanced Pinaka rocket capable of hitting targets at longer ranges",
         "url": "https://www.indiatoday.in/india/story/drdo-pinaka-long-range-guided-rocket-test-chandipur-3071270-2026-12-30",
@@ -4186,6 +4261,12 @@
       }
     ],
     "ani_search": [
+      {
+        "title": "\"Standing shoulder to shoulder with people of Gurez\": Indian Army steps up rescue push, deploys Chinook helicopter for evacuations, assistance",
+        "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPcmE4MzY2WVdxZTNnMmowRV92VHRNcnVGTE55TDdPdXRobjQ2cDJfWnZpXzB3X1I1ZlhtNXpaSVVMZ2JYM0l3NHNWU1hEV1Myb2lqTS1mVFM3SzZkT1Q4TGhMaHNNekhWN05pSVRKRU1zWU1GS0FFbGVmLXJBNHQ0RElTbFlZOVk3RHFVS210NHA3ak9Nb29jNndIQjd6SnFmVGlzR0gwOTBxYzBYZW16RHFmZzFsXy1rLWIxN1FjQTVyRTNlS1hrRXo5cnVlOGs3c2xoVEpydlB1OVo4V3NpZnhJMUFDWnhUaUxCRjFZWnNWVW9US1ZGbzg1bFFxRG1OTGxQMGpUMU11TDRkS3FDbTloNXlqc2lrN0c0VDNlc09CSU9ldnFMS0JKQUczQQ",
+        "published": "2027-01-02",
+        "via": "index"
+      },
       {
         "title": "DRDO successfully test-fires Pinaka Long Range Guided Rocket from Chandipur; Rajnath Singh congratulates teams",
         "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPcjZjaXA2ZkFCZ2YyWGVMYVdwZHgxMVRSYUtLOEswVzMwQmREQ3RCRlVKeWxHOFhKdVlpdzRYS001MkFfdmhTcmkteVBzUmViaTJzU0kzdHVmUWJ1QnhscHFhUi1fWGVnRHZMbVBYRndTTlNnRlN2M0sxaUJnX1BMUi15ZzQ1Yms5aVVNWDlHLTFvN0l2NnViU3Q1Mlpva2lrVTVWaHlDQTFCYkYyZHJ4dGZYSk9VSV9iNm82UFVSaXhES05kNWRsb2t2NzdFWUZnbllESzU0R2NVdC11ZUMyQjNFbTVVOV9JbEFWTTdmOTQ1SkFMcE5FTTRzQXduVk42dnU3Qg",

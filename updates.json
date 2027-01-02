@@ -1,7 +1,7 @@
 {
-  "last_sync_ist": "02 Jan 2027, 05:36 AM IST",
-  "total_records": 94,
-  "new_this_run": 1,
+  "last_sync_ist": "02 Jan 2027, 11:37 AM IST",
+  "total_records": 97,
+  "new_this_run": 3,
   "source_health": {
     "pib": {
       "name": "PIB",
@@ -12,8 +12,8 @@
         "alternate": "failed",
         "backup": "read"
       },
-      "collected": 1798848327000,
-      "last_good": 1798848327000,
+      "collected": 1798870013000,
+      "last_good": 1798870013000,
       "latest": null,
       "new_items": 0
     },
@@ -26,8 +26,8 @@
         "alternate": "failed",
         "backup": "read"
       },
-      "collected": 1798848333000,
-      "last_good": 1798848333000,
+      "collected": 1798870021000,
+      "last_good": 1798870021000,
       "latest": null,
       "new_items": 0
     },
@@ -39,21 +39,21 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798848382000,
+      "last_good": 1798870054000,
       "latest": "2026-12-30",
       "new_items": 0
     },
     "theprint": {
       "name": "ThePrint",
-      "status": "direct",
-      "read": 14,
+      "status": "index",
+      "read": 6,
       "routes": {
-        "direct": "read",
+        "direct": "empty",
         "index": "read"
       },
-      "last_good": 1798848382000,
+      "last_good": 1798870054000,
       "latest": "2027-01-01",
-      "new_items": 1
+      "new_items": 0
     },
     "raksha_anirveda": {
       "name": "Raksha Anirveda",
@@ -62,7 +62,7 @@
       "routes": {
         "direct": "read"
       },
-      "last_good": 1798848382000,
+      "last_good": 1798870054000,
       "latest": "2027-01-01",
       "new_items": 0
     },
@@ -74,32 +74,33 @@
         "direct": "failed",
         "index": "read"
       },
-      "last_good": 1798848382000,
+      "last_good": 1798870054000,
       "latest": "2026-12-31",
       "new_items": 0
     },
     "hindustan_times": {
       "name": "Hindustan Times",
-      "status": "direct",
-      "read": 1,
-      "routes": {
-        "direct": "read"
-      },
-      "last_good": 1798848382000,
-      "latest": "2027-01-01",
-      "new_items": 0
-    },
-    "india_today": {
-      "name": "India Today",
       "status": "index",
-      "read": 1,
+      "read": 4,
       "routes": {
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798848382000,
-      "latest": "2026-12-30",
-      "new_items": 0
+      "last_good": 1798870054000,
+      "latest": "2027-01-01",
+      "new_items": 1
+    },
+    "india_today": {
+      "name": "India Today",
+      "status": "index",
+      "read": 2,
+      "routes": {
+        "direct": "read",
+        "index": "read"
+      },
+      "last_good": 1798870054000,
+      "latest": "2027-01-01",
+      "new_items": 1
     },
     "toi": {
       "name": "Times of India",
@@ -109,7 +110,7 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798848382000,
+      "last_good": 1798870054000,
       "latest": "2026-12-31",
       "new_items": 0
     },
@@ -121,20 +122,20 @@
         "direct": "failed",
         "index": "read"
       },
-      "last_good": 1798848382000,
+      "last_good": 1798870054000,
       "latest": "2026-12-30",
       "new_items": 0
     },
     "ani_search": {
       "name": "ANI",
       "status": "index",
-      "read": 3,
+      "read": 4,
       "routes": {
         "index": "read"
       },
-      "last_good": 1798848382000,
-      "latest": "2026-12-29",
-      "new_items": 0
+      "last_good": 1798870054000,
+      "latest": "2027-01-02",
+      "new_items": 1
     },
     "bharat_rakshak": {
       "name": "Livefist Defence",
@@ -144,7 +145,7 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798848382000,
+      "last_good": 1798870054000,
       "latest": null,
       "new_items": 0
     },
@@ -155,7 +156,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798848382000,
+      "last_good": 1798870054000,
       "latest": null,
       "new_items": 0
     },
@@ -166,7 +167,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798848382000,
+      "last_good": 1798870054000,
       "latest": null,
       "new_items": 0
     },
@@ -177,7 +178,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798848382000,
+      "last_good": 1798870054000,
       "latest": null,
       "new_items": 0
     },
@@ -188,7 +189,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798848382000,
+      "last_good": 1798870054000,
       "latest": null,
       "new_items": 0
     },
@@ -199,7 +200,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798848382000,
+      "last_good": 1798870054000,
       "latest": null,
       "new_items": 0
     },
@@ -210,12 +211,36 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798848382000,
+      "last_good": 1798870054000,
       "latest": null,
       "new_items": 0
     }
   },
   "records": [
+    {
+      "id": "3ec0f6bcc10777f998a7",
+      "title": "\"Standing shoulder to shoulder with people of Gurez\": Indian Army steps up rescue push, deploys Chinook helicopter for evacuations, assistance",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPcmE4MzY2WVdxZTNnMmowRV92VHRNcnVGTE55TDdPdXRobjQ2cDJfWnZpXzB3X1I1ZlhtNXpaSVVMZ2JYM0l3NHNWU1hEV1Myb2lqTS1mVFM3SzZkT1Q4TGhMaHNNekhWN05pSVRKRU1zWU1GS0FFbGVmLXJBNHQ0RElTbFlZOVk3RHFVS210NHA3ak9Nb29jNndIQjd6SnFmVGlzR0gwOTBxYzBYZW16RHFmZzFsXy1rLWIxN1FjQTVyRTNlS1hrRXo5cnVlOGs3c2xoVEpydlB1OVo4V3NpZnhJMUFDWnhUaUxCRjFZWnNWVW9US1ZGbzg1bFFxRG1OTGxQMGpUMU11TDRkS3FDbTloNXlqc2lrN0c0VDNlc09CSU9ldnFMS0JKQUczQQ",
+      "publisher": "ANI",
+      "source_id": "ani_search",
+      "verification": "REPORTED",
+      "via": "index",
+      "published_raw": "2027-01-02T11:19:00+05:30",
+      "fetched_at": "2027-01-02T11:37:34+05:30",
+      "project": ""
+    },
+    {
+      "id": "2ad39b635ef2d967b84d",
+      "title": "North Korea ballistic missile launch - India Today Malayalam",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iRk5pcTJoUzNsYVFsLU4xVXNiS3pMWWlyNm96R1RMUTc4ci1CM3Q5RTcyb2Nic3RHS2RkLVFKMzBYSkRxTHdGM2p6RXdnZm1QX3ZZaHR2UEJsZUpBQ2tqMDR5NVoxODQ2MUVTR19sUmVvV0pDbS1uZ2RHODc4bDA",
+      "publisher": "India Today",
+      "source_id": "india_today",
+      "verification": "REPORTED",
+      "via": "index",
+      "published_raw": "2027-01-01T18:45:44+05:30",
+      "fetched_at": "2027-01-02T11:37:34+05:30",
+      "project": ""
+    },
     {
       "id": "03c28586f462e47d3194",
       "title": "India Clears Sudarshan Chakra for Development",
@@ -250,6 +275,18 @@
       "via": "direct",
       "published_raw": "2027-01-01T06:43:26+05:30",
       "fetched_at": "2027-01-01T11:34:50+05:30",
+      "project": "sudarshan"
+    },
+    {
+      "id": "335ad2dafeb6ead8ad90",
+      "title": "Defence ministry clears Sudarshan Chakra missile shield project | India News",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYXNMbDhCOFZpWGR6N2RrMDJKSkhEczREVlAtM2FWcnhmZWFaUGFXSGpTZ1ZFSW9WWVpTdTZOYU9hM1daeno3RHVkcERuQmtjSWtxYUdCeVR3M1BuV3NNcWlsT0xGLXJ1Nm1aZk53enh3b21aU2VhX3Z0MWEtOUhiQ1ZsY3VPUk5lTE5EMTF4TGl5ZFktSWx2YlRwc201d3hweFJzUFJzRHg4SzJRNEhmbFNSRVBGdWw4Q3VmX0NfUUZoNFJi0gHKAUFVX3lxTE5naXVBOG1YazJyYUpoZVRvTjFrUkZxV3drVFNlQmZySXJQTzlsQ05FeFZObkwtSW0zaUQ3SF9yNFFqMVZkaEt1QVBta2Q3c3pxMEt3anZfeU8zRHpYRkFzMGVWWkpfczBjVVFuZ3pIb0xXMENGYjVzYktiU295eGxOS3EwcWFpT1NSVERydVF0X0ZKY1hFbTRHeGdSMFdzX2gtZVpvdnBXSTJDQktxeXdmempId21XMER5OVdlOU5Jcy1zVUYzVVJmSkE",
+      "publisher": "Hindustan Times",
+      "source_id": "hindustan_times",
+      "verification": "REPORTED",
+      "via": "index",
+      "published_raw": "2027-01-01T06:43:26+05:30",
+      "fetched_at": "2027-01-02T11:37:34+05:30",
       "project": "sudarshan"
     },
     {
@@ -356,7 +393,7 @@
       "source_id": "et_defence",
       "verification": "REPORTED",
       "via": "index",
-      "published_raw": "2026-12-30T11:49:38+05:30",
+      "published_raw": "2026-12-30T13:30:00+05:30",
       "fetched_at": "2026-12-30T07:37:00+05:30",
       "project": ""
     },
