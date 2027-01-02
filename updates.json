@@ -1,5 +1,5 @@
 {
-  "last_sync_ist": "01 Jan 2027, 11:34 PM IST",
+  "last_sync_ist": "02 Jan 2027, 05:36 AM IST",
   "total_records": 94,
   "new_this_run": 1,
   "source_health": {
@@ -12,8 +12,8 @@
         "alternate": "failed",
         "backup": "read"
       },
-      "collected": 1798826615000,
-      "last_good": 1798826615000,
+      "collected": 1798848327000,
+      "last_good": 1798848327000,
       "latest": null,
       "new_items": 0
     },
@@ -26,8 +26,8 @@
         "alternate": "failed",
         "backup": "read"
       },
-      "collected": 1798826620000,
-      "last_good": 1798826620000,
+      "collected": 1798848333000,
+      "last_good": 1798848333000,
       "latest": null,
       "new_items": 0
     },
@@ -39,7 +39,7 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798826649000,
+      "last_good": 1798848382000,
       "latest": "2026-12-30",
       "new_items": 0
     },
@@ -51,7 +51,7 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798826649000,
+      "last_good": 1798848382000,
       "latest": "2027-01-01",
       "new_items": 1
     },
@@ -62,7 +62,7 @@
       "routes": {
         "direct": "read"
       },
-      "last_good": 1798826649000,
+      "last_good": 1798848382000,
       "latest": "2027-01-01",
       "new_items": 0
     },
@@ -74,7 +74,7 @@
         "direct": "failed",
         "index": "read"
       },
-      "last_good": 1798826649000,
+      "last_good": 1798848382000,
       "latest": "2026-12-31",
       "new_items": 0
     },
@@ -85,7 +85,7 @@
       "routes": {
         "direct": "read"
       },
-      "last_good": 1798826649000,
+      "last_good": 1798848382000,
       "latest": "2027-01-01",
       "new_items": 0
     },
@@ -97,7 +97,7 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798826649000,
+      "last_good": 1798848382000,
       "latest": "2026-12-30",
       "new_items": 0
     },
@@ -109,7 +109,7 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798826649000,
+      "last_good": 1798848382000,
       "latest": "2026-12-31",
       "new_items": 0
     },
@@ -121,7 +121,7 @@
         "direct": "failed",
         "index": "read"
       },
-      "last_good": 1798826649000,
+      "last_good": 1798848382000,
       "latest": "2026-12-30",
       "new_items": 0
     },
@@ -132,7 +132,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798826649000,
+      "last_good": 1798848382000,
       "latest": "2026-12-29",
       "new_items": 0
     },
@@ -144,7 +144,7 @@
         "direct": "read",
         "index": "read"
       },
-      "last_good": 1798826649000,
+      "last_good": 1798848382000,
       "latest": null,
       "new_items": 0
     },
@@ -155,7 +155,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798826649000,
+      "last_good": 1798848382000,
       "latest": null,
       "new_items": 0
     },
@@ -166,7 +166,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798826649000,
+      "last_good": 1798848382000,
       "latest": null,
       "new_items": 0
     },
@@ -177,7 +177,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798826649000,
+      "last_good": 1798848382000,
       "latest": null,
       "new_items": 0
     },
@@ -188,7 +188,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798826649000,
+      "last_good": 1798848382000,
       "latest": null,
       "new_items": 0
     },
@@ -199,7 +199,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798826649000,
+      "last_good": 1798848382000,
       "latest": null,
       "new_items": 0
     },
@@ -210,7 +210,7 @@
       "routes": {
         "index": "read"
       },
-      "last_good": 1798826649000,
+      "last_good": 1798848382000,
       "latest": null,
       "new_items": 0
     }
@@ -662,14 +662,14 @@
     },
     {
       "id": "92698cd1b60bc53fb911",
-      "title": "New Reliance-Rolls-Royce company incorporated amid race to co-develop AMCA engine",
+      "title": "New Reliance-Rolls-Royce company was incorporated weeks before AMCA engine complex pitch",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSGdRTVN2cnl3UVpXbGF0SXc0bVR6bXVTNUtnOUIwYzFIQThtVG9tZHN0NFRLdE8zZE54R2JiMmhFYzJjMF9HWFkyendyM1NvMzlKdkExRU5oNzdveXRhVGtSYVJ6SXJJQzZ1RkdWWERjMWw1Zk5DQnpsUWRscngwMkpTaXZsQlVvNkhaTVdJTlZQX2tWYkExbDlZd3djMGpuU1ZvX09fR0hIeEE4c29EUEhYMkk0WEF1U3h5NGVjcnZKa2_SAcgBQVVfeXFMTzMycUNyc0dNUDZpTndvNG5TZHM0emhoTjRfcE9oTmJ5Nzk2VE9udlVtY1BSbGpzeFVaQlpZOVVvekhJTmtHcm5SbmNHb2ZmUHJ4VjJRRlJlNVU4enA2YjNJZ0owckUzcmVma0dtaUg0eGt3c3VxRUtNd2FmTzY4REh2RXZIV3Eyek45eElBNHpyMHFzMHQ2NVU5Z21mWW02dG5sZ3V6dkkzUmlpVUxTWXhIRFFOdF80SGZmb3NLS1dyTDZPZEJ5a3g",
       "publisher": "ThePrint",
       "source_id": "theprint",
       "verification": "REPORTED",
       "via": "index",
       "published_raw": "2026-12-28T20:48:29+05:30",
-      "fetched_at": "2027-01-01T11:34:50+05:30",
+      "fetched_at": "2027-01-02T05:36:22+05:30",
       "project": "amca"
     },
     {
